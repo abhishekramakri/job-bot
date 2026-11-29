@@ -245,6 +245,12 @@
     "flag": "fossil-fuel and defense-industry financing",
     "rated": "2026-11-07"
   },
+  "Bank of Montreal": {
+    "tier": "pass",
+    "reason": "Regional-style bank; modest tech pay, like M&T/Citizens.",
+    "flag": "",
+    "rated": "2026-11-29"
+  },
   "Bask Health": {
     "tier": "pass",
     "reason": "Small telehealth platform startup; unremarkable.",
@@ -311,6 +317,12 @@
     "flag": "",
     "rated": "2026-11-04"
   },
+  "Bracco": {
+    "tier": "pass",
+    "reason": "Medical imaging/pharma company; not a tech employer.",
+    "flag": "",
+    "rated": "2026-11-29"
+  },
   "Brewer Science": {
     "tier": "pass",
     "reason": "Small semiconductor materials firm; unremarkable software role",
@@ -352,6 +364,12 @@
     "reason": "IT consulting body shop",
     "flag": "",
     "rated": "2026-11-07"
+  },
+  "CHEP": {
+    "tier": "pass",
+    "reason": "Pallet logistics company (Brambles); non-tech employer.",
+    "flag": "",
+    "rated": "2026-11-29"
   },
   "CMT.AI": {
     "tier": "solid",
