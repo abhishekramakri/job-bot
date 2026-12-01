@@ -65,6 +65,12 @@
     "flag": "",
     "rated": "2026-11-14"
   },
+  "Akina, Inc": {
+    "tier": "skip",
+    "reason": "Small contractor hiring in Annapolis Junction",
+    "flag": "likely intelligence-community contractor (Annapolis Junction)",
+    "rated": "2026-12-01"
+  },
   "Allegion": {
     "tier": "pass",
     "reason": "Lock and security hardware maker; not a tech employer.",
@@ -227,6 +233,12 @@
     "flag": "",
     "rated": "2026-11-18"
   },
+  "BRG": {
+    "tier": "pass",
+    "reason": "Berkeley Research Group, a consulting firm",
+    "flag": "",
+    "rated": "2026-12-01"
+  },
   "Baltimore County Public Schools": {
     "tier": "pass",
     "reason": "School district ERP role; non-tech, low pay",
@@ -352,6 +364,12 @@
     "reason": "Unremarkable small company",
     "flag": "",
     "rated": "2026-11-04"
+  },
+  "CAE": {
+    "tier": "skip",
+    "reason": "Flight simulation; Dayton role serves the defense side",
+    "flag": "defense training/simulation contractor",
+    "rated": "2026-12-01"
   },
   "CDPHP": {
     "tier": "pass",
@@ -550,6 +568,12 @@
     "reason": "Auto-industry software; unremarkable pay and work",
     "flag": "",
     "rated": "2026-11-11"
+  },
+  "Crossway": {
+    "tier": "pass",
+    "reason": "Christian book publisher, not a tech employer",
+    "flag": "",
+    "rated": "2026-12-01"
   },
   "Current": {
     "tier": "pass",
@@ -935,6 +959,12 @@
     "flag": "",
     "rated": "2026-11-21"
   },
+  "Investure": {
+    "tier": "pass",
+    "reason": "Small investment office, not a tech company",
+    "flag": "",
+    "rated": "2026-12-01"
+  },
   "Iowa State University": {
     "tier": "pass",
     "reason": "University IT role; low pay, not a tech company",
@@ -1102,6 +1132,18 @@
     "reason": "Industrial distributor; non-tech employer.",
     "flag": "",
     "rated": "2026-11-12"
+  },
+  "MSCI": {
+    "tier": "solid",
+    "reason": "Reputable financial index and analytics firm",
+    "flag": "",
+    "rated": "2026-12-01"
+  },
+  "MSCI Private Assets": {
+    "tier": "solid",
+    "reason": "MSCI's private-markets data unit; reputable",
+    "flag": "",
+    "rated": "2026-12-01"
   },
   "MSU Federal Credit Union": {
     "tier": "pass",
@@ -1330,6 +1372,12 @@
     "reason": "Autonomous off-road vehicles for military",
     "flag": "defense (military autonomous ground vehicles)",
     "rated": "2026-11-07"
+  },
+  "Oxy": {
+    "tier": "pass",
+    "reason": "Occidental Petroleum, an oil company, not tech",
+    "flag": "",
+    "rated": "2026-12-01"
   },
   "PANTHERx Rare Pharmacy": {
     "tier": "pass",
@@ -1661,6 +1709,12 @@
     "flag": "defense",
     "rated": "2026-11-04"
   },
+  "Simpson Strong-Tie": {
+    "tier": "pass",
+    "reason": "Construction hardware manufacturer, not tech",
+    "flag": "",
+    "rated": "2026-12-01"
+  },
   "Skyryse": {
     "tier": "solid",
     "reason": "Well-funded aviation flight-automation startup",
@@ -1690,6 +1744,12 @@
     "reason": "Relay services for deaf users; modest pay",
     "flag": "",
     "rated": "2026-11-24"
+  },
+  "Space Dynamics Laboratory": {
+    "tier": "skip",
+    "reason": "Utah State research lab doing mostly DoD/intelligence work",
+    "flag": "defense/intelligence research lab",
+    "rated": "2026-12-01"
   },
   "Stanford University": {
     "tier": "pass",
@@ -1949,6 +2009,12 @@
     "flag": "",
     "rated": "2026-11-06"
   },
+  "VAST Data": {
+    "tier": "strong",
+    "reason": "Hot, well-funded AI storage company that pays well",
+    "flag": "",
+    "rated": "2026-12-01"
+  },
   "Vagaro": {
     "tier": "pass",
     "reason": "Salon/spa booking SaaS; unremarkable",
@@ -1966,6 +2032,12 @@
     "reason": "Baxter kidney-care spin-off; medical devices",
     "flag": "",
     "rated": "2026-11-04"
+  },
+  "Veradigm": {
+    "tier": "pass",
+    "reason": "Healthcare IT with accounting troubles, delisted",
+    "flag": "",
+    "rated": "2026-12-01"
   },
   "Verizon": {
     "tier": "solid",
