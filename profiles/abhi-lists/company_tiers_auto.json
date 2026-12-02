@@ -485,6 +485,18 @@
     "flag": "",
     "rated": "2026-11-17"
   },
+  "CloudFit Software": {
+    "tier": "pass",
+    "reason": "Small Microsoft cloud services firm in Lynchburg",
+    "flag": "",
+    "rated": "2026-12-02"
+  },
+  "Coco Robotics": {
+    "tier": "solid",
+    "reason": "Well-funded sidewalk delivery robot startup",
+    "flag": "",
+    "rated": "2026-12-02"
+  },
   "CodeRabbit": {
     "tier": "solid",
     "reason": "Well-funded AI code review startup, growing fast",
@@ -605,6 +617,12 @@
     "flag": "",
     "rated": "2026-11-03"
   },
+  "DTPM, Inc.": {
+    "tier": "pass",
+    "reason": "Unremarkable small PHP/.NET shop",
+    "flag": "",
+    "rated": "2026-12-02"
+  },
   "Deel": {
     "tier": "solid",
     "reason": "Well-funded HR/payroll tech company",
@@ -652,6 +670,12 @@
     "reason": "Draper Lab does military guidance systems research",
     "flag": "defense research lab (missile guidance)",
     "rated": "2026-11-06"
+  },
+  "E80 Group": {
+    "tier": "pass",
+    "reason": "Warehouse automation manufacturer, not a tech employer",
+    "flag": "",
+    "rated": "2026-12-02"
   },
   "ECPI University": {
     "tier": "pass",
@@ -833,6 +857,12 @@
     "flag": "defense (warships, submarines)",
     "rated": "2026-11-14"
   },
+  "HP": {
+    "tier": "solid",
+    "reason": "Big, reputable hardware company with decent pay",
+    "flag": "BDS boycott target; printer-ink lock-in practices",
+    "rated": "2026-12-02"
+  },
   "Handshake": {
     "tier": "solid",
     "reason": "Well-funded career platform with decent pay",
@@ -958,6 +988,12 @@
     "reason": "Small autonomous rail startup; unremarkable",
     "flag": "",
     "rated": "2026-11-21"
+  },
+  "Intuitive Research and Technology Corporation": {
+    "tier": "skip",
+    "reason": "Huntsville missile-defense engineering contractor",
+    "flag": "defense contractor (Huntsville)",
+    "rated": "2026-12-02"
   },
   "Investure": {
     "tier": "pass",
@@ -1103,6 +1139,12 @@
     "flag": "",
     "rated": "2026-11-24"
   },
+  "Lifetime Benefit Solutions, Inc.": {
+    "tier": "pass",
+    "reason": "Benefits administration firm, non-tech",
+    "flag": "",
+    "rated": "2026-12-02"
+  },
   "Light Iron": {
     "tier": "creative",
     "reason": "Film/TV post-production company owned by Panavision",
@@ -1229,6 +1271,12 @@
     "flag": "defense (Navy software)",
     "rated": "2026-10-30"
   },
+  "MiniMed": {
+    "tier": "pass",
+    "reason": "Medical device maker (Medtronic diabetes spinoff), test role",
+    "flag": "",
+    "rated": "2026-12-02"
+  },
   "Minitab": {
     "tier": "solid",
     "reason": "Established statistics software company; modest pay",
@@ -1252,6 +1300,12 @@
     "reason": "Aerospace and defense motion-control manufacturer",
     "flag": "defense contractor (missile/military systems)",
     "rated": "2026-10-30"
+  },
+  "Morgan Stanley": {
+    "tier": "solid",
+    "reason": "Major bank, good pay, consistent with other banks",
+    "flag": "",
+    "rated": "2026-12-02"
   },
   "Morningstar": {
     "tier": "solid",
@@ -1420,6 +1474,12 @@
     "reason": "Defense contractor",
     "flag": "defense contractor",
     "rated": "2026-11-21"
+  },
+  "PowerSchool Group": {
+    "tier": "pass",
+    "reason": "Edtech firm; low pay; 2024 data breach",
+    "flag": "",
+    "rated": "2026-12-02"
   },
   "Premier Global Links LLC": {
     "tier": "pass",
@@ -1601,6 +1661,12 @@
     "flag": "Checkout-page ad offers; some call them dark patterns",
     "rated": "2026-11-13"
   },
+  "Rolls-Royce": {
+    "tier": "skip",
+    "reason": "Indianapolis site builds military aircraft engines",
+    "flag": "defense (military engines)",
+    "rated": "2026-12-02"
+  },
   "Rundoo": {
     "tier": "pass",
     "reason": "Small, unremarkable retail software startup",
@@ -1727,6 +1793,12 @@
     "flag": "",
     "rated": "2026-11-04"
   },
+  "Slash": {
+    "tier": "solid",
+    "reason": "Fast-growing YC business-banking fintech",
+    "flag": "offers stablecoin/crypto payment features",
+    "rated": "2026-12-02"
+  },
   "Smartsheet": {
     "tier": "solid",
     "reason": "Established work-management SaaS company",
@@ -1750,6 +1822,12 @@
     "reason": "Utah State research lab doing mostly DoD/intelligence work",
     "flag": "defense/intelligence research lab",
     "rated": "2026-12-01"
+  },
+  "Sparksoft": {
+    "tier": "pass",
+    "reason": "Federal health IT contractor (CMS)",
+    "flag": "",
+    "rated": "2026-12-02"
   },
   "Stanford University": {
     "tier": "pass",
@@ -1936,6 +2014,12 @@
     "reason": "Tolling/transportation systems vendor; unremarkable",
     "flag": "",
     "rated": "2026-11-21"
+  },
+  "Transamerica": {
+    "tier": "pass",
+    "reason": "Insurance company, non-tech",
+    "flag": "",
+    "rated": "2026-12-02"
   },
   "Trinzic": {
     "tier": "skip",
