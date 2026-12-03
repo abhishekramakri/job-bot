@@ -221,6 +221,12 @@
     "flag": "weapons (Tasers) and police surveillance tech",
     "rated": "2026-10-30"
   },
+  "BD": {
+    "tier": "pass",
+    "reason": "Becton Dickinson; medical device firm, rated pass before",
+    "flag": "",
+    "rated": "2026-12-03"
+  },
   "BHE Compression Services": {
     "tier": "pass",
     "reason": "Energy-sector subsidiary of Berkshire Hathaway Energy; non-tech",
@@ -1061,6 +1067,12 @@
     "flag": "",
     "rated": "2026-11-08"
   },
+  "Kairos Power": {
+    "tier": "solid",
+    "reason": "Well-funded advanced nuclear reactor startup; real simulation work",
+    "flag": "",
+    "rated": "2026-12-03"
+  },
   "Kalshi": {
     "tier": "skip",
     "reason": "Prediction market dominated by sports betting",
@@ -1433,6 +1445,12 @@
     "flag": "",
     "rated": "2026-12-01"
   },
+  "P17 Solutions, LLC": {
+    "tier": "pass",
+    "reason": "Small federal IT contractor near FAA tech center",
+    "flag": "",
+    "rated": "2026-12-03"
+  },
   "PANTHERx Rare Pharmacy": {
     "tier": "pass",
     "reason": "Specialty pharmacy, non-tech employer",
@@ -1630,6 +1648,18 @@
     "reason": "Rural internet provider; unremarkable",
     "flag": "",
     "rated": "2026-11-21"
+  },
+  "Riverside Research": {
+    "tier": "skip",
+    "reason": "Nonprofit defense/intelligence research contractor",
+    "flag": "defense/intelligence research contractor",
+    "rated": "2026-12-03"
+  },
+  "Rivet Industries": {
+    "tier": "skip",
+    "reason": "Builds AR heads-up displays for soldiers",
+    "flag": "defense (military AR/XR for the Army)",
+    "rated": "2026-12-03"
   },
   "Roche": {
     "tier": "pass",
@@ -1907,6 +1937,12 @@
     "flag": "defense contractor",
     "rated": "2026-11-13"
   },
+  "TECH(x)": {
+    "tier": "skip",
+    "reason": "Army contractor at Aberdeen Proving Ground",
+    "flag": "defense contractor (Army, Aberdeen)",
+    "rated": "2026-12-03"
+  },
   "TGW Logistics": {
     "tier": "pass",
     "reason": "Warehouse automation integrator; unremarkable pay for new grads",
@@ -2176,6 +2212,12 @@
     "reason": "Small financial firm",
     "flag": "",
     "rated": "2026-10-30"
+  },
+  "Waséyabek": {
+    "tier": "skip",
+    "reason": "Government contractor; role supports Army logistics",
+    "flag": "defense/government contractor (Army)",
+    "rated": "2026-12-03"
   },
   "Watts Water Technologies": {
     "tier": "pass",
