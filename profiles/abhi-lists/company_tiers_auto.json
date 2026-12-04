@@ -137,6 +137,12 @@
     "flag": "",
     "rated": "2026-11-18"
   },
+  "Antithesis": {
+    "tier": "strong",
+    "reason": "Respected deterministic-testing startup; strong engineering reputation, good pay.",
+    "flag": "",
+    "rated": "2026-12-04"
+  },
   "Apogee Research, LLC": {
     "tier": "skip",
     "reason": "DARPA/DoD-funded research contractor in Arlington",
@@ -208,6 +214,18 @@
     "reason": "Role supports Sentinel ICBM program at Hill AFB",
     "flag": "defense (Sentinel nuclear ICBM program)",
     "rated": "2026-11-11"
+  },
+  "Aurora": {
+    "tier": "strong",
+    "reason": "Leading self-driving truck company, well-funded and reputable.",
+    "flag": "",
+    "rated": "2026-12-04"
+  },
+  "Aurora Innovation": {
+    "tier": "strong",
+    "reason": "Leading self-driving truck company, well-funded and reputable.",
+    "flag": "",
+    "rated": "2026-12-04"
   },
   "Autodesk": {
     "tier": "creative",
@@ -791,11 +809,23 @@
     "flag": "",
     "rated": "2026-11-26"
   },
+  "FedEx Freight": {
+    "tier": "pass",
+    "reason": "Logistics company; non-tech employer with modest pay.",
+    "flag": "",
+    "rated": "2026-12-04"
+  },
   "Fidelity National Information Services": {
     "tier": "pass",
     "reason": "Mainframe fintech role; low pay, legacy work",
     "flag": "",
     "rated": "2026-11-11"
+  },
+  "Fieldguide": {
+    "tier": "solid",
+    "reason": "Funded AI audit-software startup; decent but less exciting.",
+    "flag": "",
+    "rated": "2026-12-04"
   },
   "Fortune": {
     "tier": "creative",
@@ -910,6 +940,12 @@
     "reason": "Honeywell's aerospace and defense unit",
     "flag": "major defense contractor (Honeywell)",
     "rated": "2026-11-04"
+  },
+  "Hottinger Brüel & Kjaer": {
+    "tier": "creative",
+    "reason": "Acoustics/sound-and-vibration measurement; real-time DSP work.",
+    "flag": "some aerospace/defense test customers",
+    "rated": "2026-12-04"
   },
   "Hughes": {
     "tier": "pass",
@@ -1145,6 +1181,12 @@
     "flag": "",
     "rated": "2026-11-18"
   },
+  "LeoLabs": {
+    "tier": "solid",
+    "reason": "Space-object tracking radar startup; interesting embedded work.",
+    "flag": "space domain awareness work for Space Force/defense",
+    "rated": "2026-12-04"
+  },
   "Liberty Mutual Insurance": {
     "tier": "pass",
     "reason": "Insurance company, not tech-focused",
@@ -1372,6 +1414,12 @@
     "reason": "Commercial real-estate services, not tech",
     "flag": "",
     "rated": "2026-10-31"
+  },
+  "Nike": {
+    "tier": "pass",
+    "reason": "Apparel company; non-tech employer for software roles.",
+    "flag": "",
+    "rated": "2026-12-04"
   },
   "Nimble": {
     "tier": "solid",
@@ -2194,6 +2242,12 @@
     "reason": "Western Digital storage hardware; reputable",
     "flag": "",
     "rated": "2026-10-30"
+  },
+  "WEX": {
+    "tier": "pass",
+    "reason": "Payments/fleet-card fintech; unremarkable for new grads.",
+    "flag": "",
+    "rated": "2026-12-04"
   },
   "WGU": {
     "tier": "pass",
