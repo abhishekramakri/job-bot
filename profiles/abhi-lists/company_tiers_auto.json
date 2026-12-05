@@ -317,6 +317,12 @@
     "flag": "",
     "rated": "2026-11-18"
   },
+  "Better Direct": {
+    "tier": "pass",
+    "reason": "IT hardware reseller; internal CRM work, unremarkable",
+    "flag": "",
+    "rated": "2026-12-05"
+  },
   "Beyond New Horizons": {
     "tier": "skip",
     "reason": "Contractor at Arnold AFB military test complex",
@@ -880,6 +886,12 @@
     "reason": "Established insurance-software company; decent pay",
     "flag": "",
     "rated": "2026-11-05"
+  },
+  "H-E-B": {
+    "tier": "pass",
+    "reason": "Grocery chain; non-tech employer despite decent tech team",
+    "flag": "",
+    "rated": "2026-12-05"
   },
   "H2O.ai": {
     "tier": "solid",
@@ -1523,6 +1535,12 @@
     "flag": "",
     "rated": "2026-11-06"
   },
+  "Pave Finance": {
+    "tier": "pass",
+    "reason": "Small fintech lending-data startup, unremarkable",
+    "flag": "",
+    "rated": "2026-12-05"
+  },
   "Paychex": {
     "tier": "pass",
     "reason": "Payroll services company; low pay for new grads.",
@@ -1618,6 +1636,12 @@
     "reason": "Mortgage lender (Rocket), rated pass",
     "flag": "",
     "rated": "2026-11-07"
+  },
+  "RC Willey": {
+    "tier": "pass",
+    "reason": "Furniture retailer; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-05"
   },
   "REI Systems": {
     "tier": "pass",
@@ -1852,6 +1876,12 @@
     "reason": "Defense contractor",
     "flag": "defense",
     "rated": "2026-11-04"
+  },
+  "SimVentions": {
+    "tier": "skip",
+    "reason": "Navy defense contractor in Dahlgren",
+    "flag": "defense contractor (Navy, Dahlgren)",
+    "rated": "2026-12-05"
   },
   "Simpson Strong-Tie": {
     "tier": "pass",
@@ -2260,6 +2290,12 @@
     "reason": "Well-funded wearables company; decent Boston pay",
     "flag": "",
     "rated": "2026-11-10"
+  },
+  "WOOD Federal Solutions": {
+    "tier": "skip",
+    "reason": "Small federal contractor at Fort Meade",
+    "flag": "intelligence-community contractor (Fort Meade)",
+    "rated": "2026-12-05"
   },
   "Waggoner Financial": {
     "tier": "pass",
