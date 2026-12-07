@@ -1319,6 +1319,12 @@
     "flag": "defense electronics for military systems",
     "rated": "2026-11-05"
   },
+  "Meta": {
+    "tier": "strong",
+    "reason": "Big Tech, top pay, strong systems engineering work.",
+    "flag": "privacy and misinformation controversies; Llama offered to the military; partnered with Anduril on military XR headsets",
+    "rated": "2026-12-07"
+  },
   "Metro Sales Inc.": {
     "tier": "pass",
     "reason": "Office equipment dealer; non-tech employer",
