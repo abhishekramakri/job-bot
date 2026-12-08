@@ -779,6 +779,12 @@
     "flag": "many military/intelligence government customers",
     "rated": "2026-10-30"
   },
+  "Everfox": {
+    "tier": "skip",
+    "reason": "Former Forcepoint Federal; cross-domain security for government",
+    "flag": "defense/intelligence-community contractor",
+    "rated": "2026-12-08"
+  },
   "Everwatch": {
     "tier": "skip",
     "reason": "Intelligence contractor based in Annapolis Junction",
@@ -874,6 +880,12 @@
     "reason": "Reputable bank, decent pay; like JPMorgan/Citi",
     "flag": "",
     "rated": "2026-11-11"
+  },
+  "Government Tactical Solutions, LLC": {
+    "tier": "skip",
+    "reason": "Defense contractor supporting NSWC Crane",
+    "flag": "defense contractor",
+    "rated": "2026-12-08"
   },
   "Guidewire": {
     "tier": "solid",
@@ -1307,6 +1319,12 @@
     "flag": "",
     "rated": "2026-11-22"
   },
+  "Merck": {
+    "tier": "pass",
+    "reason": "Pharma company; software isn't its core business",
+    "flag": "",
+    "rated": "2026-12-08"
+  },
   "Mercury Insurance": {
     "tier": "pass",
     "reason": "Insurance company; non-tech employer",
@@ -1415,6 +1433,12 @@
     "flag": "military (naval nuclear reactors)",
     "rated": "2026-11-19"
   },
+  "Nebo": {
+    "tier": "pass",
+    "reason": "Small digital marketing agency",
+    "flag": "",
+    "rated": "2026-12-08"
+  },
   "NetApp": {
     "tier": "solid",
     "reason": "Established storage/cloud data company; decent pay",
@@ -1444,6 +1468,12 @@
     "reason": "Well-funded warehouse robotics startup",
     "flag": "",
     "rated": "2026-10-30"
+  },
+  "Northmarq": {
+    "tier": "pass",
+    "reason": "Commercial real estate finance firm, not a tech company",
+    "flag": "",
+    "rated": "2026-12-08"
   },
   "Northwestern Mutual": {
     "tier": "pass",
@@ -1492,6 +1522,12 @@
     "reason": "Healthcare insurer IT; modest pay, like CVS Health",
     "flag": "",
     "rated": "2026-11-01"
+  },
+  "Orabase Solutions": {
+    "tier": "pass",
+    "reason": "IT consulting/staffing body shop",
+    "flag": "",
+    "rated": "2026-12-08"
   },
   "Ovative": {
     "tier": "pass",
@@ -1787,6 +1823,12 @@
     "flag": "",
     "rated": "2026-11-27"
   },
+  "Rushdown Studios": {
+    "tier": "creative",
+    "reason": "Game studio building fighting-game tech",
+    "flag": "",
+    "rated": "2026-12-08"
+  },
   "S&C Electric Company": {
     "tier": "pass",
     "reason": "Electrical equipment manufacturer; non-tech employer",
@@ -1834,6 +1876,12 @@
     "reason": "Research nonprofit, low pay",
     "flag": "",
     "rated": "2026-11-07"
+  },
+  "SchoolsFirst Federal Credit Union": {
+    "tier": "pass",
+    "reason": "Credit union; not a tech company",
+    "flag": "",
+    "rated": "2026-12-08"
   },
   "Schweitzer Engineering Laboratories (SEL)": {
     "tier": "solid",
@@ -1960,6 +2008,12 @@
     "reason": "Hearing-aid maker; acoustics role is real audio DSP work",
     "flag": "",
     "rated": "2026-11-05"
+  },
+  "State of Montana": {
+    "tier": "pass",
+    "reason": "State government job; low pay",
+    "flag": "",
+    "rated": "2026-12-08"
   },
   "Sun West Mortgage Company, Inc.": {
     "tier": "pass",
@@ -2093,6 +2147,12 @@
     "flag": "federal/defense contractor",
     "rated": "2026-11-18"
   },
+  "Third Wave Systems": {
+    "tier": "pass",
+    "reason": "Small machining-simulation software company",
+    "flag": "",
+    "rated": "2026-12-08"
+  },
   "Thoughtworks": {
     "tier": "pass",
     "reason": "IT consulting firm",
@@ -2195,6 +2255,18 @@
     "flag": "",
     "rated": "2026-10-30"
   },
+  "University of Illinois System": {
+    "tier": "pass",
+    "reason": "University IT job; lower pay",
+    "flag": "",
+    "rated": "2026-12-08"
+  },
+  "University of Illinois Urbana-Champaign": {
+    "tier": "pass",
+    "reason": "University IT job; lower pay",
+    "flag": "",
+    "rated": "2026-12-08"
+  },
   "University of Rochester": {
     "tier": "pass",
     "reason": "University job; low pay",
@@ -2296,6 +2368,12 @@
     "reason": "Well-funded wearables company; decent Boston pay",
     "flag": "",
     "rated": "2026-11-10"
+  },
+  "WOOD Consulting Services": {
+    "tier": "skip",
+    "reason": "Small contractor hiring at Fort Meade",
+    "flag": "likely intelligence-community contractor (Fort Meade)",
+    "rated": "2026-12-08"
   },
   "WOOD Federal Solutions": {
     "tier": "skip",
