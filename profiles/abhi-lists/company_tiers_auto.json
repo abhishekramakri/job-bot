@@ -431,6 +431,12 @@
     "flag": "",
     "rated": "2026-11-10"
   },
+  "CTG": {
+    "tier": "pass",
+    "reason": "IT staffing and consulting firm.",
+    "flag": "",
+    "rated": "2026-12-09"
+  },
   "Cadence": {
     "tier": "strong",
     "reason": "Cadence Design Systems; top EDA company, well paid",
@@ -629,6 +635,12 @@
     "flag": "",
     "rated": "2026-11-11"
   },
+  "DHI Group": {
+    "tier": "solid",
+    "reason": "Dice job-board parent; modest but stable tech employer.",
+    "flag": "",
+    "rated": "2026-12-09"
+  },
   "DISH TV": {
     "tier": "pass",
     "reason": "Struggling satellite TV business; modest pay.",
@@ -640,6 +652,12 @@
     "reason": "Engineering consulting and systems integration firm",
     "flag": "",
     "rated": "2026-11-13"
+  },
+  "DS2": {
+    "tier": "skip",
+    "reason": "Special operations mission systems contractor.",
+    "flag": "defense contractor (special operations)",
+    "rated": "2026-12-09"
   },
   "DTCC": {
     "tier": "solid",
@@ -803,6 +821,12 @@
     "flag": "",
     "rated": "2026-11-06"
   },
+  "FanDuel": {
+    "tier": "skip",
+    "reason": "Sports betting company.",
+    "flag": "sports betting/gambling",
+    "rated": "2026-12-09"
+  },
   "Fannie Mae": {
     "tier": "solid",
     "reason": "Large mortgage company; stable, decent pay",
@@ -857,6 +881,12 @@
     "flag": "defense/military electronics supplier",
     "rated": "2026-11-20"
   },
+  "GRVTY": {
+    "tier": "skip",
+    "reason": "Sterling VA intelligence/defense contractor.",
+    "flag": "intelligence-community contractor",
+    "rated": "2026-12-09"
+  },
   "Gen II Fund Services": {
     "tier": "pass",
     "reason": "Fund administration firm; not tech-focused.",
@@ -886,6 +916,18 @@
     "reason": "Defense contractor supporting NSWC Crane",
     "flag": "defense contractor",
     "rated": "2026-12-08"
+  },
+  "Grant PUD": {
+    "tier": "pass",
+    "reason": "Rural public utility; low-paying non-tech employer.",
+    "flag": "",
+    "rated": "2026-12-09"
+  },
+  "Gruve": {
+    "tier": "pass",
+    "reason": "AI services/consulting startup.",
+    "flag": "",
+    "rated": "2026-12-09"
   },
   "Guidewire": {
     "tier": "solid",
@@ -965,6 +1007,12 @@
     "flag": "major defense contractor (Honeywell)",
     "rated": "2026-11-04"
   },
+  "Horace Mann": {
+    "tier": "pass",
+    "reason": "Insurance company, non-tech.",
+    "flag": "",
+    "rated": "2026-12-09"
+  },
   "Hottinger Brüel & Kjaer": {
     "tier": "creative",
     "reason": "Acoustics/sound-and-vibration measurement; real-time DSP work.",
@@ -1000,6 +1048,12 @@
     "reason": "Government consulting firm",
     "flag": "",
     "rated": "2026-11-07"
+  },
+  "ION Group": {
+    "tier": "pass",
+    "reason": "Fintech rollup with poor culture reputation.",
+    "flag": "",
+    "rated": "2026-12-09"
   },
   "Ian, Evan & Alexander Corporation (IEA)": {
     "tier": "skip",
@@ -1349,6 +1403,12 @@
     "flag": "",
     "rated": "2026-11-03"
   },
+  "MetroStar": {
+    "tier": "skip",
+    "reason": "Reston federal contractor with DoD work.",
+    "flag": "federal/defense contractor",
+    "rated": "2026-12-09"
+  },
   "Mfinite Consulting LLC": {
     "tier": "pass",
     "reason": "Contract staffing body shop",
@@ -1487,6 +1547,12 @@
     "flag": "Space Force customers",
     "rated": "2026-10-30"
   },
+  "Nova Biomedical": {
+    "tier": "pass",
+    "reason": "Medical device maker; unremarkable for software.",
+    "flag": "",
+    "rated": "2026-12-09"
+  },
   "OKX": {
     "tier": "skip",
     "reason": "Crypto exchange",
@@ -1571,6 +1637,12 @@
     "flag": "",
     "rated": "2026-11-26"
   },
+  "Pathward": {
+    "tier": "pass",
+    "reason": "Regional bank, non-tech.",
+    "flag": "",
+    "rated": "2026-12-09"
+  },
   "Paul Logistics": {
     "tier": "pass",
     "reason": "Logistics company, non-tech employer",
@@ -1594,6 +1666,12 @@
     "reason": "Small B2B payments startup",
     "flag": "",
     "rated": "2026-11-19"
+  },
+  "Philadelphia Corporation for Aging": {
+    "tier": "pass",
+    "reason": "Nonprofit social services agency; low pay.",
+    "flag": "",
+    "rated": "2026-12-09"
   },
   "Phoenix Defense": {
     "tier": "skip",
@@ -1667,6 +1745,18 @@
     "flag": "",
     "rated": "2026-11-03"
   },
+  "Quantum Space": {
+    "tier": "skip",
+    "reason": "Cislunar spacecraft startup focused on national security.",
+    "flag": "national-security space (Space Force focus)",
+    "rated": "2026-12-09"
+  },
+  "Quest Diagnostics": {
+    "tier": "pass",
+    "reason": "Lab testing company, non-tech.",
+    "flag": "",
+    "rated": "2026-12-09"
+  },
   "Quevera": {
     "tier": "skip",
     "reason": "Columbia, MD intelligence-community contractor",
@@ -1678,6 +1768,12 @@
     "reason": "Mortgage lender (Rocket), rated pass",
     "flag": "",
     "rated": "2026-11-07"
+  },
+  "QuikTrip": {
+    "tier": "pass",
+    "reason": "Convenience store chain.",
+    "flag": "",
+    "rated": "2026-12-09"
   },
   "RC Willey": {
     "tier": "pass",
@@ -1991,6 +2087,12 @@
     "flag": "",
     "rated": "2026-12-02"
   },
+  "Spatial Front, Inc": {
+    "tier": "skip",
+    "reason": "Small Crystal City federal contractor.",
+    "flag": "likely federal/defense contractor (Crystal City)",
+    "rated": "2026-12-09"
+  },
   "Stanford University": {
     "tier": "pass",
     "reason": "University staff role; low pay",
@@ -2242,6 +2344,12 @@
     "reason": "St. Louis IT consulting shop; some government clients",
     "flag": "",
     "rated": "2026-11-05"
+  },
+  "Uber": {
+    "tier": "strong",
+    "reason": "Major well-paying tech company.",
+    "flag": "gig-worker labor practices",
+    "rated": "2026-12-09"
   },
   "Ultra Maritime": {
     "tier": "skip",
