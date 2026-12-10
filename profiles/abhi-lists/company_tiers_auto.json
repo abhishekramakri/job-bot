@@ -791,6 +791,12 @@
     "flag": "",
     "rated": "2026-11-07"
   },
+  "Ericsson": {
+    "tier": "solid",
+    "reason": "Major telecom equipment maker; reputable, decent pay.",
+    "flag": "past bribery scandals (FCPA settlement, Iraq payments probe)",
+    "rated": "2026-12-10"
+  },
   "Esri": {
     "tier": "solid",
     "reason": "GIS software leader; stable, reputable",
@@ -1091,6 +1097,12 @@
     "flag": "",
     "rated": "2026-11-15"
   },
+  "Intelliguard": {
+    "tier": "pass",
+    "reason": "Small hospital RFID inventory company; unremarkable.",
+    "flag": "",
+    "rated": "2026-12-10"
+  },
   "Interactive Brokers": {
     "tier": "solid",
     "reason": "Well-known, tech-heavy brokerage with decent pay",
@@ -1270,6 +1282,12 @@
     "reason": "Insurance company, not tech-focused",
     "flag": "",
     "rated": "2026-11-24"
+  },
+  "Life Fitness": {
+    "tier": "pass",
+    "reason": "Gym equipment maker; not a tech employer.",
+    "flag": "",
+    "rated": "2026-12-10"
   },
   "Lifetime Benefit Solutions, Inc.": {
     "tier": "pass",
@@ -1469,6 +1487,12 @@
     "flag": "",
     "rated": "2026-10-31"
   },
+  "Multi Media, LLC": {
+    "tier": "pass",
+    "reason": "Operates Chaturbate, an adult webcam site.",
+    "flag": "",
+    "rated": "2026-12-10"
+  },
   "NASA Jet Propulsion Laboratory": {
     "tier": "solid",
     "reason": "Prestigious NASA lab; space-science missions",
@@ -1492,6 +1516,12 @@
     "reason": "Navy nuclear propulsion lab",
     "flag": "military (naval nuclear reactors)",
     "rated": "2026-11-19"
+  },
+  "Ncino": {
+    "tier": "solid",
+    "reason": "Established banking SaaS company; decent pay.",
+    "flag": "",
+    "rated": "2026-12-10"
   },
   "Nebo": {
     "tier": "pass",
@@ -2524,6 +2554,12 @@
     "reason": "Media rating gig, not engineering",
     "flag": "",
     "rated": "2026-11-18"
+  },
+  "Western Alliance": {
+    "tier": "pass",
+    "reason": "Regional bank; not a tech employer.",
+    "flag": "",
+    "rated": "2026-12-10"
   },
   "Western Governors University": {
     "tier": "pass",
