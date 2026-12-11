@@ -425,6 +425,12 @@
     "flag": "",
     "rated": "2026-11-14"
   },
+  "CRL": {
+    "tier": "skip",
+    "reason": "Lexington Park is a Navy base (Pax River) contractor hub",
+    "flag": "likely defense contractor (Patuxent River NAS)",
+    "rated": "2026-12-11"
+  },
   "CSI": {
     "tier": "pass",
     "reason": "Regional banking software vendor; modest pay",
@@ -490,6 +496,12 @@
     "reason": "Health insurer; non-tech employer",
     "flag": "",
     "rated": "2026-10-30"
+  },
+  "Charta Health": {
+    "tier": "pass",
+    "reason": "Small healthcare billing AI startup; unremarkable",
+    "flag": "",
+    "rated": "2026-12-11"
   },
   "Chewy": {
     "tier": "solid",
@@ -773,6 +785,12 @@
     "flag": "",
     "rated": "2026-11-07"
   },
+  "Eli Lilly and Company": {
+    "tier": "pass",
+    "reason": "Pharma company; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-11"
+  },
   "Empower Pharmacy": {
     "tier": "pass",
     "reason": "Compounding pharmacy, non-tech employer",
@@ -790,6 +808,12 @@
     "reason": "Travel booking startup; GTM engineering role",
     "flag": "",
     "rated": "2026-11-07"
+  },
+  "Entrust": {
+    "tier": "pass",
+    "reason": "Mid-tier identity/card-printing company; unexciting",
+    "flag": "",
+    "rated": "2026-12-11"
   },
   "Ericsson": {
     "tier": "solid",
@@ -1115,6 +1139,12 @@
     "flag": "large investment in Polymarket (crypto prediction market)",
     "rated": "2026-11-12"
   },
+  "Internet Brands": {
+    "tier": "pass",
+    "reason": "Web content holding company; modest pay",
+    "flag": "",
+    "rated": "2026-12-11"
+  },
   "Intramotev": {
     "tier": "pass",
     "reason": "Small autonomous rail startup; unremarkable",
@@ -1283,6 +1313,12 @@
     "flag": "",
     "rated": "2026-11-24"
   },
+  "Liberty University": {
+    "tier": "pass",
+    "reason": "University IT; low pay, non-tech",
+    "flag": "",
+    "rated": "2026-12-11"
+  },
   "Life Fitness": {
     "tier": "pass",
     "reason": "Gym equipment maker; not a tech employer.",
@@ -1366,6 +1402,12 @@
     "reason": "Small unremarkable company",
     "flag": "",
     "rated": "2026-11-08"
+  },
+  "Maximus": {
+    "tier": "pass",
+    "reason": "Government services outsourcer; low pay",
+    "flag": "",
+    "rated": "2026-12-11"
   },
   "Mayo Clinic": {
     "tier": "pass",
@@ -1666,6 +1708,18 @@
     "reason": "Parag Agrawal's well-funded AI web-search API startup",
     "flag": "",
     "rated": "2026-11-26"
+  },
+  "Parker Aerospace": {
+    "tier": "skip",
+    "reason": "Aerospace division with heavy military aircraft work",
+    "flag": "defense (military aircraft systems)",
+    "rated": "2026-12-11"
+  },
+  "Parker Hannifin": {
+    "tier": "skip",
+    "reason": "Role is in Defense Systems Division",
+    "flag": "defense (role in Defense Systems Division)",
+    "rated": "2026-12-11"
   },
   "Pathward": {
     "tier": "pass",
@@ -2303,6 +2357,12 @@
     "flag": "",
     "rated": "2026-11-06"
   },
+  "Topline Pro": {
+    "tier": "pass",
+    "reason": "Small startup building websites for home services businesses",
+    "flag": "",
+    "rated": "2026-12-11"
+  },
   "Torch Technologies": {
     "tier": "skip",
     "reason": "Huntsville defense contractor",
@@ -2320,6 +2380,12 @@
     "reason": "Small Elkhart electronics company",
     "flag": "",
     "rated": "2026-11-21"
+  },
+  "Trane Technologies": {
+    "tier": "pass",
+    "reason": "HVAC manufacturer; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-11"
   },
   "TransCore": {
     "tier": "pass",
@@ -2422,6 +2488,12 @@
     "reason": "Automotive retail analytics consultancy; unremarkable",
     "flag": "",
     "rated": "2026-11-06"
+  },
+  "Ursa Major": {
+    "tier": "skip",
+    "reason": "Rocket engines and solid rocket motors for missiles",
+    "flag": "defense (missile propulsion)",
+    "rated": "2026-12-11"
   },
   "VAST Data": {
     "tier": "strong",
