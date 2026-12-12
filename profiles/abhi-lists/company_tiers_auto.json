@@ -59,6 +59,12 @@
     "flag": "",
     "rated": "2026-11-19"
   },
+  "Aegon": {
+    "tier": "pass",
+    "reason": "Insurance/financial services; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-12"
+  },
   "Akeneo": {
     "tier": "pass",
     "reason": "Mid-size product-information management SaaS; unremarkable",
@@ -70,6 +76,12 @@
     "reason": "Small contractor hiring in Annapolis Junction",
     "flag": "likely intelligence-community contractor (Annapolis Junction)",
     "rated": "2026-12-01"
+  },
+  "Algoworks": {
+    "tier": "pass",
+    "reason": "Outsourcing/staffing-style software services shop",
+    "flag": "",
+    "rated": "2026-12-12"
   },
   "Allegion": {
     "tier": "pass",
@@ -256,6 +268,12 @@
     "reason": "Regional-scale bank in the US; average pay",
     "flag": "",
     "rated": "2026-11-18"
+  },
+  "BNSF Railway": {
+    "tier": "pass",
+    "reason": "Railroad; non-tech employer, modest pay",
+    "flag": "",
+    "rated": "2026-12-12"
   },
   "BRG": {
     "tier": "pass",
@@ -1181,6 +1199,12 @@
     "flag": "",
     "rated": "2026-11-13"
   },
+  "JASINT Innovative Solutions": {
+    "tier": "skip",
+    "reason": "Small contractor in Annapolis Junction, MD",
+    "flag": "intelligence-community contractor (Annapolis Junction)",
+    "rated": "2026-12-12"
+  },
   "JB Mobility": {
     "tier": "pass",
     "reason": "Small unremarkable company; language-restricted role",
@@ -1283,6 +1307,12 @@
     "flag": "",
     "rated": "2026-11-24"
   },
+  "Komatsu": {
+    "tier": "pass",
+    "reason": "Heavy equipment manufacturer; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-12"
+  },
   "L&T Technology Services": {
     "tier": "pass",
     "reason": "IT services/outsourcing body shop",
@@ -1324,6 +1354,12 @@
     "reason": "Gym equipment maker; not a tech employer.",
     "flag": "",
     "rated": "2026-12-10"
+  },
+  "Life Fitness  / Hammer Strength": {
+    "tier": "pass",
+    "reason": "Fitness equipment maker; unremarkable software role",
+    "flag": "",
+    "rated": "2026-12-12"
   },
   "Lifetime Benefit Solutions, Inc.": {
     "tier": "pass",
@@ -2105,6 +2141,12 @@
     "flag": "",
     "rated": "2026-11-25"
   },
+  "Siemens Healthineers": {
+    "tier": "pass",
+    "reason": "Medical devices; enterprise .NET role, middling pay",
+    "flag": "",
+    "rated": "2026-12-12"
+  },
   "Sigma Defense Systems LLC": {
     "tier": "skip",
     "reason": "Defense contractor",
@@ -2459,6 +2501,12 @@
     "flag": "",
     "rated": "2026-10-30"
   },
+  "University of Chicago": {
+    "tier": "pass",
+    "reason": "University; lower pay, non-tech employer",
+    "flag": "",
+    "rated": "2026-12-12"
+  },
   "University of Illinois System": {
     "tier": "pass",
     "reason": "University IT job; lower pay",
@@ -2657,6 +2705,12 @@
     "flag": "",
     "rated": "2026-11-13"
   },
+  "World View": {
+    "tier": "skip",
+    "reason": "Stratospheric balloons for military ISR missions",
+    "flag": "military surveillance/ISR stratospheric balloons",
+    "rated": "2026-12-12"
+  },
   "Wyetech, LLC": {
     "tier": "skip",
     "reason": "Maryland intelligence-community contractor",
@@ -2734,6 +2788,12 @@
     "reason": "Amazon-owned robotaxi company; well-paid",
     "flag": "Amazon subsidiary; role is contract student worker",
     "rated": "2026-10-30"
+  },
+  "Zotec Partners": {
+    "tier": "pass",
+    "reason": "Medical billing services; unremarkable",
+    "flag": "",
+    "rated": "2026-12-12"
   },
   "Zscaler": {
     "tier": "strong",
