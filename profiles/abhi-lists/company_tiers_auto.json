@@ -53,6 +53,12 @@
     "flag": "",
     "rated": "2026-11-21"
   },
+  "Advanced Sterilization Products": {
+    "tier": "pass",
+    "reason": "Medical sterilization device maker; not a tech-focused employer.",
+    "flag": "",
+    "rated": "2026-12-13"
+  },
   "Adyen": {
     "tier": "solid",
     "reason": "Reputable global payments company with good engineering pay",
