@@ -41,6 +41,12 @@
     "flag": "defense contractor (Navy)",
     "rated": "2026-11-03"
   },
+  "ASRC Federal": {
+    "tier": "skip",
+    "reason": "Federal/defense IT contractor",
+    "flag": "federal/defense contractor",
+    "rated": "2026-12-15"
+  },
   "AbbVie": {
     "tier": "pass",
     "reason": "Pharma company; software isn't core",
@@ -563,6 +569,12 @@
     "flag": "",
     "rated": "2026-12-02"
   },
+  "Coats": {
+    "tier": "pass",
+    "reason": "Thread manufacturer; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-15"
+  },
   "Coco Robotics": {
     "tier": "solid",
     "reason": "Well-funded sidewalk delivery robot startup",
@@ -833,6 +845,12 @@
     "flag": "",
     "rated": "2026-11-07"
   },
+  "Engrain": {
+    "tier": "pass",
+    "reason": "Small, unremarkable property-mapping software company",
+    "flag": "",
+    "rated": "2026-12-15"
+  },
   "Entrust": {
     "tier": "pass",
     "reason": "Mid-tier identity/card-printing company; unexciting",
@@ -923,6 +941,12 @@
     "flag": "",
     "rated": "2026-11-02"
   },
+  "Freedom First Credit Union": {
+    "tier": "pass",
+    "reason": "Local credit union; low pay, non-tech",
+    "flag": "",
+    "rated": "2026-12-15"
+  },
   "Freedom Technology Solutions Group, LLC": {
     "tier": "skip",
     "reason": "Small Annapolis Junction contractor",
@@ -958,6 +982,12 @@
     "reason": "Makes Predator/Reaper military drones.",
     "flag": "defense (military drones)",
     "rated": "2026-11-12"
+  },
+  "GitLab": {
+    "tier": "solid",
+    "reason": "Reputable DevOps platform; remote-friendly, decent pay",
+    "flag": "",
+    "rated": "2026-12-15"
   },
   "Goldman Sachs": {
     "tier": "solid",
@@ -1337,6 +1367,12 @@
     "flag": "",
     "rated": "2026-11-18"
   },
+  "Lazarus AI": {
+    "tier": "pass",
+    "reason": "Small AI startup; forward-deployed role, unremarkable",
+    "flag": "",
+    "rated": "2026-12-15"
+  },
   "LeoLabs": {
     "tier": "solid",
     "reason": "Space-object tracking radar startup; interesting embedded work.",
@@ -1619,6 +1655,12 @@
     "flag": "",
     "rated": "2026-11-10"
   },
+  "NetJets": {
+    "tier": "pass",
+    "reason": "Private aviation company; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-15"
+  },
   "New Jersey Department of Transportation": {
     "tier": "pass",
     "reason": "State government agency; low pay",
@@ -1841,6 +1883,12 @@
     "flag": "",
     "rated": "2026-10-30"
   },
+  "Procore Technologies": {
+    "tier": "solid",
+    "reason": "Established construction software company; decent pay",
+    "flag": "",
+    "rated": "2026-12-15"
+  },
   "Prosync": {
     "tier": "skip",
     "reason": "Unknown small company in Annapolis Junction",
@@ -2009,6 +2057,12 @@
     "flag": "",
     "rated": "2026-10-31"
   },
+  "Rocket Companies": {
+    "tier": "pass",
+    "reason": "Mortgage lender; matches existing Rocket rating",
+    "flag": "",
+    "rated": "2026-12-15"
+  },
   "Rocket Lab": {
     "tier": "solid",
     "reason": "Reputable launch and spacecraft company",
@@ -2050,6 +2104,12 @@
     "reason": "Game studio building fighting-game tech",
     "flag": "",
     "rated": "2026-12-08"
+  },
+  "Ryan": {
+    "tier": "pass",
+    "reason": "Tax consulting firm; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-15"
   },
   "S&C Electric Company": {
     "tier": "pass",
@@ -2585,6 +2645,12 @@
     "flag": "",
     "rated": "2026-11-04"
   },
+  "Versar Global Solutions": {
+    "tier": "skip",
+    "reason": "Government/DoD services contractor",
+    "flag": "defense/government contractor",
+    "rated": "2026-12-15"
+  },
   "VestweII": {
     "tier": "solid",
     "reason": "Vestwell, retirement fintech similar to Human Interest",
@@ -2668,6 +2734,12 @@
     "reason": "Well-funded Austin on-device AI startup",
     "flag": "",
     "rated": "2026-11-24"
+  },
+  "Weekday AI": {
+    "tier": "pass",
+    "reason": "Recruiting/staffing platform listing",
+    "flag": "",
+    "rated": "2026-12-15"
   },
   "Wells Fargo": {
     "tier": "solid",
