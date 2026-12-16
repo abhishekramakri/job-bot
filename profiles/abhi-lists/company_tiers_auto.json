@@ -527,6 +527,12 @@
     "flag": "",
     "rated": "2026-10-30"
   },
+  "Celestica": {
+    "tier": "pass",
+    "reason": "Contract electronics manufacturer; modest software pay",
+    "flag": "",
+    "rated": "2026-12-16"
+  },
   "Charta Health": {
     "tier": "pass",
     "reason": "Small healthcare billing AI startup; unremarkable",
@@ -670,6 +676,12 @@
     "reason": "Christian book publisher, not a tech employer",
     "flag": "",
     "rated": "2026-12-01"
+  },
+  "Culper Technology": {
+    "tier": "skip",
+    "reason": "Annapolis Junction contractor, likely intelligence community",
+    "flag": "likely intelligence-community contractor (Annapolis Junction)",
+    "rated": "2026-12-16"
   },
   "Current": {
     "tier": "pass",
@@ -983,6 +995,12 @@
     "flag": "defense (military drones)",
     "rated": "2026-11-12"
   },
+  "GitHub": {
+    "tier": "strong",
+    "reason": "Microsoft-owned, well-paid, core developer platform",
+    "flag": "Microsoft parent has ICE/military contracts",
+    "rated": "2026-12-16"
+  },
   "GitLab": {
     "tier": "solid",
     "reason": "Reputable DevOps platform; remote-friendly, decent pay",
@@ -994,6 +1012,12 @@
     "reason": "Reputable bank, decent pay; like JPMorgan/Citi",
     "flag": "",
     "rated": "2026-11-11"
+  },
+  "Gorbel": {
+    "tier": "pass",
+    "reason": "Crane/material-handling manufacturer, non-tech",
+    "flag": "",
+    "rated": "2026-12-16"
   },
   "Government Tactical Solutions, LLC": {
     "tier": "skip",
@@ -1157,6 +1181,12 @@
     "flag": "",
     "rated": "2026-11-03"
   },
+  "Impiricus": {
+    "tier": "pass",
+    "reason": "Small pharma-marketing healthcare startup",
+    "flag": "",
+    "rated": "2026-12-16"
+  },
   "Indeed": {
     "tier": "solid",
     "reason": "Established job-search tech company with decent pay",
@@ -1234,6 +1264,12 @@
     "reason": "Truck maker; not a tech employer",
     "flag": "",
     "rated": "2026-11-13"
+  },
+  "J-Mack Technologies, LLC": {
+    "tier": "pass",
+    "reason": "Small IT services/contracting shop",
+    "flag": "",
+    "rated": "2026-12-16"
   },
   "JASINT Innovative Solutions": {
     "tier": "skip",
@@ -1613,6 +1649,12 @@
     "flag": "",
     "rated": "2026-12-10"
   },
+  "N2IA Technologies": {
+    "tier": "pass",
+    "reason": "Small IT contractor; part-time role",
+    "flag": "",
+    "rated": "2026-12-16"
+  },
   "NASA Jet Propulsion Laboratory": {
     "tier": "solid",
     "reason": "Prestigious NASA lab; space-science missions",
@@ -1684,6 +1726,18 @@
     "reason": "Well-funded warehouse robotics startup",
     "flag": "",
     "rated": "2026-10-30"
+  },
+  "Nordson": {
+    "tier": "pass",
+    "reason": "Industrial equipment manufacturer, less software-focused",
+    "flag": "",
+    "rated": "2026-12-16"
+  },
+  "Nordson Corporation": {
+    "tier": "pass",
+    "reason": "Industrial equipment manufacturer, less software-focused",
+    "flag": "",
+    "rated": "2026-12-16"
   },
   "Northmarq": {
     "tier": "pass",
@@ -2314,6 +2368,12 @@
     "reason": "Mortgage lender, not a tech employer",
     "flag": "",
     "rated": "2026-11-02"
+  },
+  "Super Micro Computer": {
+    "tier": "pass",
+    "reason": "Same as Supermicro, rated pass",
+    "flag": "",
+    "rated": "2026-12-16"
   },
   "Sur La Table": {
     "tier": "pass",
