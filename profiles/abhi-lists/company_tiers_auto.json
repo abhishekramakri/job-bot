@@ -77,6 +77,12 @@
     "flag": "",
     "rated": "2026-12-12"
   },
+  "Aeris": {
+    "tier": "pass",
+    "reason": "Mid-size IoT connectivity company; unremarkable.",
+    "flag": "",
+    "rated": "2026-12-17"
+  },
   "Akeneo": {
     "tier": "pass",
     "reason": "Mid-size product-information management SaaS; unremarkable",
@@ -208,6 +214,12 @@
     "reason": "Small energy-market analytics software firm; unremarkable",
     "flag": "",
     "rated": "2026-11-06"
+  },
+  "Ascend Learning": {
+    "tier": "pass",
+    "reason": "Edtech/test-prep company; modest pay.",
+    "flag": "",
+    "rated": "2026-12-17"
   },
   "Aspen Technology": {
     "tier": "solid",
@@ -424,6 +436,12 @@
     "reason": "Unremarkable small company",
     "flag": "",
     "rated": "2026-11-04"
+  },
+  "Bytoa": {
+    "tier": "skip",
+    "reason": "Small unknown contractor in Annapolis Junction.",
+    "flag": "likely intelligence-community contractor (Annapolis Junction)",
+    "rated": "2026-12-17"
   },
   "CAE": {
     "tier": "skip",
@@ -947,6 +965,12 @@
     "flag": "",
     "rated": "2026-12-04"
   },
+  "Five Rings": {
+    "tier": "strong",
+    "reason": "Top quant trading firm (Five Rings Capital).",
+    "flag": "",
+    "rated": "2026-12-17"
+  },
   "Fortune": {
     "tier": "creative",
     "reason": "Well-known business media publication",
@@ -1132,6 +1156,12 @@
     "reason": "EchoStar satellite internet unit; unremarkable pay.",
     "flag": "",
     "rated": "2026-11-17"
+  },
+  "Human Resources Research Organization (HumRRO)": {
+    "tier": "pass",
+    "reason": "Nonprofit HR research org; non-tech, modest pay.",
+    "flag": "",
+    "rated": "2026-12-17"
   },
   "Humana": {
     "tier": "pass",
@@ -1409,6 +1439,12 @@
     "flag": "",
     "rated": "2026-12-15"
   },
+  "Lean TECHniques": {
+    "tier": "pass",
+    "reason": "Software consulting shop.",
+    "flag": "",
+    "rated": "2026-12-17"
+  },
   "LeoLabs": {
     "tier": "solid",
     "reason": "Space-object tracking radar startup; interesting embedded work.",
@@ -1541,6 +1577,12 @@
     "flag": "",
     "rated": "2026-11-13"
   },
+  "McDonald's": {
+    "tier": "pass",
+    "reason": "Non-tech employer; corporate IT.",
+    "flag": "",
+    "rated": "2026-12-17"
+  },
   "Medtronic": {
     "tier": "pass",
     "reason": "Medical device giant; pay and engineering culture are average.",
@@ -1648,6 +1690,12 @@
     "reason": "Operates Chaturbate, an adult webcam site.",
     "flag": "",
     "rated": "2026-12-10"
+  },
+  "Multiply Labs": {
+    "tier": "pass",
+    "reason": "Small pharma-robotics startup; unremarkable.",
+    "flag": "",
+    "rated": "2026-12-17"
   },
   "N2IA Technologies": {
     "tier": "pass",
@@ -2074,6 +2122,12 @@
     "reason": "Well-funded, respected cloud hosting platform",
     "flag": "",
     "rated": "2026-11-02"
+  },
+  "Republic Services": {
+    "tier": "pass",
+    "reason": "Waste management company; non-tech.",
+    "flag": "",
+    "rated": "2026-12-17"
   },
   "Reqpedia": {
     "tier": "pass",
@@ -2567,6 +2621,12 @@
     "flag": "",
     "rated": "2026-12-02"
   },
+  "Trimble": {
+    "tier": "solid",
+    "reason": "Established geospatial/construction tech company.",
+    "flag": "some military GPS/government work",
+    "rated": "2026-12-17"
+  },
   "Trinzic": {
     "tier": "skip",
     "reason": "Small contractor beside Wright-Patterson AFB",
@@ -2836,6 +2896,12 @@
     "reason": "Well-funded wearables company; decent Boston pay",
     "flag": "",
     "rated": "2026-11-10"
+  },
+  "Wiley": {
+    "tier": "pass",
+    "reason": "Academic publisher; non-tech, modest pay.",
+    "flag": "",
+    "rated": "2026-12-17"
   },
   "Wolters Kluwer": {
     "tier": "pass",
