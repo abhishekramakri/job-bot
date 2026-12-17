@@ -25,6 +25,8 @@ HEADERS = {
 STALE_DAYS = 14
 
 US_LOCATION_RE = re.compile(r"\bunited states\b|\bu\.s\.a?\.?\b|\busa\b", re.IGNORECASE)
+# A bare "US" ("US", "US - Remote"). Case-sensitive so the word "us" in prose doesn't count.
+US_CODE_RE = re.compile(r"(?<![A-Za-z])US(?![A-Za-z])")
 
 US_STATE_ABBREVS = {
     "AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "FL", "GA", "HI", "ID", "IL", "IN",
@@ -90,7 +92,7 @@ def is_us_job(job):
     lower = text.lower()
     if NON_US_COUNTRY_RE.search(lower):
         return False
-    if US_LOCATION_RE.search(lower):
+    if US_LOCATION_RE.search(lower) or US_CODE_RE.search(text):
         return True
     if any(re.search(rf"\b{re.escape(name)}\b", lower) for name in US_STATE_NAMES):
         return True
@@ -119,7 +121,7 @@ METRO_REGEX = {
             "mountlake terrace", "mukilteo", "puyallup", "bremerton",
             "snohomish", "monroe",
         },
-        ["greater seattle", "seattle metro", "puget sound"],
+        ["greater seattle", "seattle metro", "puget sound", "sea"],
     ),
     "san francisco": _metro_re(
         {
@@ -132,7 +134,7 @@ METRO_REGEX = {
             "san ramon", "concord", "richmond", "hayward", "union city",
             "morgan hill", "los altos", "belmont", "millbrae",
         },
-        ["bay area", "sf bay area", "silicon valley"],
+        ["bay area", "sf bay area", "silicon valley", "sf"],
     ),
     "chicago": _metro_re(
         {
@@ -248,6 +250,9 @@ def fetch_greenhouse(company):
                 "title": j["title"],
                 "url": j.get("absolute_url", ""),
                 "location": location,
+                # Tried when the location text can't be placed (Stripe writes "N/A",
+                # "NYC-Privy"), since the office name usually can ("US").
+                "other_locations": [x for o in offices for x in (o.get("name"), o.get("location")) if x],
                 "posted_ts": parse_iso_date(j.get("first_published")),
                 "description": strip_html(j.get("content", "")),
             }
@@ -267,6 +272,9 @@ def fetch_lever(company):
             "title": j.get("text", ""),
             "url": j.get("hostedUrl", ""),
             "country_code": j.get("country"),
+            # City filters (e.g. Seattle) need place names, not just the country code.
+            "location": (j.get("categories") or {}).get("location", ""),
+            "other_locations": (j.get("categories") or {}).get("allLocations") or [],
             "description": strip_html(j.get("descriptionPlain") or j.get("description", "")),
         }
         for j in jobs
@@ -468,13 +476,15 @@ def fetch_workable(company):
     result = []
     for j in jobs:
         locations = j.get("locations") or []
-        country_code = locations[0].get("countryCode") if locations else None
+        # A posting can list several countries; use a US one if there is one, not just the first.
+        primary = next((loc for loc in locations if loc.get("countryCode") == "US"), locations[0] if locations else {})
         result.append(
             {
                 "id": j.get("shortcode", ""),
                 "title": j.get("title", ""),
                 "url": j.get("url", ""),
-                "country_code": country_code,
+                "country_code": primary.get("countryCode"),
+                "location": ", ".join(x for x in (primary.get("city"), primary.get("region"), primary.get("country")) if x),
             }
         )
     return result
@@ -1048,14 +1058,24 @@ def fetch_workday(company):
     return jobs
 
 
-def fetch_workday_description(job, company):
+def fetch_workday_posting(job, company):
     host = company["host"]
     tenant = company["tenant"]
     site = company["site"]
     path = job["id"]
     resp = request_with_retry("GET", f"https://{host}/wday/cxs/{tenant}/{site}{path}", timeout=20)
-    info = resp.json().get("jobPostingInfo", {})
-    return strip_html(info.get("jobDescription", ""))
+    return resp.json().get("jobPostingInfo", {})
+
+
+def fetch_workday_description(job, company):
+    return strip_html(fetch_workday_posting(job, company).get("jobDescription", ""))
+
+
+def fetch_workday_locations(job, company):
+    info = fetch_workday_posting(job, company)
+    # Saved so the years check doesn't fetch the same posting again.
+    job["description"] = strip_html(info.get("jobDescription", ""))
+    return [loc for loc in [info.get("location"), *(info.get("additionalLocations") or [])] if loc]
 
 
 def fetch_smartrecruiters_description(job, company):
@@ -1102,6 +1122,13 @@ DESCRIPTION_FETCHERS = {
     "whatnot": fetch_whatnot_description,
     "apple": fetch_apple_description,
     "snap": fetch_snap_description,
+}
+
+# Some job lists give a placeholder like "2 Locations" instead of the places, which
+# reads as not-US. For these ATSes the posting itself lists every location.
+LOCATION_PLACEHOLDER_RE = re.compile(r"^\s*\d+\s+locations?\s*$", re.IGNORECASE)
+LOCATION_FETCHERS = {
+    "workday": fetch_workday_locations,
 }
 
 
@@ -1249,6 +1276,24 @@ def exceeds_experience_cap(text, cap, context_window=60):
     return False
 
 
+def location_passes(job, company, location_check):
+    """True if any of the job's locations passes the profile's location check. When
+    the job list only gave a placeholder like "2 Locations", looks up the real ones."""
+    if location_check(job):
+        return True
+    if any(location_check({**job, "location": loc}) for loc in job.get("other_locations", [])):
+        return True
+    location_fetcher = LOCATION_FETCHERS.get(company["ats"])
+    if not (location_fetcher and LOCATION_PLACEHOLDER_RE.match(job.get("location") or "")):
+        return False
+    locations = location_fetcher(job, company)
+    # Checked one at a time: a non-US country anywhere in a joined string reads as not-US.
+    if not any(location_check({**job, "location": loc}) for loc in locations):
+        return False
+    job["location"] = " / ".join(locations)
+    return True
+
+
 def send_discord_alert(company, job):
     if not WEBHOOK_URL:
         print(f"[no webhook set] would alert: {company} - {job['title']}")
@@ -1331,9 +1376,15 @@ def main():
             posted_ts = job.get("posted_ts")
             if posted_ts is not None and posted_ts < stale_cutoff:
                 continue
-            if not location_check(job):
-                continue
             if not title_passes_filter(job["title"], exclude_re, include_keywords, require_keywords):
+                continue
+            try:
+                if not location_passes(job, company, location_check):
+                    continue
+            except Exception as e:
+                print(f"[warn] {name}: location fetch failed for {job['id']!r}: {e}", file=sys.stderr)
+                # Not added to seen, so the next poll tries again.
+                current_ids.discard(job["id"])
                 continue
             if max_years_experience is not None:
                 description = job.get("description", "")

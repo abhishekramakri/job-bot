@@ -1,6 +1,6 @@
 {
   "max_years_experience": 1,
-  "exclude_regex": "\\b(senior|sr\\.?|staff|principal|lead|manager|mgr|director|head of|vp|vice president|chief|group product manager|gpm|ii|iii|iv|v)\\b|\\bl[2-9]\\b|\\blevel\\s*[2-9]\\b|\\b[2-9]\\b",
+  "exclude_regex": "\\b(senior|sr\\.?|staff|principal|lead|manager|mgr|director|head of|vp|vice president|chief|group product manager|gpm)\\b|(?<![-/])\\b(ii|iii|iv|v)\\b|\\bl[2-9]\\b|\\blevel\\s*[2-9]\\b|(?<![-/])\\b[2-9]\\b",
   "include_keywords": [
     "software engineer",
     "software developer",
@@ -14,6 +14,19 @@
     "audio",
     "multimedia",
     "dsp",
-    "sound engineer"
+    "sound engineer",
+    "software dev engineer",
+    "software design engineer",
+    "sw engineer",
+    "programmer",
+    "gameplay engineer",
+    "frontend",
+    "front-end",
+    "front end",
+    "ios engineer",
+    "ios developer",
+    "android engineer",
+    "android developer",
+    "mobile engineer"
   ]
 }
