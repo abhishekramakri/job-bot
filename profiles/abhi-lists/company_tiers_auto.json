@@ -95,6 +95,12 @@
     "flag": "likely intelligence-community contractor (Annapolis Junction)",
     "rated": "2026-12-01"
   },
+  "Albertsons Companies": {
+    "tier": "pass",
+    "reason": "Grocery chain, non-tech employer",
+    "flag": "",
+    "rated": "2026-12-18"
+  },
   "Algoworks": {
     "tier": "pass",
     "reason": "Outsourcing/staffing-style software services shop",
@@ -118,6 +124,12 @@
     "reason": "Navy undersea warfare support contractor near NUWC Newport",
     "flag": "defense contractor (Navy)",
     "rated": "2026-11-04"
+  },
+  "Alutiiq, LLC": {
+    "tier": "skip",
+    "reason": "Alaska Native government/defense contractor, Colorado Springs",
+    "flag": "defense/government contractor",
+    "rated": "2026-12-18"
   },
   "Amazon Web Services (AWS)": {
     "tier": "strong",
@@ -226,6 +238,12 @@
     "reason": "Same as AspenTech; industrial process software",
     "flag": "",
     "rated": "2026-11-01"
+  },
+  "AssetMark": {
+    "tier": "pass",
+    "reason": "Wealth-management platform, unremarkable for SWE",
+    "flag": "",
+    "rated": "2026-12-18"
   },
   "Astrolab": {
     "tier": "solid",
@@ -395,6 +413,12 @@
     "flag": "",
     "rated": "2026-10-31"
   },
+  "Boston Engineering": {
+    "tier": "pass",
+    "reason": "Small engineering consultancy with some defense work",
+    "flag": "",
+    "rated": "2026-12-18"
+  },
   "Boston Scientific": {
     "tier": "pass",
     "reason": "Medical device maker; modest software pay",
@@ -460,6 +484,12 @@
     "reason": "IT consulting body shop",
     "flag": "",
     "rated": "2026-11-07"
+  },
+  "CHAMP": {
+    "tier": "pass",
+    "reason": "Small vehicle-title software company",
+    "flag": "",
+    "rated": "2026-12-18"
   },
   "CHEP": {
     "tier": "pass",
@@ -713,6 +743,12 @@
     "flag": "",
     "rated": "2026-11-11"
   },
+  "Cyngyn": {
+    "tier": "pass",
+    "reason": "Small autonomous industrial vehicle startup",
+    "flag": "",
+    "rated": "2026-12-18"
+  },
   "DHI Group": {
     "tier": "solid",
     "reason": "Dice job-board parent; modest but stable tech employer.",
@@ -748,6 +784,12 @@
     "reason": "Unremarkable small PHP/.NET shop",
     "flag": "",
     "rated": "2026-12-02"
+  },
+  "Datalab USA": {
+    "tier": "pass",
+    "reason": "Small marketing analytics firm",
+    "flag": "",
+    "rated": "2026-12-18"
   },
   "Deel": {
     "tier": "solid",
@@ -857,6 +899,12 @@
     "flag": "",
     "rated": "2026-12-11"
   },
+  "Empower": {
+    "tier": "pass",
+    "reason": "Retirement services financial firm",
+    "flag": "",
+    "rated": "2026-12-18"
+  },
   "Empower Pharmacy": {
     "tier": "pass",
     "reason": "Compounding pharmacy, non-tech employer",
@@ -886,6 +934,12 @@
     "reason": "Mid-tier identity/card-printing company; unexciting",
     "flag": "",
     "rated": "2026-12-11"
+  },
+  "Epsilon Systems Solutions, Inc.": {
+    "tier": "skip",
+    "reason": "Navy/defense engineering contractor",
+    "flag": "defense contractor",
+    "rated": "2026-12-18"
   },
   "Ericsson": {
     "tier": "solid",
@@ -1000,6 +1054,18 @@
     "reason": "Sterling VA intelligence/defense contractor.",
     "flag": "intelligence-community contractor",
     "rated": "2026-12-09"
+  },
+  "Gauntlet": {
+    "tier": "skip",
+    "reason": "DeFi risk-management firm",
+    "flag": "crypto (DeFi risk management)",
+    "rated": "2026-12-18"
+  },
+  "Gauntlet Networks": {
+    "tier": "skip",
+    "reason": "DeFi risk-management firm",
+    "flag": "crypto (DeFi risk management)",
+    "rated": "2026-12-18"
   },
   "Gen II Fund Services": {
     "tier": "pass",
@@ -1223,6 +1289,12 @@
     "flag": "",
     "rated": "2026-11-24"
   },
+  "InstaLILY AI": {
+    "tier": "pass",
+    "reason": "Consistent with InstaLILY hand rating",
+    "flag": "",
+    "rated": "2026-12-18"
+  },
   "Instrumental Inc.": {
     "tier": "solid",
     "reason": "VC-backed manufacturing AI inspection startup",
@@ -1319,6 +1391,12 @@
     "flag": "",
     "rated": "2026-11-13"
   },
+  "JT4": {
+    "tier": "skip",
+    "reason": "Air Force test range contractor",
+    "flag": "defense contractor (military test ranges)",
+    "rated": "2026-12-18"
+  },
   "Jamf": {
     "tier": "solid",
     "reason": "Established Apple device-management software company.",
@@ -1397,6 +1475,12 @@
     "flag": "",
     "rated": "2026-11-19"
   },
+  "Kitsap Credit Union": {
+    "tier": "pass",
+    "reason": "Small credit union, non-tech",
+    "flag": "",
+    "rated": "2026-12-18"
+  },
   "Koch Industries": {
     "tier": "pass",
     "reason": "Industrial conglomerate; not a tech employer",
@@ -1414,6 +1498,12 @@
     "reason": "Heavy equipment manufacturer; non-tech employer",
     "flag": "",
     "rated": "2026-12-12"
+  },
+  "Koniag": {
+    "tier": "skip",
+    "reason": "Alaska Native federal/defense contractor",
+    "flag": "government/defense contractor",
+    "rated": "2026-12-18"
   },
   "L&T Technology Services": {
     "tier": "pass",
@@ -1450,6 +1540,12 @@
     "reason": "Space-object tracking radar startup; interesting embedded work.",
     "flag": "space domain awareness work for Space Force/defense",
     "rated": "2026-12-04"
+  },
+  "Leonardo DRS": {
+    "tier": "skip",
+    "reason": "Defense electronics, radar software",
+    "flag": "defense",
+    "rated": "2026-12-18"
   },
   "Liberty Mutual Insurance": {
     "tier": "pass",
@@ -1793,6 +1889,12 @@
     "flag": "",
     "rated": "2026-12-08"
   },
+  "Northwestern Medicine": {
+    "tier": "pass",
+    "reason": "Hospital system, non-tech employer",
+    "flag": "",
+    "rated": "2026-12-18"
+  },
   "Northwestern Mutual": {
     "tier": "pass",
     "reason": "Insurance company; non-tech employer",
@@ -1822,6 +1924,12 @@
     "reason": "Hanover MD role is in its government/defense segment",
     "flag": "defense contractor (Navy/government work near Fort Meade)",
     "rated": "2026-11-04"
+  },
+  "Oddball": {
+    "tier": "pass",
+    "reason": "Federal digital-services consultancy",
+    "flag": "",
+    "rated": "2026-12-18"
   },
   "Odyssey Space Research, LLC": {
     "tier": "pass",
@@ -1942,6 +2050,12 @@
     "reason": "Nonprofit social services agency; low pay.",
     "flag": "",
     "rated": "2026-12-09"
+  },
+  "Philadelphia Housing Authority": {
+    "tier": "pass",
+    "reason": "Local government agency, low pay",
+    "flag": "",
+    "rated": "2026-12-18"
   },
   "Phoenix Defense": {
     "tier": "skip",
@@ -2315,6 +2429,12 @@
     "flag": "",
     "rated": "2026-11-25"
   },
+  "Sherwin-Williams": {
+    "tier": "pass",
+    "reason": "Paint manufacturer, non-tech",
+    "flag": "",
+    "rated": "2026-12-18"
+  },
   "Siemens Healthineers": {
     "tier": "pass",
     "reason": "Medical devices; enterprise .NET role, middling pay",
@@ -2416,6 +2536,12 @@
     "reason": "State government job; low pay",
     "flag": "",
     "rated": "2026-12-08"
+  },
+  "Steelhead Technologies": {
+    "tier": "pass",
+    "reason": "Small manufacturing software company",
+    "flag": "",
+    "rated": "2026-12-18"
   },
   "Sun West Mortgage Company, Inc.": {
     "tier": "pass",
@@ -2560,6 +2686,12 @@
     "reason": "Small machining-simulation software company",
     "flag": "",
     "rated": "2026-12-08"
+  },
+  "Thomson Reuters": {
+    "tier": "solid",
+    "reason": "Reputable information/legal-tech company, decent pay",
+    "flag": "CLEAR data product sold to ICE",
+    "rated": "2026-12-18"
   },
   "Thoughtworks": {
     "tier": "pass",
