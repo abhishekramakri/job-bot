@@ -143,6 +143,12 @@
     "flag": "",
     "rated": "2026-11-07"
   },
+  "American Student Assistance": {
+    "tier": "pass",
+    "reason": "Student-loan nonprofit; not a tech employer, modest pay.",
+    "flag": "",
+    "rated": "2026-12-19"
+  },
   "Amphenol": {
     "tier": "pass",
     "reason": "Connector manufacturer; internal IT role",
@@ -454,6 +460,12 @@
     "reason": "Construction-lending fintech; unremarkable",
     "flag": "",
     "rated": "2026-10-31"
+  },
+  "Bullzeye Equipment & Supply": {
+    "tier": "pass",
+    "reason": "Small equipment supplier; not a tech company.",
+    "flag": "",
+    "rated": "2026-12-19"
   },
   "BusinessRate": {
     "tier": "pass",
@@ -784,6 +796,12 @@
     "reason": "Unremarkable small PHP/.NET shop",
     "flag": "",
     "rated": "2026-12-02"
+  },
+  "Daimler Truck North America": {
+    "tier": "pass",
+    "reason": "Truck maker; IT role, not a tech employer.",
+    "flag": "",
+    "rated": "2026-12-19"
   },
   "Datalab USA": {
     "tier": "pass",
@@ -1396,6 +1414,12 @@
     "reason": "Air Force test range contractor",
     "flag": "defense contractor (military test ranges)",
     "rated": "2026-12-18"
+  },
+  "Jack Henry": {
+    "tier": "pass",
+    "reason": "Bank-software vendor; average pay, unexciting.",
+    "flag": "",
+    "rated": "2026-12-19"
   },
   "Jamf": {
     "tier": "solid",
@@ -2632,6 +2656,12 @@
     "reason": "Consumer networking hardware; middling pay",
     "flag": "",
     "rated": "2026-11-11"
+  },
+  "Tampa General Hospital": {
+    "tier": "pass",
+    "reason": "Hospital; not a tech employer.",
+    "flag": "",
+    "rated": "2026-12-19"
   },
   "Tandem Diabetes Care": {
     "tier": "pass",
