@@ -1073,6 +1073,12 @@
     "flag": "intelligence-community contractor",
     "rated": "2026-12-09"
   },
+  "Game Companies": {
+    "tier": "creative",
+    "reason": "Appears to be a games company; creator monetization role",
+    "flag": "",
+    "rated": "2026-12-20"
+  },
   "Gauntlet": {
     "tier": "skip",
     "reason": "DeFi risk-management firm",
@@ -1132,6 +1138,12 @@
     "reason": "Defense contractor supporting NSWC Crane",
     "flag": "defense contractor",
     "rated": "2026-12-08"
+  },
+  "Graf Research": {
+    "tier": "skip",
+    "reason": "Hardware security/EDA research for DoD near Wright-Patterson",
+    "flag": "defense contractor (DoD microelectronics security)",
+    "rated": "2026-12-20"
   },
   "Grant PUD": {
     "tier": "pass",
@@ -1828,6 +1840,12 @@
     "reason": "Prestigious NASA lab; space-science missions",
     "flag": "",
     "rated": "2026-11-03"
+  },
+  "NYC Department of Health and Mental Hygiene": {
+    "tier": "pass",
+    "reason": "City government agency; non-tech, lower pay",
+    "flag": "",
+    "rated": "2026-12-20"
   },
   "National Grid": {
     "tier": "pass",
