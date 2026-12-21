@@ -623,6 +623,12 @@
     "flag": "",
     "rated": "2026-11-06"
   },
+  "City of New York": {
+    "tier": "pass",
+    "reason": "Government employer; non-tech, lower pay than tech",
+    "flag": "",
+    "rated": "2026-12-21"
+  },
   "Cla-Val": {
     "tier": "pass",
     "reason": "Industrial valve manufacturer; not a tech employer.",
