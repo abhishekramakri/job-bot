@@ -119,6 +119,12 @@
     "flag": "",
     "rated": "2026-11-03"
   },
+  "Alloy Partners": {
+    "tier": "pass",
+    "reason": "Small venture studio; unremarkable for new-grad engineers",
+    "flag": "",
+    "rated": "2026-12-22"
+  },
   "Altron, Inc.": {
     "tier": "skip",
     "reason": "Navy undersea warfare support contractor near NUWC Newport",
@@ -983,6 +989,12 @@
     "flag": "defense/intelligence-community contractor",
     "rated": "2026-12-08"
   },
+  "Everlaw": {
+    "tier": "solid",
+    "reason": "Reputable legal-tech company with good pay and engineering culture",
+    "flag": "e-discovery customers include government agencies and prosecutors",
+    "rated": "2026-12-22"
+  },
   "Everwatch": {
     "tier": "skip",
     "reason": "Intelligence contractor based in Annapolis Junction",
@@ -1048,6 +1060,12 @@
     "reason": "Top quant trading firm (Five Rings Capital).",
     "flag": "",
     "rated": "2026-12-17"
+  },
+  "ForeFlight": {
+    "tier": "solid",
+    "reason": "Well-regarded aviation app maker with a strong product",
+    "flag": "formerly Boeing-owned (sold to Thoma Bravo in 2025); has military aviation customers",
+    "rated": "2026-12-22"
   },
   "Fortune": {
     "tier": "creative",
@@ -1295,6 +1313,12 @@
     "flag": "",
     "rated": "2026-12-09"
   },
+  "IXOPAY": {
+    "tier": "pass",
+    "reason": "Small, unremarkable payments orchestration company",
+    "flag": "",
+    "rated": "2026-12-22"
+  },
   "Ian, Evan & Alexander Corporation (IEA)": {
     "tier": "skip",
     "reason": "Small Annapolis Junction contractor",
@@ -1360,6 +1384,12 @@
     "reason": "NYSE owner; stable exchange/fintech engineering.",
     "flag": "large investment in Polymarket (crypto prediction market)",
     "rated": "2026-11-12"
+  },
+  "Intermountain Health": {
+    "tier": "pass",
+    "reason": "Regional hospital system; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-22"
   },
   "Internet Brands": {
     "tier": "pass",
@@ -2393,6 +2423,12 @@
     "flag": "",
     "rated": "2026-11-18"
   },
+  "SEI": {
+    "tier": "pass",
+    "reason": "Financial services or consulting firm; not an exciting tech employer",
+    "flag": "",
+    "rated": "2026-12-22"
+  },
   "SMX": {
     "tier": "skip",
     "reason": "Government contractor hiring in Huntsville",
@@ -2693,6 +2729,12 @@
     "flag": "",
     "rated": "2026-11-19"
   },
+  "Tastylive": {
+    "tier": "pass",
+    "reason": "Small financial media network focused on options-trading content",
+    "flag": "",
+    "rated": "2026-12-22"
+  },
   "Teradata": {
     "tier": "solid",
     "reason": "Established data-warehouse company; stable but less exciting",
@@ -2969,6 +3011,12 @@
     "flag": "",
     "rated": "2026-11-26"
   },
+  "Virginia Tech": {
+    "tier": "pass",
+    "reason": "University employer; lower pay, non-tech",
+    "flag": "",
+    "rated": "2026-12-22"
+  },
   "Vitu": {
     "tier": "pass",
     "reason": "Small vehicle-registration software company",
@@ -3202,5 +3250,11 @@
     "reason": "Established partnership-marketing SaaS company",
     "flag": "affiliate/ad tracking tech",
     "rated": "2026-11-02"
+  },
+  "tastytrade": {
+    "tier": "solid",
+    "reason": "Established retail options brokerage with decent Chicago fintech pay",
+    "flag": "offers crypto trading; promotes high-risk retail options and futures trading",
+    "rated": "2026-12-22"
   }
 }
