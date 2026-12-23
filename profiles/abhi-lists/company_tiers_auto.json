@@ -335,6 +335,12 @@
     "flag": "",
     "rated": "2026-12-01"
   },
+  "Backstage": {
+    "tier": "creative",
+    "reason": "Casting and talent platform for film, TV and voice work",
+    "flag": "",
+    "rated": "2026-12-23"
+  },
   "Baltimore County Public Schools": {
     "tier": "pass",
     "reason": "School district ERP role; non-tech, low pay",
@@ -592,6 +598,12 @@
     "reason": "Health insurer; non-tech employer",
     "flag": "",
     "rated": "2026-10-30"
+  },
+  "Cast & Crew": {
+    "tier": "creative",
+    "reason": "Payroll and production software for film and TV industry",
+    "flag": "",
+    "rated": "2026-12-23"
   },
   "Celestica": {
     "tier": "pass",
@@ -1001,6 +1013,12 @@
     "flag": "intelligence-community contractor",
     "rated": "2026-11-06"
   },
+  "Excellus BCBS": {
+    "tier": "pass",
+    "reason": "Regional health insurer; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-23"
+  },
   "Expedition Technology": {
     "tier": "skip",
     "reason": "Signal-processing contractor for defense and intelligence, Herndon",
@@ -1012,6 +1030,12 @@
     "reason": "Self-storage company, non-tech employer",
     "flag": "",
     "rated": "2026-11-06"
+  },
+  "FUNDVIEW": {
+    "tier": "pass",
+    "reason": "Small local-government accounting software company",
+    "flag": "",
+    "rated": "2026-12-23"
   },
   "FanDuel": {
     "tier": "skip",
@@ -1072,6 +1096,12 @@
     "reason": "Well-known business media publication",
     "flag": "",
     "rated": "2026-11-02"
+  },
+  "Foundation Medicine": {
+    "tier": "solid",
+    "reason": "Reputable cancer genomics company owned by Roche",
+    "flag": "",
+    "rated": "2026-12-23"
   },
   "Freedom First Credit Union": {
     "tier": "pass",
@@ -1481,6 +1511,12 @@
     "flag": "trades crypto; sued over Terra collapse",
     "rated": "2026-11-27"
   },
+  "January": {
+    "tier": "pass",
+    "reason": "Small debt-collection fintech startup",
+    "flag": "",
+    "rated": "2026-12-23"
+  },
   "John Deere": {
     "tier": "pass",
     "reason": "Industrial manufacturer; average tech pay",
@@ -1552,6 +1588,12 @@
     "reason": "Small credit union, non-tech",
     "flag": "",
     "rated": "2026-12-18"
+  },
+  "Kivo Health": {
+    "tier": "pass",
+    "reason": "Small, little-known virtual pulmonary rehab startup",
+    "flag": "",
+    "rated": "2026-12-23"
   },
   "Koch Industries": {
     "tier": "pass",
@@ -1853,6 +1895,12 @@
     "flag": "",
     "rated": "2026-10-31"
   },
+  "Mudflap": {
+    "tier": "pass",
+    "reason": "Small fuel-discount fintech for truckers",
+    "flag": "",
+    "rated": "2026-12-23"
+  },
   "Multi Media, LLC": {
     "tier": "pass",
     "reason": "Operates Chaturbate, an adult webcam site.",
@@ -2068,6 +2116,12 @@
     "reason": "Specialty pharmacy, non-tech employer",
     "flag": "",
     "rated": "2026-11-07"
+  },
+  "PNC Financial Services": {
+    "tier": "pass",
+    "reason": "Regional bank; non-tech employer with modest pay",
+    "flag": "",
+    "rated": "2026-12-23"
   },
   "Parallel": {
     "tier": "solid",
@@ -2729,6 +2783,12 @@
     "flag": "",
     "rated": "2026-11-19"
   },
+  "Tangram Flex": {
+    "tier": "skip",
+    "reason": "Dayton defense software contractor",
+    "flag": "defense contractor (military systems integration software)",
+    "rated": "2026-12-23"
+  },
   "Tastylive": {
     "tier": "pass",
     "reason": "Small financial media network focused on options-trading content",
@@ -2914,6 +2974,12 @@
     "reason": "Health insurer; non-tech employer",
     "flag": "",
     "rated": "2026-10-30"
+  },
+  "Univera Healthcare": {
+    "tier": "pass",
+    "reason": "Regional health insurer, part of Excellus; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-23"
   },
   "University of Chicago": {
     "tier": "pass",
@@ -3202,6 +3268,12 @@
     "reason": "Ad-tech brand-safety company; unremarkable",
     "flag": "",
     "rated": "2026-10-31"
+  },
+  "Zendrop": {
+    "tier": "pass",
+    "reason": "Small dropshipping e-commerce platform",
+    "flag": "",
+    "rated": "2026-12-23"
   },
   "Zensar": {
     "tier": "pass",
