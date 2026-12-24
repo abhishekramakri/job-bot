@@ -461,6 +461,12 @@
     "flag": "",
     "rated": "2026-11-26"
   },
+  "Broadridge": {
+    "tier": "pass",
+    "reason": "Unexciting financial back-office software with middling pay",
+    "flag": "",
+    "rated": "2026-12-24"
+  },
   "Built": {
     "tier": "pass",
     "reason": "Construction-lending fintech; unremarkable",
@@ -779,6 +785,12 @@
     "flag": "",
     "rated": "2026-11-11"
   },
+  "Cyber B.A.T.": {
+    "tier": "skip",
+    "reason": "Maryland CNO work points to intelligence-community contracting",
+    "flag": "intelligence-community contractor (offensive cyber/CNO)",
+    "rated": "2026-12-24"
+  },
   "Cyngyn": {
     "tier": "pass",
     "reason": "Small autonomous industrial vehicle startup",
@@ -868,6 +880,12 @@
     "reason": "Staffing firm placing engineers at Caterpillar",
     "flag": "",
     "rated": "2026-11-21"
+  },
+  "Dow Chemical Company": {
+    "tier": "pass",
+    "reason": "Chemical manufacturer; software is not the core business",
+    "flag": "",
+    "rated": "2026-12-24"
   },
   "DraftKings": {
     "tier": "skip",
@@ -1121,6 +1139,12 @@
     "flag": "defense/military electronics supplier",
     "rated": "2026-11-20"
   },
+  "Frost": {
+    "tier": "pass",
+    "reason": "Regional Texas bank; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-24"
+  },
   "GRVTY": {
     "tier": "skip",
     "reason": "Sterling VA intelligence/defense contractor.",
@@ -1163,6 +1187,12 @@
     "flag": "defense (military drones)",
     "rated": "2026-11-12"
   },
+  "Genuine Parts Company": {
+    "tier": "pass",
+    "reason": "Auto parts distributor (NAPA); non-tech employer",
+    "flag": "",
+    "rated": "2026-12-24"
+  },
   "GitHub": {
     "tier": "strong",
     "reason": "Microsoft-owned, well-paid, core developer platform",
@@ -1204,6 +1234,12 @@
     "reason": "Rural public utility; low-paying non-tech employer.",
     "flag": "",
     "rated": "2026-12-09"
+  },
+  "GreatAmerica Financial Services": {
+    "tier": "pass",
+    "reason": "Regional equipment-finance company; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-24"
   },
   "Gruve": {
     "tier": "pass",
@@ -1366,6 +1402,12 @@
     "reason": "Well-funded NYC healthtech/teleradiology startup",
     "flag": "",
     "rated": "2026-11-03"
+  },
+  "Immersion Consulting": {
+    "tier": "skip",
+    "reason": "Annapolis consultancy serving mostly defense and federal clients",
+    "flag": "defense/government contractor",
+    "rated": "2026-12-24"
   },
   "Impiricus": {
     "tier": "pass",
@@ -1738,6 +1780,12 @@
     "reason": "Credit union; non-tech, lower pay",
     "flag": "",
     "rated": "2026-11-21"
+  },
+  "Manhattan District Attorney's Office": {
+    "tier": "pass",
+    "reason": "Government prosecutor's office; low pay, non-tech employer",
+    "flag": "",
+    "rated": "2026-12-24"
   },
   "Manheim Dallas-Fort Worth": {
     "tier": "pass",
@@ -2621,6 +2669,18 @@
     "flag": "",
     "rated": "2026-11-03"
   },
+  "Soleo Health": {
+    "tier": "pass",
+    "reason": "Specialty pharmacy and infusion provider; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-24"
+  },
+  "Sophos": {
+    "tier": "solid",
+    "reason": "Established, reputable cybersecurity company with decent pay",
+    "flag": "",
+    "rated": "2026-12-24"
+  },
   "Sorenson": {
     "tier": "pass",
     "reason": "Relay services for deaf users; modest pay",
@@ -2662,6 +2722,12 @@
     "reason": "Small startup selling government-sales software; unremarkable.",
     "flag": "Federal-focused role; helps vendors sell to government",
     "rated": "2026-11-22"
+  },
+  "Starbucks": {
+    "tier": "pass",
+    "reason": "Coffee retailer; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-24"
   },
   "Starkey México": {
     "tier": "creative",
@@ -2872,6 +2938,12 @@
     "reason": "Small startup building websites for home services businesses",
     "flag": "",
     "rated": "2026-12-11"
+  },
+  "Topstep": {
+    "tier": "pass",
+    "reason": "Small futures prop-trading evaluation firm; unremarkable for engineers",
+    "flag": "",
+    "rated": "2026-12-24"
   },
   "Torch Technologies": {
     "tier": "skip",
@@ -3322,6 +3394,12 @@
     "reason": "Established partnership-marketing SaaS company",
     "flag": "affiliate/ad tracking tech",
     "rated": "2026-11-02"
+  },
+  "neurohire.ai": {
+    "tier": "pass",
+    "reason": "Appears to be a small, unremarkable AI recruiting outfit",
+    "flag": "",
+    "rated": "2026-12-24"
   },
   "tastytrade": {
     "tier": "solid",
