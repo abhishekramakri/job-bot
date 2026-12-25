@@ -35,6 +35,12 @@
     "flag": "",
     "rated": "2026-10-30"
   },
+  "AMETEK": {
+    "tier": "pass",
+    "reason": "Industrial instruments conglomerate; unexciting software work, some aerospace and defense.",
+    "flag": "",
+    "rated": "2026-12-25"
+  },
   "AMEWAS": {
     "tier": "skip",
     "reason": "Naval aviation contractor at Patuxent River",
@@ -334,6 +340,12 @@
     "reason": "Berkeley Research Group, a consulting firm",
     "flag": "",
     "rated": "2026-12-01"
+  },
+  "BWXT": {
+    "tier": "skip",
+    "reason": "Naval nuclear reactors and fuel; Erwin site serves defense programs.",
+    "flag": "defense (naval nuclear reactors, nuclear weapons materials)",
+    "rated": "2026-12-25"
   },
   "Backstage": {
     "tier": "creative",
@@ -1150,6 +1162,12 @@
     "reason": "Sterling VA intelligence/defense contractor.",
     "flag": "intelligence-community contractor",
     "rated": "2026-12-09"
+  },
+  "Gainwell Technologies": {
+    "tier": "pass",
+    "reason": "Medicaid IT services contractor; legacy systems and modest pay.",
+    "flag": "",
+    "rated": "2026-12-25"
   },
   "Game Companies": {
     "tier": "creative",
@@ -2477,6 +2495,12 @@
     "flag": "significant defense work (SDA satellites, hypersonic testing)",
     "rated": "2026-10-31"
   },
+  "Rocket Money": {
+    "tier": "pass",
+    "reason": "Budgeting app owned by Rocket, which is already rated pass.",
+    "flag": "",
+    "rated": "2026-12-25"
+  },
   "Rokt": {
     "tier": "solid",
     "reason": "Well-funded e-commerce ad tech; good NYC pay",
@@ -2644,6 +2668,12 @@
     "reason": "Construction hardware manufacturer, not tech",
     "flag": "",
     "rated": "2026-12-01"
+  },
+  "Skyeton": {
+    "tier": "skip",
+    "reason": "Ukrainian maker of military reconnaissance drones.",
+    "flag": "defense (Raybird military drones)",
+    "rated": "2026-12-25"
   },
   "Skyryse": {
     "tier": "solid",
