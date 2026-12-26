@@ -233,6 +233,12 @@
     "flag": "defense contractor",
     "rated": "2026-11-26"
   },
+  "Areté Associates": {
+    "tier": "skip",
+    "reason": "Defense contractor building military sensing and remote-sensing systems.",
+    "flag": "defense contractor",
+    "rated": "2026-12-26"
+  },
   "Argonne National Laboratory": {
     "tier": "solid",
     "reason": "Reputable DOE science lab; modest pay",
@@ -472,6 +478,12 @@
     "reason": "Small Canadian credit-card fintech; unremarkable",
     "flag": "",
     "rated": "2026-11-26"
+  },
+  "Britebound": {
+    "tier": "pass",
+    "reason": "Career-education nonprofit (formerly ASA); not a tech employer.",
+    "flag": "",
+    "rated": "2026-12-26"
   },
   "Broadridge": {
     "tier": "pass",
@@ -2723,6 +2735,12 @@
     "flag": "",
     "rated": "2026-11-24"
   },
+  "Southern Farm Bureau Casualty Insurance Company": {
+    "tier": "pass",
+    "reason": "Regional insurer; non-tech employer with modest pay.",
+    "flag": "",
+    "rated": "2026-12-26"
+  },
   "Space Dynamics Laboratory": {
     "tier": "skip",
     "reason": "Utah State research lab doing mostly DoD/intelligence work",
@@ -2776,6 +2794,12 @@
     "reason": "Small manufacturing software company",
     "flag": "",
     "rated": "2026-12-18"
+  },
+  "Sterling Computers": {
+    "tier": "pass",
+    "reason": "IT reseller mainly serving government; unremarkable for software engineers.",
+    "flag": "",
+    "rated": "2026-12-26"
   },
   "Sun West Mortgage Company, Inc.": {
     "tier": "pass",
@@ -2926,6 +2950,12 @@
     "reason": "Insurance company; non-tech employer.",
     "flag": "",
     "rated": "2026-11-12"
+  },
+  "The Manitowoc Company": {
+    "tier": "pass",
+    "reason": "Crane manufacturer; non-tech industrial employer.",
+    "flag": "",
+    "rated": "2026-12-26"
   },
   "The Tatitlek Corporation": {
     "tier": "skip",
@@ -3130,6 +3160,12 @@
     "reason": "Hot, well-funded AI storage company that pays well",
     "flag": "",
     "rated": "2026-12-01"
+  },
+  "VSolvit": {
+    "tier": "skip",
+    "reason": "Government IT contractor; Norco roles likely support Navy weapons work.",
+    "flag": "defense/government contractor (Navy work in Norco)",
+    "rated": "2026-12-26"
   },
   "Vagaro": {
     "tier": "pass",
