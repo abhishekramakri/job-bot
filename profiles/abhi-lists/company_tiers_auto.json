@@ -287,6 +287,12 @@
     "flag": "likely defense contractor (Huntsville)",
     "rated": "2026-11-07"
   },
+  "Auria": {
+    "tier": "skip",
+    "reason": "Space and missile defense contractor in Colorado Springs",
+    "flag": "defense contractor (space/missile defense)",
+    "rated": "2026-12-27"
+  },
   "Auria Space": {
     "tier": "skip",
     "reason": "Role supports Sentinel ICBM program at Hill AFB",
@@ -340,6 +346,12 @@
     "reason": "Railroad; non-tech employer, modest pay",
     "flag": "",
     "rated": "2026-12-12"
+  },
+  "BOOST LLC": {
+    "tier": "skip",
+    "reason": "Back-office and staffing support for government contractors; Maryland role",
+    "flag": "likely defense/intelligence contractor (Maryland)",
+    "rated": "2026-12-27"
   },
   "BRG": {
     "tier": "pass",
@@ -749,6 +761,12 @@
     "flag": "",
     "rated": "2026-11-14"
   },
+  "Constellium": {
+    "tier": "pass",
+    "reason": "Aluminum manufacturer; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-27"
+  },
   "Contexture": {
     "tier": "pass",
     "reason": "Regional health information exchange nonprofit; modest pay",
@@ -904,6 +922,12 @@
     "reason": "Staffing firm placing engineers at Caterpillar",
     "flag": "",
     "rated": "2026-11-21"
+  },
+  "Donald Danforth Plant Science Center": {
+    "tier": "pass",
+    "reason": "Nonprofit plant research institute; non-tech, likely lower pay",
+    "flag": "",
+    "rated": "2026-12-27"
   },
   "Dow Chemical Company": {
     "tier": "pass",
@@ -1078,6 +1102,12 @@
     "reason": "Small local-government accounting software company",
     "flag": "",
     "rated": "2026-12-23"
+  },
+  "Fairwinds Technologies": {
+    "tier": "skip",
+    "reason": "Military communications contractor near Aberdeen Proving Ground",
+    "flag": "defense contractor (military communications)",
+    "rated": "2026-12-27"
   },
   "FanDuel": {
     "tier": "skip",
@@ -1787,6 +1817,12 @@
     "flag": "",
     "rated": "2026-11-19"
   },
+  "MIT Lincoln Laboratory": {
+    "tier": "skip",
+    "reason": "DoD-funded research lab focused on national security",
+    "flag": "defense research lab",
+    "rated": "2026-12-27"
+  },
   "MSC Industrial Supply Co.": {
     "tier": "pass",
     "reason": "Industrial distributor; non-tech employer.",
@@ -1942,6 +1978,12 @@
     "reason": "Reputable cloud-infrastructure/Kubernetes company, remote",
     "flag": "",
     "rated": "2026-11-11"
+  },
+  "Mobility Ideal Health": {
+    "tier": "pass",
+    "reason": "Small, unremarkable healthcare company",
+    "flag": "",
+    "rated": "2026-12-27"
   },
   "Modern Woodmen of America": {
     "tier": "pass",
@@ -2423,6 +2465,12 @@
     "flag": "intelligence-community contractor",
     "rated": "2026-11-20"
   },
+  "Red Cat Holdings": {
+    "tier": "skip",
+    "reason": "Makes military drones, including Teal's Black Widow",
+    "flag": "defense (military drones)",
+    "rated": "2026-12-27"
+  },
   "Reflex": {
     "tier": "pass",
     "reason": "Small Python web-framework startup; unremarkable",
@@ -2458,6 +2506,12 @@
     "reason": "Likely staffing or recruiting shop",
     "flag": "",
     "rated": "2026-11-04"
+  },
+  "Rhoback": {
+    "tier": "pass",
+    "reason": "Small activewear brand; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-27"
   },
   "Rise Internet": {
     "tier": "pass",
@@ -2561,6 +2615,12 @@
     "flag": "",
     "rated": "2026-11-18"
   },
+  "SEACORP": {
+    "tier": "skip",
+    "reason": "Navy contractor building submarine combat systems",
+    "flag": "defense contractor (Navy combat systems)",
+    "rated": "2026-12-27"
+  },
   "SEI": {
     "tier": "pass",
     "reason": "Financial services or consulting firm; not an exciting tech employer",
@@ -2602,6 +2662,12 @@
     "reason": "Research nonprofit, low pay",
     "flag": "",
     "rated": "2026-11-07"
+  },
+  "Savage Services": {
+    "tier": "pass",
+    "reason": "Logistics and supply chain company; non-tech employer",
+    "flag": "",
+    "rated": "2026-12-27"
   },
   "SchoolsFirst Federal Credit Union": {
     "tier": "pass",
@@ -2927,6 +2993,12 @@
     "flag": "",
     "rated": "2026-11-10"
   },
+  "TetraMem": {
+    "tier": "solid",
+    "reason": "Analog in-memory AI chip startup; interesting compiler work",
+    "flag": "",
+    "rated": "2026-12-27"
+  },
   "TetraMem - Accelerate The World": {
     "tier": "solid",
     "reason": "AI chip startup; compiler work is solid systems experience",
@@ -2950,6 +3022,12 @@
     "reason": "Insurance company; non-tech employer.",
     "flag": "",
     "rated": "2026-11-12"
+  },
+  "The Henry M. Jackson Foundation for the Advancement of Military Medicine": {
+    "tier": "pass",
+    "reason": "Military medical research nonprofit; non-tech, not weapons work",
+    "flag": "",
+    "rated": "2026-12-27"
   },
   "The Manitowoc Company": {
     "tier": "pass",
@@ -3010,6 +3088,12 @@
     "reason": "Huntsville defense contractor",
     "flag": "defense contractor (Army/missile defense)",
     "rated": "2026-11-19"
+  },
+  "Torentify": {
+    "tier": "pass",
+    "reason": "Appears to be a small IT staffing shop",
+    "flag": "",
+    "rated": "2026-12-27"
   },
   "Toshiba Business": {
     "tier": "pass",
