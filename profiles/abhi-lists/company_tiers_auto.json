@@ -2315,6 +2315,12 @@
     "flag": "defense contractor",
     "rated": "2026-11-21"
   },
+  "Pioneering Evolution": {
+    "tier": "skip",
+    "reason": "Small Arlington contractor serving Navy and defense customers.",
+    "flag": "defense contractor",
+    "rated": "2026-12-28"
+  },
   "PowerSchool Group": {
     "tier": "pass",
     "reason": "Edtech firm; low pay; 2024 data breach",
@@ -3106,6 +3112,12 @@
     "reason": "Small Elkhart electronics company",
     "flag": "",
     "rated": "2026-11-21"
+  },
+  "Toyota Automated Logistics": {
+    "tier": "pass",
+    "reason": "Warehouse automation integrator; industrial, not a notable software employer.",
+    "flag": "",
+    "rated": "2026-12-28"
   },
   "Trane Technologies": {
     "tier": "pass",
