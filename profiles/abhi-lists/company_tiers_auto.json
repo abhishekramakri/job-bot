@@ -623,6 +623,12 @@
     "flag": "major crypto ties (custodian for Tether reserves)",
     "rated": "2026-10-31"
   },
+  "Canvas Credit Union": {
+    "tier": "pass",
+    "reason": "Regional credit union; non-tech employer with legacy banking software",
+    "flag": "",
+    "rated": "2026-12-29"
+  },
   "Capgemini Engineering": {
     "tier": "pass",
     "reason": "Consulting/outsourcing body shop.",
@@ -899,6 +905,12 @@
     "flag": "",
     "rated": "2026-10-31"
   },
+  "DigiFlight": {
+    "tier": "skip",
+    "reason": "Defense and intelligence contractor hiring at Fort Meade",
+    "flag": "defense/intelligence contractor (Fort Meade)",
+    "rated": "2026-12-29"
+  },
   "Digital Force Technologies": {
     "tier": "skip",
     "reason": "San Diego mission-systems defense contractor",
@@ -1150,6 +1162,12 @@
     "reason": "Funded AI audit-software startup; decent but less exciting.",
     "flag": "",
     "rated": "2026-12-04"
+  },
+  "Fiery": {
+    "tier": "creative",
+    "reason": "Print, color and imaging software for design and production",
+    "flag": "",
+    "rated": "2026-12-29"
   },
   "Five Rings": {
     "tier": "strong",
@@ -2459,6 +2477,12 @@
     "flag": "",
     "rated": "2026-11-05"
   },
+  "Ramp": {
+    "tier": "strong",
+    "reason": "Well-known, well-paid fintech with strong engineering reputation",
+    "flag": "",
+    "rated": "2026-12-29"
+  },
   "Red Alpha": {
     "tier": "skip",
     "reason": "Annapolis Junction/Columbia MD contractor",
@@ -3197,6 +3221,12 @@
     "flag": "defense (naval warfare systems)",
     "rated": "2026-11-20"
   },
+  "United Airlines": {
+    "tier": "pass",
+    "reason": "Airline; non-tech employer with modest software pay",
+    "flag": "",
+    "rated": "2026-12-29"
+  },
   "UnitedHealth Group": {
     "tier": "pass",
     "reason": "Health insurer; non-tech employer",
@@ -3371,6 +3401,12 @@
     "flag": "",
     "rated": "2026-10-30"
   },
+  "Warp": {
+    "tier": "solid",
+    "reason": "Well-regarded, well-funded startup; decent pay, smaller name",
+    "flag": "",
+    "rated": "2026-12-29"
+  },
   "Waséyabek": {
     "tier": "skip",
     "reason": "Government contractor; role supports Army logistics",
@@ -3544,6 +3580,12 @@
     "reason": "Leading cloud security company, well paid",
     "flag": "",
     "rated": "2026-11-21"
+  },
+  "e2f": {
+    "tier": "pass",
+    "reason": "Language-data annotation vendor; low-paid gig work, not engineering",
+    "flag": "",
+    "rated": "2026-12-29"
   },
   "edmentum": {
     "tier": "pass",
