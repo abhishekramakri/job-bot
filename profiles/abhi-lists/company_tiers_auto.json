@@ -1607,6 +1607,12 @@
     "flag": "",
     "rated": "2026-11-13"
   },
+  "JSL Technologies, Inc.": {
+    "tier": "skip",
+    "reason": "Navy engineering contractor in Port Hueneme.",
+    "flag": "defense contractor (Navy)",
+    "rated": "2026-12-30"
+  },
   "JT4": {
     "tier": "skip",
     "reason": "Air Force test range contractor",
@@ -1654,6 +1660,12 @@
     "reason": "Well-known travel search, Booking Holdings sibling of Priceline",
     "flag": "",
     "rated": "2026-11-08"
+  },
+  "KEB America": {
+    "tier": "pass",
+    "reason": "Industrial drives and automation manufacturer; not a tech employer.",
+    "flag": "",
+    "rated": "2026-12-30"
   },
   "Kairos Power": {
     "tier": "solid",
@@ -2201,6 +2213,12 @@
     "flag": "",
     "rated": "2026-11-03"
   },
+  "Oklo Inc": {
+    "tier": "solid",
+    "reason": "Well-known advanced nuclear startup with decent pay.",
+    "flag": "has military power projects (Air Force base reactor)",
+    "rated": "2026-12-30"
+  },
   "One Call": {
     "tier": "pass",
     "reason": "Workers' comp care management; not a tech employer",
@@ -2254,6 +2272,12 @@
     "reason": "Specialty pharmacy, non-tech employer",
     "flag": "",
     "rated": "2026-11-07"
+  },
+  "PEMCO": {
+    "tier": "pass",
+    "reason": "Regional insurance company; non-tech employer.",
+    "flag": "",
+    "rated": "2026-12-30"
   },
   "PNC Financial Services": {
     "tier": "pass",
@@ -2879,6 +2903,18 @@
     "flag": "",
     "rated": "2026-11-05"
   },
+  "State of Hawaii": {
+    "tier": "pass",
+    "reason": "State government IT; low pay.",
+    "flag": "",
+    "rated": "2026-12-30"
+  },
+  "State of Hawaiʻi": {
+    "tier": "pass",
+    "reason": "State government IT; low pay.",
+    "flag": "",
+    "rated": "2026-12-30"
+  },
   "State of Montana": {
     "tier": "pass",
     "reason": "State government job; low pay",
@@ -3095,6 +3131,12 @@
     "flag": "TikTok data-privacy concerns; Oracle-led JV",
     "rated": "2026-11-27"
   },
+  "Together AI": {
+    "tier": "strong",
+    "reason": "Well-funded AI cloud with strong research reputation and pay.",
+    "flag": "",
+    "rated": "2026-12-30"
+  },
   "Tokenworks Inc": {
     "tier": "pass",
     "reason": "Small ID-scanner software maker, not crypto",
@@ -3160,6 +3202,12 @@
     "reason": "Insurance company, non-tech",
     "flag": "",
     "rated": "2026-12-02"
+  },
+  "Treatspace": {
+    "tier": "pass",
+    "reason": "Small, unremarkable healthcare software company.",
+    "flag": "",
+    "rated": "2026-12-30"
   },
   "Trimble": {
     "tier": "solid",
