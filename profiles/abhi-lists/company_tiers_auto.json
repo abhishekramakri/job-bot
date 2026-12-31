@@ -1007,6 +1007,12 @@
     "flag": "some government satellite work",
     "rated": "2026-11-18"
   },
+  "Education Services LLC": {
+    "tier": "pass",
+    "reason": "Small unremarkable education company; multimedia role but likely modest pay",
+    "flag": "",
+    "rated": "2026-12-31"
+  },
   "Elevation Autism Center": {
     "tier": "pass",
     "reason": "Healthcare provider, non-tech employer",
@@ -1829,6 +1835,12 @@
     "flag": "",
     "rated": "2026-11-02"
   },
+  "Loop": {
+    "tier": "solid",
+    "reason": "Likely the logistics-payments AI startup; well funded, decent pay",
+    "flag": "",
+    "rated": "2026-12-31"
+  },
   "Louisiana Economic Development": {
     "tier": "pass",
     "reason": "State government agency; low pay, non-tech",
@@ -1852,6 +1864,12 @@
     "reason": "DoD-funded research lab focused on national security",
     "flag": "defense research lab",
     "rated": "2026-12-27"
+  },
+  "MITRE": {
+    "tier": "skip",
+    "reason": "Runs federal research centers for defense and intelligence agencies",
+    "flag": "defense/intelligence research contractor",
+    "rated": "2026-12-31"
   },
   "MSC Industrial Supply Co.": {
     "tier": "pass",
@@ -3095,6 +3113,12 @@
     "flag": "",
     "rated": "2026-12-27"
   },
+  "The Jackson Laboratory": {
+    "tier": "pass",
+    "reason": "Reputable nonprofit genetics lab, but non-tech employer with modest pay",
+    "flag": "",
+    "rated": "2026-12-31"
+  },
   "The Manitowoc Company": {
     "tier": "pass",
     "reason": "Crane manufacturer; non-tech industrial employer.",
@@ -3490,6 +3514,12 @@
     "reason": "Media rating gig, not engineering",
     "flag": "",
     "rated": "2026-11-18"
+  },
+  "Westat": {
+    "tier": "pass",
+    "reason": "Government-focused research and statistics contractor; non-tech, modest pay",
+    "flag": "",
+    "rated": "2026-12-31"
   },
   "Western Alliance": {
     "tier": "pass",
