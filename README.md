@@ -43,19 +43,22 @@ Edit a profile's `filters.json`:
 
 ## Daily list picks (`lists.py`)
 
-A second, separate feed: once a day, `lists.py` reads the community new-grad lists ([SimplifyJobs](https://github.com/SimplifyJobs/New-Grad-Positions) and [Jobright](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad)), keeps new US roles that pass the profile's title filter at companies the main bot doesn't already poll, and posts a digest grouped by how worth applying the company is. Posts come from the sender name "job-bot · list picks".
+A second, separate feed: once a day, `lists.py` reads every open US entry-level role on the community new-grad lists ([SimplifyJobs](https://github.com/SimplifyJobs/New-Grad-Positions) and [Jobright](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad)), has Claude judge each role against the profile's fit criteria, and posts a digest in three realms: creative and media, financial systems, politics and public interest. Posts come from the sender name "job-bot · list picks".
 
-It runs from `.github/workflows/lists.yml`, started once a day during the 5 pm Pacific hour by the `start-list-picks` job in `poll.yml` (GitHub's own schedule is too unreliable here). To start it by hand, use "Run workflow" on it in the Actions tab, where `max_age_days` can be raised to post older, still-open roles once. It uses the `profiles/abhi-lists/` profile:
-- `filters.json` — same title filter shape as above, plus `max_age_days` (ignore postings older than this) and `skip_companies_tracked_by` (a profile whose `companies.json` companies are left to the main bot).
-- `company_tiers.json` — hand ratings. `creative`, `strong` and `solid` companies are posted; `pass` and `skip` are dropped; `flags` adds a ⚠️ note. Edit freely; it always wins.
-- `company_tiers_auto.json` — ratings Claude made for companies missing from the hand file (auto-managed). Move an entry into `company_tiers.json` to override it.
-- `seen.json` — roles already handled (auto-managed).
+The digest always posts. It shows new picks with a reason, new maybes as one-liners (once), then every earlier pick that is still open. If a list didn't load or some roles couldn't be judged, it says so, and those roles are tried again on the next run. Employers Claude doesn't recognize are looked up on the web; any it still can't place are posted under "Couldn't place".
+
+It runs from `.github/workflows/lists.yml`, started once a day during the 5 pm Pacific hour by the `start-list-picks` job in `poll.yml` (GitHub's own schedule is too unreliable here). To start it by hand, use "Run workflow" on it in the Actions tab. It uses the `profiles/abhi-lists/` profile:
+- `fit_profile.md` — who this is for and what's worth applying to. Personal, so it is gitignored; CI reads the same text from the `LISTS_FIT_PROFILE` secret. After editing it, update the secret: `gh secret set LISTS_FIT_PROFILE < profiles/abhi-lists/fit_profile.md`. Without either, a short generic version in `lists.py` is used. Any change makes every role be judged again on the next run.
+- `company_rules.json` — `skip` lists companies never shown, with the reason; `flags` adds a ⚠️ note to a company's roles.
+- `filters.json` — same title filter shape as above (no `include_keywords`, so non-SWE titles get judged too), plus `max_age_days` (ignore postings older than this).
+- `judged.json` — remembered verdicts, and when each pick was first posted (auto-managed). It only saves re-judging; what is open is read from the lists every run.
 
 Secrets:
-- `CLAUDE_CODE_OAUTH_TOKEN` (optional) — rates new, unknown companies with Claude through Claude Code, on your Claude subscription (Pro, Max, Team or Enterprise) rather than API billing. Create it with `claude setup-token`; it lasts a year. Without it they are posted under "Not rated yet". Locally, `lists.py` uses whatever account the `claude` CLI is signed in to.
+- `CLAUDE_CODE_OAUTH_TOKEN` — runs the judging through Claude Code on your Claude subscription (Pro, Max, Team or Enterprise) rather than API billing. Create it with `claude setup-token`; it lasts a year. Locally, `lists.py` uses whatever account the `claude` CLI is signed in to.
+- `LISTS_FIT_PROFILE` — the fit criteria, as above.
 - `DISCORD_WEBHOOK_URL_LISTS` (optional) — post to a different channel. Without it, posts go to the main `DISCORD_WEBHOOK_URL` channel.
 
-Preview without posting or saving anything: `python lists.py abhi-lists --dry-run` (add `--max-age-days 365` to see the whole backlog).
+Preview without posting or saving anything: `python lists.py abhi-lists --dry-run`.
 
 ## Local testing
 

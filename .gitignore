@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 .venv/
+
+# The repo is public; personal fit criteria stay local and in the
+# LISTS_FIT_PROFILE secret.
+profiles/*/fit_profile.md

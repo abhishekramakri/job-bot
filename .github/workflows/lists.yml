@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 # One run at a time, each checking out the latest main, so a second run reads
-# the first one's seen.json and doesn't repost its roles.
+# the first one's judged.json and doesn't repost its roles as new.
 concurrency:
   group: list-picks
   cancel-in-progress: false
@@ -34,8 +34,8 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      # Rates companies missing from company_tiers.json, on the Claude
-      # subscription behind CLAUDE_CODE_OAUTH_TOKEN (from `claude setup-token`).
+      # Judges roles on the Claude subscription behind CLAUDE_CODE_OAUTH_TOKEN
+      # (from `claude setup-token`).
       - name: Install Claude Code
         run: |
           curl -fsSL https://claude.ai/install.sh | bash
@@ -47,36 +47,28 @@ jobs:
           # otherwise to the main bot's channel under its own sender name.
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL_LISTS || secrets.DISCORD_WEBHOOK_URL }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # Personal fit criteria, kept out of this public repo.
+          LISTS_FIT_PROFILE: ${{ secrets.LISTS_FIT_PROFILE }}
           MAX_AGE_DAYS: ${{ inputs.max_age_days }}
         run: python lists.py abhi-lists ${MAX_AGE_DAYS:+--max-age-days "$MAX_AGE_DAYS"}
 
-      - name: Commit updated seen.json and automatic ratings
+      - name: Commit updated judged.json
         env:
-          PROFILE_DIR: profiles/abhi-lists
+          CACHE: profiles/abhi-lists/judged.json
         run: |
           git config user.name "job-bot"
           git config user.email "job-bot@users.noreply.github.com"
 
-          cp "$PROFILE_DIR/seen.json" /tmp/run_seen.json
-          if [ -f "$PROFILE_DIR/company_tiers_auto.json" ]; then
-            cp "$PROFILE_DIR/company_tiers_auto.json" /tmp/run_tiers_auto.json
-          fi
+          cp "$CACHE" /tmp/judged.json
 
           pushed=false
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             git reset --hard origin/main
-            if [ -f "$PROFILE_DIR/seen.json" ]; then
-              python3 merge_seen.py /tmp/run_seen.json "$PROFILE_DIR/seen.json"
-            else
-              cp /tmp/run_seen.json "$PROFILE_DIR/seen.json"
-            fi
-            # Only this workflow writes the automatic ratings, so the run's copy wins.
-            if [ -f /tmp/run_tiers_auto.json ]; then
-              cp /tmp/run_tiers_auto.json "$PROFILE_DIR/company_tiers_auto.json"
-            fi
+            # Only this workflow writes the cache, one run at a time, so the run's copy wins.
+            cp /tmp/judged.json "$CACHE"
 
-            git add "$PROFILE_DIR"
+            git add "$CACHE"
             if git diff --quiet --cached; then
               echo "no changes to commit"
               pushed=true
@@ -89,7 +81,7 @@ jobs:
               pushed=true
               break
             fi
-            echo "push rejected, retrying with fresh merge (attempt $attempt)"
+            echo "push rejected, retrying (attempt $attempt)"
           done
 
           if [ "$pushed" != "true" ]; then
