@@ -89,6 +89,12 @@
     "flag": "",
     "rated": "2026-12-17"
   },
+  "Agiliti": {
+    "tier": "pass",
+    "reason": "Medical equipment management company; not a tech employer.",
+    "flag": "",
+    "rated": "2027-01-01"
+  },
   "Akeneo": {
     "tier": "pass",
     "reason": "Mid-size product-information management SaaS; unremarkable",
@@ -232,6 +238,12 @@
     "reason": "Defense/intelligence contractor supporting Air Force Research Lab",
     "flag": "defense contractor",
     "rated": "2026-11-26"
+  },
+  "Arcticom LLC, a BSNC Company": {
+    "tier": "skip",
+    "reason": "Federal contractor; Dayton role likely supports Wright-Patterson Air Force Base.",
+    "flag": "defense/government contractor (BSNC subsidiary)",
+    "rated": "2027-01-01"
   },
   "Areté Associates": {
     "tier": "skip",
@@ -419,11 +431,23 @@
     "flag": "",
     "rated": "2026-11-04"
   },
+  "Belay Technologies": {
+    "tier": "skip",
+    "reason": "Fort Meade intelligence-community contractor.",
+    "flag": "intelligence-community contractor (Fort Meade)",
+    "rated": "2027-01-01"
+  },
   "Benchling": {
     "tier": "strong",
     "reason": "Well-paid, respected biotech R&D software company",
     "flag": "",
     "rated": "2026-11-18"
+  },
+  "Bering Straits Native Corporation (BSNC)": {
+    "tier": "skip",
+    "reason": "Federal contracting parent; Dayton role likely supports the Air Force.",
+    "flag": "defense/government contractor",
+    "rated": "2027-01-01"
   },
   "Better Direct": {
     "tier": "pass",
@@ -1859,6 +1883,12 @@
     "flag": "",
     "rated": "2026-11-19"
   },
+  "MCSG Technologies": {
+    "tier": "skip",
+    "reason": "Small Maryland contractor serving defense and intelligence agencies.",
+    "flag": "likely defense/intelligence contractor",
+    "rated": "2027-01-01"
+  },
   "MIT Lincoln Laboratory": {
     "tier": "skip",
     "reason": "DoD-funded research lab focused on national security",
@@ -1954,6 +1984,12 @@
     "reason": "Non-tech employer; corporate IT.",
     "flag": "",
     "rated": "2026-12-17"
+  },
+  "Medical Mutual of Ohio": {
+    "tier": "pass",
+    "reason": "Regional health insurer; non-tech employer.",
+    "flag": "",
+    "rated": "2027-01-01"
   },
   "Medtronic": {
     "tier": "pass",
