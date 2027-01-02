@@ -1,0 +1,5688 @@
+{
+ "criteria": "6af8e520640d",
+ "posted": {
+  "affirm|softwareengineer1backend": "2027-01-02",
+  "affirm|softwareengineer1newgrad": "2027-01-02",
+  "affirm|softwareengineerearlycareernyc": "2027-01-02",
+  "amazon|softwaredevelopmentengineercreatormarketplace": "2027-01-02",
+  "amazon|softwaredevelopmentengineerprimevideopersonalizationdiscovery": "2027-01-02",
+  "apple|aiandmachinelearningresidentsirispeech": "2027-01-02",
+  "apple|arvrapplicationsengineervisionosspatialmediavisionproductssoftware": "2027-01-02",
+  "atlantic|engineer": "2027-01-02",
+  "authentic|softwareengineernewgrad": "2027-01-02",
+  "built|innovationsoftwareengineer1": "2027-01-02",
+  "built|innovationsoftwareengineer1marketplace": "2027-01-02",
+  "built|softwareengineer1internaltooling": "2027-01-02",
+  "built|softwareengineeriinternaltooling": "2027-01-02",
+  "civitech|researcher": "2027-01-02",
+  "cricut|firmwareengineer": "2027-01-02",
+  "current|softwareengineerios": "2027-01-02",
+  "datavisor|datascientistentrylevelllmsforfrauddetection": "2027-01-02",
+  "dtcc|applicationdeveloperanalystedgeprogram": "2027-01-02",
+  "earlywarning|softwareengineerjavapaze": "2027-01-02",
+  "ebsco|softwaredeveloperengineer1": "2027-01-02",
+  "encore|associateapplicationdeveloper": "2027-01-02",
+  "everlaw|softwareengineer1": "2027-01-02",
+  "fiery|softwareengineercolorripimaging": "2027-01-02",
+  "fsh|engineernewgrad": "2027-01-02",
+  "gainwell|associateprofessionalapplicationdesigner": "2027-01-02",
+  "hearst|ainewsroomdeveloperfellow": "2027-01-02",
+  "humaninterest|softwareengineer1": "2027-01-02",
+  "idme|datascientistnewgrad": "2027-01-02",
+  "loop|aisoftwareengineernewgrad": "2027-01-02",
+  "meow|softwareengineer": "2027-01-02",
+  "meow|softwareengineerdecembergraduates": "2027-01-02",
+  "metropolitancouncil|associatedataengineer": "2027-01-02",
+  "multimedia|softwareengineer12": "2027-01-02",
+  "newschool|researchassistantquantitativeanalysisdataresearch": "2027-01-02",
+  "nintendo|associateengineer": "2027-01-02",
+  "notability|backendengineer": "2027-01-02",
+  "oddball|frontendaccessibilityengineer": "2027-01-02",
+  "payit|associatecloudengineer": "2027-01-02",
+  "paypal|machinelearningengineer": "2027-01-02",
+  "paypal|machinelearningengineermachinelearningengineering": "2027-01-02",
+  "paypal|softwareengineerios": "2027-01-02",
+  "perpay|softwareengineernewgrad": "2027-01-02",
+  "philadelphiaforaging|juniorsoftwaredeveloper": "2027-01-02",
+  "prelim|softwareengineerproduct": "2027-01-02",
+  "q2|softwareengineer": "2027-01-02",
+  "qualcomm|embeddedaudiosoftwareengineersoftwareengineering": "2027-01-02",
+  "ramp|softwareengineerios": "2027-01-02",
+  "roblox|frontendsoftwareengineerearlycareer": "2027-01-02",
+  "roblox|machinelearningengineerearlycareer": "2027-01-02",
+  "roblox|softwareengineercommunicationsafety": "2027-01-02",
+  "roblox|softwareengineerearlycareer": "2027-01-02",
+  "roblox|softwareengineerfrontendeconomy": "2027-01-02",
+  "seatgeek|softwareengineernewgrad": "2027-01-02",
+  "selffinancial|associatesoftwareengineer": "2027-01-02",
+  "sonova|digitalsignalprocessingengineer1": "2027-01-02",
+  "spruceid|fullstacksoftwareengineernewgrad": "2027-01-02",
+  "standardsolar|platformdeveloper": "2027-01-02",
+  "stripe|softwareengineernewgrad": "2027-01-02",
+  "stubhub|softwareengineernewgradconsumerexperience": "2027-01-02",
+  "texasdemocraticparty|gotvdataassociate": "2027-01-02",
+  "tiktok|backendsoftwareengineergraduatecreationplatform": "2027-01-02",
+  "tiktok|graduatesoftwareengineermediaengine": "2027-01-02",
+  "tiktok|softwareengineergraduatemediaengine": "2027-01-02",
+  "tiktok|softwareengineergraduatevideoondemandalgorithm": "2027-01-02",
+  "trinet|softwareengineer": "2027-01-02",
+  "twitch|softwaredevelopmentengineer1securityplatform": "2027-01-02",
+  "twitch|softwareengineer1": "2027-01-02",
+  "twitch|softwareengineericommerce": "2027-01-02",
+  "twitch|softwareengineericreatormonetization": "2027-01-02",
+  "twitch|softwareengineeriengagementgrowth": "2027-01-02",
+  "venmo|softwareengineer": "2027-01-02",
+  "venmo|softwareengineerandroid": "2027-01-02",
+  "venmo|softwareengineerbackendpython": "2027-01-02",
+  "venmo|softwareengineerios": "2027-01-02",
+  "visa|softwareengineer": "2027-01-02",
+  "visa|softwareengineernewgrad": "2027-01-02",
+  "visa|softwareengineeroperationsandinfrastructure": "2027-01-02",
+  "visa|swengineer": "2027-01-02",
+  "wilsonmcshane|coboldeveloper": "2027-01-02"
+ },
+ "verdicts": {
+  "3reasonsconsulting|dataanalystmilitaryhealth": {
+   "fit": 0
+  },
+  "9to9softwaresolutions|entryleveljavadeveloper": {
+   "fit": 0
+  },
+  "9to9softwaresolutions|entrylevelnetdeveloper": {
+   "fit": 0
+  },
+  "9to9softwaresolutions|entrylevelsoftwaredeveloper": {
+   "fit": 0
+  },
+  "9to9softwaresolutions|javadeveloper": {
+   "fit": 0
+  },
+  "9to9softwaresolutions|softwaredeveloper": {
+   "fit": 0
+  },
+  "aaanortheast|googledialogflowdeveloper1": {
+   "fit": 0
+  },
+  "abbott|electricalengineer1neuromodulation": {
+   "fit": 0
+  },
+  "abb|discoveryinformationsystemstrack": {
+   "fit": 0
+  },
+  "absolics|productionautomationengineer": {
+   "fit": 0
+  },
+  "accenture|ainativeengineertechnology": {
+   "fit": 0
+  },
+  "accenture|entryleveljavadeveloperassociate": {
+   "fit": 0
+  },
+  "accenture|entrylevelsapdevelopmentassociate": {
+   "fit": 0
+  },
+  "accenture|fullstackengineer": {
+   "fit": 0
+  },
+  "accenture|juniorforwarddeployedengineer": {
+   "fit": 0
+  },
+  "accenture|softwaredeveloper": {
+   "fit": 0
+  },
+  "accenture|softwareengineeringassociate": {
+   "fit": 0
+  },
+  "actfore|juniordatascientist": {
+   "fit": 0
+  },
+  "actionet|juniordeveloper": {
+   "fit": 0
+  },
+  "activelyai|appliedresearchengineernewgrad": {
+   "fit": 0
+  },
+  "acuityinsurance|softwareengineer1": {
+   "fit": 0
+  },
+  "acuity|aiproductmanagementspecialistbusinessanalyst": {
+   "fit": 0
+  },
+  "acxiom|associatesolutiondeveloper": {
+   "fit": 0
+  },
+  "adaptivesecurity|dataannotationanalyst": {
+   "fit": 0
+  },
+  "addepar|addegradprogramclientsolutionsanalyst": {
+   "fit": 0
+  },
+  "adobe|machinelearningengineernewgrad": {
+   "fit": 0
+  },
+  "adobe|researchscientistengineer": {
+   "fit": 0
+  },
+  "adobe|researchscientistengineernewgrad": {
+   "fit": 0
+  },
+  "adobe|researchscientistnewgrad": {
+   "fit": 0
+  },
+  "advancedenergy|testengineer1": {
+   "fit": 0
+  },
+  "advancedfacilitysolutions|webdeveloper": {
+   "fit": 0
+  },
+  "advantagesolutions|categoryinsightsanalyst": {
+   "fit": 0
+  },
+  "advantest|aiautomationapplicationsengineeredatoateconversion": {
+   "fit": 0
+  },
+  "advantest|entrylevelapplicationengineersemiconductortest": {
+   "fit": 0
+  },
+  "aerosimulation|computersystemsengineer": {
+   "fit": 0
+  },
+  "aerosimulation|computersystemsengineermaritime": {
+   "fit": 0
+  },
+  "aerosimulation|softwareengineer": {
+   "fit": 0
+  },
+  "aerosimulation|systemsengineermaritime": {
+   "fit": 0
+  },
+  "aerotech|softwareengineerembeddeddevelopment": {
+   "fit": 0
+  },
+  "aerotech|softwareengineerenterprisedevelopment": {
+   "fit": 0
+  },
+  "aeva|reliabilitytesttechnician": {
+   "fit": 0
+  },
+  "affirm|analystearlycareerfullstack": {
+   "fit": 0
+  },
+  "affirm|softwareengineer1backend": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "affirm|softwareengineer1newgrad": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "affirm|softwareengineerearlycareernyc": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "aflac|itdataengineer1aillm": {
+   "fit": 0
+  },
+  "afl|businessintelligencedeveloper": {
+   "fit": 0
+  },
+  "ageoautonomy|autonomousvehicletestingandintegrationspecialist": {
+   "fit": 0
+  },
+  "agiliti|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "airapps|qualityassuranceanalyst": {
+   "fit": 0
+  },
+  "airdistribution|manufacturingsupportspecialist": {
+   "fit": 0
+  },
+  "air|dataengineer": {
+   "fit": 0
+  },
+  "alarmcom|softwarerotationprogramassociate": {
+   "fit": 0
+  },
+  "alchemy|dataanalystsupplychainlogistics": {
+   "fit": 0
+  },
+  "allegion|fullstacksoftwareengineer": {
+   "fit": 0
+  },
+  "allegion|softwaresystemsengineer": {
+   "fit": 0
+  },
+  "allegromicrosystems|testdevelopmentengineer": {
+   "fit": 0
+  },
+  "alliancebernstein|derivativevaluationanalyst": {
+   "fit": 0
+  },
+  "allianz|juniorproductspecialist": {
+   "fit": 0
+  },
+  "allianz|techstartassociate": {
+   "fit": 0
+  },
+  "alllines|applicationdeveloper": {
+   "fit": 0
+  },
+  "alloptions|graduatequantitativeresearcher": {
+   "fit": 0
+  },
+  "alloypartners|softwareengineerdigitalhealthai": {
+   "fit": 0
+  },
+  "alstom|transittech": {
+   "fit": 0
+  },
+  "altamiraaparsons|junioralgorithmdeveloper": {
+   "fit": 0
+  },
+  "altamira|entrylevelintelligenceanalyst": {
+   "fit": 0
+  },
+  "amatriot|softwareengineer": {
+   "fit": 0
+  },
+  "amax|juniorsystemengineer": {
+   "fit": 0
+  },
+  "amazon|adcengineeriamazondedicatedcloudengineeringsupportengineering": {
+   "fit": 0
+  },
+  "amazon|amazondedicatedcloudengineerkumoenigma": {
+   "fit": 0
+  },
+  "amazon|amazondedicatedcloudengineerpyxis": {
+   "fit": 0
+  },
+  "amazon|appliedscientistnorthamericasortcentersamazontransportationservices": {
+   "fit": 0
+  },
+  "amazon|asicengineer": {
+   "fit": 0
+  },
+  "amazon|asicengineer1": {
+   "fit": 0
+  },
+  "amazon|asicengineerearlycareer": {
+   "fit": 0
+  },
+  "amazon|asicformalverificationengineer1": {
+   "fit": 0
+  },
+  "amazon|asicformalverificationengineeriannapurnalabs": {
+   "fit": 0
+  },
+  "amazon|cloudhardwaredevelopmentengineer1earlycareer": {
+   "fit": 0
+  },
+  "amazon|cloudhardwaredevelopmentengineerearlycareer": {
+   "fit": 0
+  },
+  "amazon|efanetworksoftwareengineeriannapurnalabs": {
+   "fit": 0
+  },
+  "amazon|electricalengineeropticalintersatellitelink": {
+   "fit": 0
+  },
+  "amazon|formalverificationengineer": {
+   "fit": 0
+  },
+  "amazon|forwarddeployedengineerawssdeearlycareer": {
+   "fit": 0
+  },
+  "amazon|forwarddeployedengineersoftwareengineerearlycareer": {
+   "fit": 0
+  },
+  "amazon|frontendengineer": {
+   "fit": 0
+  },
+  "amazon|hardwaredevelopmentengineerleoearlycareer": {
+   "fit": 0
+  },
+  "amazon|postsiliconsystemsvalidationengineer1": {
+   "fit": 0
+  },
+  "amazon|qualityassuranceengineerprimevideoads": {
+   "fit": 0
+  },
+  "amazon|roboticsembeddedsoftwaredevelopmentengineer": {
+   "fit": 0
+  },
+  "amazon|roboticshardwaredevelopmentengineer": {
+   "fit": 0
+  },
+  "amazon|roboticssystemdevelopmentengineer": {
+   "fit": 0
+  },
+  "amazon|sdemlahardwaresoftwarecodesignannapurnalabsmachinelearningacceleration": {
+   "fit": 0
+  },
+  "amazon|softwaredeveloperengineer": {
+   "fit": 0
+  },
+  "amazon|softwaredeveloperengineer1gravitonsoftwareannapurnalabs": {
+   "fit": 0
+  },
+  "amazon|softwaredeveloperengineer1securityplatform": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineer": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineer1earlycareerannapurnalabs": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineeramazondedicatedcloudearlycareeramazondedicatedcloudadc": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineeramazonleoearlycareer": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineerawsneurongraphcompiler": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineercreatormarketplace": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "amazon|softwaredevelopmentengineerdatabase": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineerearlycareer": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineerearlycareeramazondedicatedcloud": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineerearlycareeramazondedicatedcloudadc": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineerearlycareerembeddedsystems": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineerembeddedsystemsamazonleoearlycareer": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineerembeddedsystemsearlycareer": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineeri": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineeriannapurnalabsearlycareer": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineermachinelearningautomatedreasoning": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineernewgradproductknowledgestore": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineerprimevideopersonalizationdiscovery": {
+   "fit": 4,
+   "realm": "creative"
+  },
+  "amazon|softwaredevelopmentengineerrobotics": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineerroboticsmanipulationandautomation": {
+   "fit": 0
+  },
+  "amazon|softwaredevelopmentengineersochal": {
+   "fit": 0
+  },
+  "amazon|softwareengineer1commerce": {
+   "fit": 0
+  },
+  "amazon|softwareengineerearlycareer": {
+   "fit": 0
+  },
+  "amazon|softwareengineerearlycareerawsdataservices": {
+   "fit": 0
+  },
+  "amazon|softwareprivacyengineermultipleteams": {
+   "fit": 0
+  },
+  "amazon|softwareprivacyengineertrustplatformautomationdevicesservicestrustprivacyandaccessibilitytpa": {
+   "fit": 0
+  },
+  "amazon|systemdevelopmentengineerregionreliabilityengineering": {
+   "fit": 0
+  },
+  "amazon|systemsdevelopmentengineer": {
+   "fit": 0
+  },
+  "ambiq|digitalverificationengineer": {
+   "fit": 0
+  },
+  "amd|distributedsystemssoftwareengineercollectives": {
+   "fit": 0
+  },
+  "amd|socemulationprototypingengineer": {
+   "fit": 0
+  },
+  "americanbankersassociation|economicresearchassociate": {
+   "fit": 0
+  },
+  "ameryhospitalclinic|applicationanalystanddeveloperepicradiant": {
+   "fit": 0
+  },
+  "ametek|juniorapplicationsdevelopmentengineer": {
+   "fit": 0
+  },
+  "amilabs|robotoperator": {
+   "fit": 0
+  },
+  "analogdevices|analogdesignengineer": {
+   "fit": 0
+  },
+  "analogdevices|associateanalogdesignengineer": {
+   "fit": 0
+  },
+  "analogdevices|associatetestengineerproductdevelopment": {
+   "fit": 0
+  },
+  "analogdevices|designevaluationengineerateproducts": {
+   "fit": 0
+  },
+  "analogdevices|designevaluationengineerpowermanagementics": {
+   "fit": 0
+  },
+  "analogdevices|engineerreliabilityengineering": {
+   "fit": 0
+  },
+  "analogdevices|productapplications": {
+   "fit": 0
+  },
+  "analogdevices|researchscienceengineering": {
+   "fit": 0
+  },
+  "analogdevices|systemsintegrationengineer": {
+   "fit": 0
+  },
+  "analogdevices|testdevelopmentengineering": {
+   "fit": 0
+  },
+  "analogdevices|testengineerproductdevelopment": {
+   "fit": 0
+  },
+  "analyticalmechanicsassociates|dataanalyst": {
+   "fit": 0
+  },
+  "ande|softwareengineerearlycareerai": {
+   "fit": 0
+  },
+  "antonpaar|hardwaretestengineer": {
+   "fit": 0
+  },
+  "aoglobelife|businessinsightsassistantentrylevelstartyourcareer": {
+   "fit": 0
+  },
+  "apogeeresearch|embeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "appian|associateapplicationengineergraduates": {
+   "fit": 0
+  },
+  "appian|solutionengineeringanalystdecgrads": {
+   "fit": 0
+  },
+  "apple|aiandmachinelearningresidentsirispeech": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "apple|aimlresidentmachinelearningresearch": {
+   "fit": 0
+  },
+  "apple|arvrapplicationsengineervisionosspatialmediavisionproductssoftware": {
+   "fit": 4,
+   "realm": "creative"
+  },
+  "apple|arvrsoftwareengineerspatialsystemuivisionproductssoftware": {
+   "fit": 0
+  },
+  "apple|asicdesignandintegrationengineer": {
+   "fit": 0
+  },
+  "apple|asicdesignengineerfabricinterconnect": {
+   "fit": 0
+  },
+  "apple|cadautomationandmixedsignalsimulationengineer": {
+   "fit": 0
+  },
+  "apple|cellularlayer1controlsoftwaredevelopmentengineerwirelesstechnologiesecosystems": {
+   "fit": 0
+  },
+  "apple|cellularpoweroptimizationsoftwareengineerwirelesstechnologiesecosystems": {
+   "fit": 0
+  },
+  "apple|darwinruntimeengineercoreos": {
+   "fit": 0
+  },
+  "apple|designverificationengineer": {
+   "fit": 0
+  },
+  "apple|embeddedsystemsengineer": {
+   "fit": 0
+  },
+  "apple|gatelevelnoisesignalintegritystacadengineer": {
+   "fit": 0
+  },
+  "apple|gpusilicontriageengineer": {
+   "fit": 0
+  },
+  "apple|graphicssoftwarecontentengineer": {
+   "fit": 0
+  },
+  "apple|hardwaresystemsengineerboarddesign": {
+   "fit": 0
+  },
+  "apple|ossoftwareengineerevaluation": {
+   "fit": 0
+  },
+  "apple|siliconphotonicsprocessintegrationengineer": {
+   "fit": 0
+  },
+  "apple|siliconprototypingengineer": {
+   "fit": 0
+  },
+  "apple|socphysicaldesignengineerpnr": {
+   "fit": 0
+  },
+  "apple|softwareengineersoclevelvalidationengineer": {
+   "fit": 0
+  },
+  "apple|systemssoftwareengineer": {
+   "fit": 0
+  },
+  "apple|wirelesssocdesignverificationengineer": {
+   "fit": 0
+  },
+  "appliedintuition|forwarddeployedengineernewgrad": {
+   "fit": 0
+  },
+  "appliedmaterials|engineeringtechnician": {
+   "fit": 0
+  },
+  "appliedmaterials|marketinganalystnewcollegegradmasters": {
+   "fit": 0
+  },
+  "appliedmaterials|softwareengineernewcollegegradbachelorsgloucesterma": {
+   "fit": 0
+  },
+  "appliedmaterials|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "appliedmaterials|softwareengineernewgradbsmsdegree": {
+   "fit": 0
+  },
+  "appliedmaterials|superconductingcircuitquantumengineer": {
+   "fit": 0
+  },
+  "appliedmaterials|systemsengineer1newgradfusion": {
+   "fit": 0
+  },
+  "appliedmedical|electricaltechnician1": {
+   "fit": 0
+  },
+  "appliedresearchassociates|printedcircuitboardtechnician": {
+   "fit": 0
+  },
+  "apptronik|firmwareengineerhands": {
+   "fit": 0
+  },
+  "aquestivetherapeutics|aidataanalyst": {
+   "fit": 0
+  },
+  "arcfield|softwareengineer1": {
+   "fit": 0
+  },
+  "arcticomabsnc|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "aretassociates|newproductintroductiontestengineernewgrad": {
+   "fit": 0
+  },
+  "aretassociates|scientistdataanalytics": {
+   "fit": 0
+  },
+  "aretassociates|signalandimageprocessingscientist": {
+   "fit": 0
+  },
+  "aretassociates|softwareengineerscientificcomputing": {
+   "fit": 0
+  },
+  "argonnenationallaboratory|assistantsoftwareengineerdatasystems": {
+   "fit": 0
+  },
+  "argonnenationallaboratory|experimentalelectronicsengineeratlas": {
+   "fit": 0
+  },
+  "aristanetworks|hardwaredesignengineerhighspeednetworking": {
+   "fit": 0
+  },
+  "armstrongworld|juniordataanalyst": {
+   "fit": 0
+  },
+  "artificialanalysis|roboticsresearchassistant": {
+   "fit": 0
+  },
+  "ascensus|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "asminternational|softwareengineerearlycareer": {
+   "fit": 0
+  },
+  "asminternational|systemsengineer1softwareroboticssemiconductorautomation": {
+   "fit": 0
+  },
+  "asml|systemintegrationandtestengineer": {
+   "fit": 0
+  },
+  "asrcfederal|associateresearchanalystsupportingusspaceforce": {
+   "fit": 0
+  },
+  "asrcfederal|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "asrcfederal|geospatialtechnician1": {
+   "fit": 0
+  },
+  "asrcfederal|technicianapprentice": {
+   "fit": 0
+  },
+  "assetmark|juniorcalculationssoftwareengineer": {
+   "fit": 0
+  },
+  "asteralabs|analogmixedsignalengineer": {
+   "fit": 0
+  },
+  "asteralabs|analogmixedsignalsystemtestengineer": {
+   "fit": 0
+  },
+  "asteralabs|appliedainewgradnonsilicon": {
+   "fit": 0
+  },
+  "asteralabs|dataanalystnewgrad": {
+   "fit": 0
+  },
+  "asteralabs|digitaldesignengineernewgrad": {
+   "fit": 0
+  },
+  "asteralabs|platformsoftwarediagnosticsengineer": {
+   "fit": 0
+  },
+  "asteralabs|platformsolutionsengineercomputerengineering": {
+   "fit": 0
+  },
+  "asteralabs|postsielectricalvalidationengineer": {
+   "fit": 0
+  },
+  "asteralabs|productapplicationsengineer": {
+   "fit": 0
+  },
+  "astranis|electricalintegrationassociateradiofrequency": {
+   "fit": 0
+  },
+  "astranis|electricalreliabilityassociate": {
+   "fit": 0
+  },
+  "astranis|fieldprogrammablegatearrayassociate": {
+   "fit": 0
+  },
+  "astranis|flightsoftwareassociate": {
+   "fit": 0
+  },
+  "astranis|fpgaassociate": {
+   "fit": 0
+  },
+  "astrazeneca|researchanddevelopmentgraduateprogrammerddatasciencesai": {
+   "fit": 0
+  },
+  "astrix|qualityassurancespecialist": {
+   "fit": 0
+  },
+  "astronics|electricalengineer1": {
+   "fit": 0
+  },
+  "astspacemobile|associateelectricaltestengineer": {
+   "fit": 0
+  },
+  "ataengineering|engineeringsoftwareprogrammer": {
+   "fit": 0
+  },
+  "atlanticbaymortgage|aisolutionsconsultant": {
+   "fit": 0
+  },
+  "atlantic|engineer": {
+   "fit": 5,
+   "realm": "creative"
+  },
+  "atlassian|dataengineernewgrad": {
+   "fit": 0
+  },
+  "atlassian|datascientistgraduate": {
+   "fit": 0
+  },
+  "atlassian|machinelearningengineergraduate": {
+   "fit": 0
+  },
+  "atlassian|softwareengineer": {
+   "fit": 0
+  },
+  "atomicobject|softwaredeveloperaccelerator": {
+   "fit": 0
+  },
+  "auburnuniversity|arcprogramstudentemployee": {
+   "fit": 0
+  },
+  "auburnuniversity|studentdeveloperdataanalyst": {
+   "fit": 0
+  },
+  "auburnuniversity|studentemployeedatavalidation": {
+   "fit": 0
+  },
+  "augurian|analystanalytics": {
+   "fit": 0
+  },
+  "augury|applicationengineer": {
+   "fit": 0
+  },
+  "aurelian|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "auria|juniormidsoftwareengineersentinel": {
+   "fit": 0
+  },
+  "auria|juniorsoftwaredeveloper": {
+   "fit": 0
+  },
+  "auria|softwaredeveloper": {
+   "fit": 0
+  },
+  "auria|uiuxdeveloper": {
+   "fit": 0
+  },
+  "authentic|softwareengineernewgrad": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "autonomoussolutions|electricalengineer1": {
+   "fit": 0
+  },
+  "autoownersinsurance|businessintelligencedeveloper": {
+   "fit": 0
+  },
+  "autoownersinsurance|cobolsoftwaredeveloper": {
+   "fit": 0
+  },
+  "autura|dataoperationsassociate": {
+   "fit": 0
+  },
+  "avante|productengineeragentexperience": {
+   "fit": 0
+  },
+  "avathon|associateaiengineerphysicalai": {
+   "fit": 0
+  },
+  "avera|datascientist": {
+   "fit": 0
+  },
+  "aveva|cloudoperationsinfrastructuregraduate": {
+   "fit": 0
+  },
+  "avride|electronicstechnician": {
+   "fit": 0
+  },
+  "axcelis|manufacturingtestdevelopmentengineer1": {
+   "fit": 0
+  },
+  "axosbank|aiautomationdeveloper": {
+   "fit": 0
+  },
+  "axosbank|aiengineer": {
+   "fit": 0
+  },
+  "axosbank|dataengineer": {
+   "fit": 0
+  },
+  "axosbank|developer": {
+   "fit": 0
+  },
+  "axtria|aidataassociate": {
+   "fit": 0
+  },
+  "axtria|decisionintelligenceanalyst": {
+   "fit": 0
+  },
+  "ayarlabs|aiautomationhrandglobaloperations": {
+   "fit": 0
+  },
+  "baba|softwareengineer": {
+   "fit": 0
+  },
+  "baldwincounty|mapper1": {
+   "fit": 0
+  },
+  "ballastresearch|engineer": {
+   "fit": 0
+  },
+  "baltimorecounty|geographicinformationsystemspecialist1": {
+   "fit": 0
+  },
+  "baptistmemorialhealthcare|workforceengineerentrylevel": {
+   "fit": 0
+  },
+  "barnesthornburg|marketingtechnologydatacoordinator": {
+   "fit": 0
+  },
+  "barrios|softwaredeveloper1applicationsanddata": {
+   "fit": 0
+  },
+  "baskhealth|backendengineernewgrad": {
+   "fit": 0
+  },
+  "baskhealth|frontendengineernewgrad": {
+   "fit": 0
+  },
+  "baskhealth|juniorbackendengineer": {
+   "fit": 0
+  },
+  "baskhealth|juniorbackendengineerplatform": {
+   "fit": 0
+  },
+  "baskhealth|juniordesignengineer": {
+   "fit": 0
+  },
+  "baskhealth|juniorfullstackengineer": {
+   "fit": 0
+  },
+  "baskhealth|juniorfullstackengineermerchanttools": {
+   "fit": 0
+  },
+  "baskhealth|juniorproductengineerinteractiveexperiences": {
+   "fit": 0
+  },
+  "baskhealth|productbuilderearlycareer": {
+   "fit": 0
+  },
+  "baskhealth|productengineernewgrad": {
+   "fit": 0
+  },
+  "baskhealth|softwareengineer": {
+   "fit": 0
+  },
+  "battelle|laboratorydataprocessingtechnician": {
+   "fit": 0
+  },
+  "beaconmobility|aiinnovationautomationanalyst": {
+   "fit": 0
+  },
+  "bectondickinson|distributionoptimizationanalyst": {
+   "fit": 0
+  },
+  "beemaclogistics|automationdeveloper": {
+   "fit": 0
+  },
+  "belay|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "benecard|businessintelligenceanalyst": {
+   "fit": 0
+  },
+  "beringstraitsnative|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "bertramcapitalmanagement|forwarddeployedaiengineer": {
+   "fit": 0
+  },
+  "biointellisense|androidengineer": {
+   "fit": 0
+  },
+  "bissell|testtechnician1electronicsintegrationandtesting": {
+   "fit": 0
+  },
+  "bitdeer|repairtechnician": {
+   "fit": 0
+  },
+  "blissway|electricalorembeddedsystemsengineer": {
+   "fit": 0
+  },
+  "blueorigin|asicengineerearlycareer": {
+   "fit": 0
+  },
+  "blueorigin|avionicsembeddedsoftwareengineer1starts": {
+   "fit": 0
+  },
+  "blueorigin|softwaredevelopmentengineer1earlycareerstarts": {
+   "fit": 0
+  },
+  "bluesight|dataengineer": {
+   "fit": 0
+  },
+  "bnsfrailway|technologytrainee": {
+   "fit": 0
+  },
+  "bny|associatefullstackengineer": {
+   "fit": 0
+  },
+  "bny|productmanagementanalystprogramproductmanagement": {
+   "fit": 0
+  },
+  "bny|softwareengineeranalystengineeringdeveloper": {
+   "fit": 0
+  },
+  "bobyard|dataannotationspecialistcomputervision": {
+   "fit": 0
+  },
+  "bodyspec|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "boomsupersonic|softwareengineerexceptionaltalent": {
+   "fit": 0
+  },
+  "boost|softwaredeveloper": {
+   "fit": 0
+  },
+  "booyah|juniordataanalyst": {
+   "fit": 0
+  },
+  "bostonengineering|embeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "botauto|planningcontrolengineerearlycareer": {
+   "fit": 0
+  },
+  "brain|embeddedsoftwareengineer1firmware": {
+   "fit": 0
+  },
+  "brattle|dataandaiengineer": {
+   "fit": 0
+  },
+  "brightsilicon|embeddedsystemsengineer": {
+   "fit": 0
+  },
+  "brillient|softwareengineeraideveloper": {
+   "fit": 0
+  },
+  "brillio|fullstackaiengineer": {
+   "fit": 0
+  },
+  "britebound|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "brixmorproperty|aiautomationengineer": {
+   "fit": 0
+  },
+  "broadcom|physicaldesignengineer": {
+   "fit": 0
+  },
+  "broadcom|physicaldesignengineerasicproductsdivision": {
+   "fit": 0
+  },
+  "broadcom|physicaldesignengineernewgradasicproductsdivision": {
+   "fit": 0
+  },
+  "broadcom|testengineerate": {
+   "fit": 0
+  },
+  "broadinstitute|computationalassociate1": {
+   "fit": 0
+  },
+  "broadridge|juniorfullstacksoftwareengineer": {
+   "fit": 0
+  },
+  "broadviewfederalcreditunion|aicontextengineer": {
+   "fit": 0
+  },
+  "brownbrowninsurance|juniorhubspotdeveloper": {
+   "fit": 0
+  },
+  "brownuniversityhealth|applicationsanalyst": {
+   "fit": 0
+  },
+  "brunoindependentlivingaids|juniorsoftwaredeveloperaifocus": {
+   "fit": 0
+  },
+  "built|innovationsoftwareengineer1": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "built|innovationsoftwareengineer1marketplace": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "built|softwareengineer1internaltooling": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "built|softwareengineeriinternaltooling": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "bytedance|agentevaluationandevolutionmachinelearningengineergraduateappliedmachinelearningark": {
+   "fit": 0
+  },
+  "bytedance|asicdesignengineergraduatevideosiliconip": {
+   "fit": 0
+  },
+  "bytedance|backendandinfrasoftwareengineergraduatedevinfrausstart": {
+   "fit": 0
+  },
+  "bytedance|backenddevelopmentengineergraduateinfrastructureplatformdelivery": {
+   "fit": 0
+  },
+  "bytedance|backenddevelopmentengineergraduateinfrastructureplatformdeliverystart": {
+   "fit": 0
+  },
+  "bytedance|backendinferenceframeworkengineeramlinference": {
+   "fit": 0
+  },
+  "bytedance|backendinferenceruntimeengineernewgradamlinference": {
+   "fit": 0
+  },
+  "bytedance|frontendsoftwareengineermultiplepositions": {
+   "fit": 0
+  },
+  "bytedance|graduateaimodeloptimizationengineerdataspeechproductrdengineering": {
+   "fit": 0
+  },
+  "bytedance|largelanguagemodelinferencesystemengineernewgradappliedmachinelearning": {
+   "fit": 0
+  },
+  "bytedance|llmaioperationsdevelopmentengineergraduatedatacenternetworking": {
+   "fit": 0
+  },
+  "bytedance|llmbackendengineergraduateappliedmachinelearning": {
+   "fit": 0
+  },
+  "bytedance|machinelearningbackendengineergraduateamlmldev": {
+   "fit": 0
+  },
+  "bytedance|machinelearningengineergraduateagentevaluationevolution": {
+   "fit": 0
+  },
+  "bytedance|machinelearningengineergraduateecommerceriskcontrol": {
+   "fit": 0
+  },
+  "bytedance|multicloudcdndataplatformengineergraduatecdnplatform": {
+   "fit": 0
+  },
+  "bytedance|multicloudcdnplatformengineergraduatecdnplatform": {
+   "fit": 0
+  },
+  "bytedance|multicloudcdnschedulingplatformengineergraduatecdnplatform": {
+   "fit": 0
+  },
+  "bytedance|operatingsystemengineergraduateoperatingsystemsystemtechnologiesandengineering": {
+   "fit": 0
+  },
+  "bytedance|researchscientistgraduatemlrecommendationsystems": {
+   "fit": 0
+  },
+  "bytedance|researchscientistgraduateseedaifoundationmodelinfrastructure": {
+   "fit": 0
+  },
+  "bytedance|softwaredevelopmentengineergraduateintentbasednetworking": {
+   "fit": 0
+  },
+  "bytedance|softwaredevelopmentengineergraduateintentbasednetworkingstart": {
+   "fit": 0
+  },
+  "bytedance|softwareengineerdistributedstorage": {
+   "fit": 0
+  },
+  "bytedance|softwareengineergraduate": {
+   "fit": 0
+  },
+  "bytedance|softwareengineergraduategpuresourceefficiency": {
+   "fit": 0
+  },
+  "bytedance|softwareengineergraduateinfrastructuredistributedstorage": {
+   "fit": 0
+  },
+  "bytedance|softwareengineergraduateinfrastructuredistributedstoragestart": {
+   "fit": 0
+  },
+  "bytedance|softwareengineergraduatetrafficinfrastructurestart": {
+   "fit": 0
+  },
+  "bytedance|testsoftwareengineergraduatedouyinresearchanddevelopmentmiddleplatformstart": {
+   "fit": 0
+  },
+  "bytedance|visualgenerationmultimodalevaluationmachinelearningengineergraduate": {
+   "fit": 0
+  },
+  "bytedance|visualgenerationmultimodalevaluationmachinelearningengineergraduateappliedmachinelearningark": {
+   "fit": 0
+  },
+  "c3ai|forwarddeployedengineerfederalnewgrad": {
+   "fit": 0
+  },
+  "c3ai|forwarddeployedengineernewgrad": {
+   "fit": 0
+  },
+  "c3ai|forwarddeployedengineernewgradfederal": {
+   "fit": 0
+  },
+  "c3ai|platformfullstackengineernewgrad": {
+   "fit": 0
+  },
+  "caesarsentertainment|enterprisedataservicesanalyst1": {
+   "fit": 0
+  },
+  "cae|integrationspecialist": {
+   "fit": 0
+  },
+  "calyxcontainers|juniorsoftwaredeveloperprintpackaging": {
+   "fit": 0
+  },
+  "cambridgesystematics|transportationanalyst": {
+   "fit": 0
+  },
+  "canalbarge|financialmanagementanalyst": {
+   "fit": 0
+  },
+  "candasolutions|implementationspecialistlevel1": {
+   "fit": 0
+  },
+  "canonical|softwareengineersecurecontainerimages": {
+   "fit": 0
+  },
+  "canvascreditunion|symitarprogrammeranalysti": {
+   "fit": 0
+  },
+  "canvascreditunion|symitarprogrammeranyi": {
+   "fit": 0
+  },
+  "capgemini|associateapplicationconsultant": {
+   "fit": 0
+  },
+  "capgemini|juniorainativesoftwareengineer": {
+   "fit": 0
+  },
+  "carebridge|engineer1": {
+   "fit": 0
+  },
+  "careercertified|businessintelligenceanalystrealestate": {
+   "fit": 0
+  },
+  "cargurus|associatemarketingdataanalyst": {
+   "fit": 0
+  },
+  "carnegiemellonuniversity|innovationengineermultipleteams": {
+   "fit": 0
+  },
+  "castelion|electricalengineer": {
+   "fit": 0
+  },
+  "castelion|flightsoftwareengineer": {
+   "fit": 0
+  },
+  "cas|informationscientistorganicchemist": {
+   "fit": 0
+  },
+  "cattron|electronicservicetechnician": {
+   "fit": 0
+  },
+  "cdkglobal|associatedatabaseengineer": {
+   "fit": 0
+  },
+  "cdphp|aiengineer": {
+   "fit": 0
+  },
+  "cdphp|softwareengineeretl": {
+   "fit": 0
+  },
+  "celestica|engineergraduatedevelopmentprogramelectricaldesign": {
+   "fit": 0
+  },
+  "celestica|engineergraduatedevelopmentprogramprogramprojectmgmt": {
+   "fit": 0
+  },
+  "celestica|engineernewgradelectricaldesign": {
+   "fit": 0
+  },
+  "celestica|softwareengineergraduatedevelopmentprogramsoftware": {
+   "fit": 0
+  },
+  "chalk|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "chep|softwaredeveloperapplications": {
+   "fit": 0
+  },
+  "chewy|softwareengineer1fullstackpromotions": {
+   "fit": 0
+  },
+  "chs|dataengineerassociate": {
+   "fit": 0
+  },
+  "chubb|technologyassociate": {
+   "fit": 0
+  },
+  "ciena|softwaredevelopernewgrad": {
+   "fit": 0
+  },
+  "cirruslogic|producttestengineer": {
+   "fit": 0
+  },
+  "cirruslogic|validationandcharacterizationengineernewgrad": {
+   "fit": 0
+  },
+  "cissecure|modelingandsimulationanalyst": {
+   "fit": 0
+  },
+  "cissecure|tempestengineertrainee": {
+   "fit": 0
+  },
+  "citco|analysttechnologysolutionsfinancialstatementregulatoryreporting": {
+   "fit": 0
+  },
+  "citi|digitalandroidsoftwareengineer": {
+   "fit": 0
+  },
+  "citi|technologyanalystapplicationdevelopment": {
+   "fit": 0
+  },
+  "cityandcountyofsanfrancisco|technologyengineerassociate1041applicationsspecialtycitywidec00086": {
+   "fit": 0
+  },
+  "citylogix|fielddatacollectiontechnician": {
+   "fit": 0
+  },
+  "cityofcolumbia|digitaldatatechnician": {
+   "fit": 0
+  },
+  "cityofsanjose|associateenergyspecialistcustomerprogramsenergydepartment": {
+   "fit": 0
+  },
+  "cityofseattle|networkgisassistant1": {
+   "fit": 0
+  },
+  "cityutilitiesofspringfield|gisspecialist1": {
+   "fit": 0
+  },
+  "civitech|researcher": {
+   "fit": 4,
+   "realm": "political"
+  },
+  "clarkconstruction|constructionscheduleanalyst": {
+   "fit": 0
+  },
+  "clarkconstruction|constructionschedulinganalyst": {
+   "fit": 0
+  },
+  "cleanslate|associateaimachinelearningengineer": {
+   "fit": 0
+  },
+  "cleanslate|associatedataengineer": {
+   "fit": 0
+  },
+  "clearwateranalytics|quantitativefinancialanalyst1": {
+   "fit": 0
+  },
+  "clera|productengineer": {
+   "fit": 0
+  },
+  "cleverdevices|associateproductmanagement": {
+   "fit": 0
+  },
+  "cloudfactory|constructionrealitycapturetechnician": {
+   "fit": 0
+  },
+  "cloudfitsoftware|softwaredevelopmentengineeri": {
+   "fit": 0
+  },
+  "cocorobotics|systemsoftwareengineer": {
+   "fit": 0
+  },
+  "cogentsecurity|forwarddeployedagentengineerearlycareer": {
+   "fit": 0
+  },
+  "coghlincompanies|developmentengineeringtechnician1": {
+   "fit": 0
+  },
+  "cognitiv|machinelearningengineernewgradfeatures": {
+   "fit": 0
+  },
+  "colas|businessintelligencedeveloper": {
+   "fit": 0
+  },
+  "collegeboard|softwareengineer1newgrad": {
+   "fit": 0
+  },
+  "colliersengineeringdesign|suedataanalyst": {
+   "fit": 0
+  },
+  "compunetix|juniorhardwareengineer": {
+   "fit": 0
+  },
+  "computationalphysics|researchscientist": {
+   "fit": 0
+  },
+  "conehealth|analyticdeveloper": {
+   "fit": 0
+  },
+  "constantcontact|softwareengineeringdevelopmentprogram": {
+   "fit": 0
+  },
+  "constantcontact|softwareengineeringdevelopmentprogramhybridfromwalthamma": {
+   "fit": 0
+  },
+  "constellium|softwareengineermanufacturingsystems": {
+   "fit": 0
+  },
+  "contextlabs|datascientistenergyoilgas": {
+   "fit": 0
+  },
+  "continuumresourcenetwork|hardwareintegrationtechnicianautonomoussystems": {
+   "fit": 0
+  },
+  "continuumresourcenetwork|robotoperator": {
+   "fit": 0
+  },
+  "continuumresourcenetwork|vehicleinstallationtechnician": {
+   "fit": 0
+  },
+  "coorstek|dataengineer1": {
+   "fit": 0
+  },
+  "cpielectrondevicebusiness|electronictester": {
+   "fit": 0
+  },
+  "crane|testengineer12": {
+   "fit": 0
+  },
+  "crest|manufacturingintelligencesolutionsspecialist1": {
+   "fit": 0
+  },
+  "cricut|firmwareengineer": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "crosscountryconsulting|jrforwarddeployedsoftwareengineerva": {
+   "fit": 0
+  },
+  "crosscountryconsulting|juniorforwarddeployedsoftwareengineer": {
+   "fit": 0
+  },
+  "crossway|softwaredeveloper": {
+   "fit": 0
+  },
+  "crownequipment|electronictestengineer": {
+   "fit": 0
+  },
+  "csx|technologyleadershipdevelopmentassociate": {
+   "fit": 0
+  },
+  "ctdi|assistanttech": {
+   "fit": 0
+  },
+  "ctdi|assistanttechnician": {
+   "fit": 0
+  },
+  "ctdi|repairtechnician": {
+   "fit": 0
+  },
+  "ctdi|repairtechniciantechb": {
+   "fit": 0
+  },
+  "ctg|labtechnician": {
+   "fit": 0
+  },
+  "culper|softwareengineer": {
+   "fit": 0
+  },
+  "cummins|electronicsystemsengineersoftware": {
+   "fit": 0
+  },
+  "cummins|electronicsystemsproductengineer": {
+   "fit": 0
+  },
+  "cummins|instrumentationengineeringtechniciantechnical": {
+   "fit": 0
+  },
+  "curinos|dataanalysttechnicalsuccess": {
+   "fit": 0
+  },
+  "current|softwareengineerios": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "cushmanwakefield|researchassociatemultipleteams": {
+   "fit": 0
+  },
+  "cvhcare|marketinganalyst": {
+   "fit": 0
+  },
+  "cwill|aiagentrdtraineefullstackengineerbilingualmandarin": {
+   "fit": 0
+  },
+  "cwill|popupemailmarketingrdtraineefullstackengineerbilingualmandarin": {
+   "fit": 0
+  },
+  "cwill|rdtraineefullstackengineerbackend": {
+   "fit": 0
+  },
+  "cyberbat|entrycnoanalystprogrammer": {
+   "fit": 0
+  },
+  "cyberneticlabs|forwarddeployedengineernewgrad": {
+   "fit": 0
+  },
+  "cyberneticlabs|softwareengineer": {
+   "fit": 0
+  },
+  "cyberneticlabs|softwareengineernewgradproduct": {
+   "fit": 0
+  },
+  "cyngyn|softwareengineermultipleteams": {
+   "fit": 0
+  },
+  "daikincomfort|dataanalyst": {
+   "fit": 0
+  },
+  "daikincomfort|dataengineer1": {
+   "fit": 0
+  },
+  "daimlertruck|vehiclecontrolandupfitengineer": {
+   "fit": 0
+  },
+  "danaher|desktopsoftwareengineer": {
+   "fit": 0
+  },
+  "databricks|aiforwarddeployedengineernewgrad": {
+   "fit": 0
+  },
+  "datalabusa|productionprogrammerentrylevelsqldeveloper": {
+   "fit": 0
+  },
+  "datalabusa|programmeranalystmarketinganalyticsentryleveldatascientist": {
+   "fit": 0
+  },
+  "datavisor|datascientistentrylevelllmsforfrauddetection": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "daveytreeexpert|travelingfieldtechnician": {
+   "fit": 0
+  },
+  "davinci|quantgraduate": {
+   "fit": 0
+  },
+  "davita|businessanalystrops": {
+   "fit": 0
+  },
+  "davita|hospitalservicesstrategyandoperationsanalyst": {
+   "fit": 0
+  },
+  "deaconesshealthsystem|practicecoordinatorbenefitsolutions": {
+   "fit": 0
+  },
+  "decibioconsulting|lifesciencedataanalyst": {
+   "fit": 0
+  },
+  "decision|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "dell|applieddatascientistuserinsights": {
+   "fit": 0
+  },
+  "dentsu|messagingdeveloper": {
+   "fit": 0
+  },
+  "derex|hylandonbasedeveloper": {
+   "fit": 0
+  },
+  "detroittigers|baseballanalyticsassociate": {
+   "fit": 0
+  },
+  "deutschebank|deutschebankgraduateprogrammetechnologydataandinnovationtdicary": {
+   "fit": 0
+  },
+  "dev10|entrylevelsoftwaredeveloper": {
+   "fit": 0
+  },
+  "dexisconsulting|computeroperator1testinganddatacollection": {
+   "fit": 0
+  },
+  "diesellaptops|softwareengineer": {
+   "fit": 0
+  },
+  "digiflight|softwareengineerl1": {
+   "fit": 0
+  },
+  "digitalai|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "digitalmonitoringproducts|hardwarequalityassurancetechnician": {
+   "fit": 0
+  },
+  "diraq|cryolabengineer": {
+   "fit": 0
+  },
+  "diversifiedservicesnetwork|1124905itqualitytestengineer": {
+   "fit": 0
+  },
+  "dmcengineering|entrylevelsoftwareengineer": {
+   "fit": 0
+  },
+  "dmcengineering|entrylevelsoftwareengineeruniversityofdayton": {
+   "fit": 0
+  },
+  "dominos|customerservicerepresentative": {
+   "fit": 0
+  },
+  "dominos|researchscientistexperienceintelligence": {
+   "fit": 0
+  },
+  "donalddanforthplantsciencecenter|datascientist1researchsoftwaredeveloper": {
+   "fit": 0
+  },
+  "doordash|softwareengineer1entrylevel": {
+   "fit": 0
+  },
+  "dowchemical|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "draftkings|associatedataengineer": {
+   "fit": 0
+  },
+  "draftkings|datascienceengineer": {
+   "fit": 0
+  },
+  "draper|analoghardwaredesignengineer1": {
+   "fit": 0
+  },
+  "draper|hardwareembeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "draper|softwareengineer1": {
+   "fit": 0
+  },
+  "draper|softwaremachinelearningengineergnsssoftwaredefinedradio": {
+   "fit": 0
+  },
+  "drhorton|applicationdeveloper1": {
+   "fit": 0
+  },
+  "drivetime|analystperformancereporting": {
+   "fit": 0
+  },
+  "drivetime|datascientist": {
+   "fit": 0
+  },
+  "dtcc|applicationdeveloperanalystedgeprogram": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "dtcc|datasolutionsanalystedgeprogram": {
+   "fit": 0
+  },
+  "dulo|aimlengineer": {
+   "fit": 0
+  },
+  "dunnsolutions|bigdatabiconsultant": {
+   "fit": 0
+  },
+  "dunnsolutions|javadeveloper": {
+   "fit": 0
+  },
+  "dvtrading|graduatesoftwareengineerdvcommodities": {
+   "fit": 0
+  },
+  "earlywarning|softwareengineerjavapaze": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "eaton|electricalengineerresearchdevelopmentengineering": {
+   "fit": 0
+  },
+  "eaton|softwareengineer": {
+   "fit": 0
+  },
+  "ebq|datamanagementspecialist": {
+   "fit": 0
+  },
+  "ebsco|softwaredeveloperengineer1": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "eclerx|aiengineer": {
+   "fit": 0
+  },
+  "eclerx|softwareengineer": {
+   "fit": 0
+  },
+  "edgehogtrading|graduatesoftwareengineer": {
+   "fit": 0
+  },
+  "edgewaterit|applicationdeveloper1": {
+   "fit": 0
+  },
+  "educationservices|multimediawebcontentdeveloper": {
+   "fit": 0
+  },
+  "eidebailly|aiengineer": {
+   "fit": 0
+  },
+  "electrosonic|avlabtechnician": {
+   "fit": 0
+  },
+  "elementmaterials|electricaltechnician1": {
+   "fit": 0
+  },
+  "elevatesemiconductor|analogdesignengineer": {
+   "fit": 0
+  },
+  "elevatesemiconductor|productengineer": {
+   "fit": 0
+  },
+  "elliottdavis|associatedataengineer": {
+   "fit": 0
+  },
+  "elutions|domainengineer": {
+   "fit": 0
+  },
+  "embeddingvc|aiengineerearlycareer": {
+   "fit": 0
+  },
+  "emersonelectric|analogembeddedhardwaredesignengineer": {
+   "fit": 0
+  },
+  "emersonelectric|electricaldesignengineer": {
+   "fit": 0
+  },
+  "emersonelectric|emcengineer": {
+   "fit": 0
+  },
+  "emersonelectric|hardwaredigitalengineer": {
+   "fit": 0
+  },
+  "emersonelectric|softwaredevelopercnet": {
+   "fit": 0
+  },
+  "emersonelectric|softwareengineer": {
+   "fit": 0
+  },
+  "emersonelectric|softwareengineerappliedai": {
+   "fit": 0
+  },
+  "empirestaterealtytrust|appliedaiengineer1": {
+   "fit": 0
+  },
+  "encore|associateapplicationdeveloper": {
+   "fit": 4,
+   "realm": "creative"
+  },
+  "endeavoraicom|forwarddeployedengineer": {
+   "fit": 0
+  },
+  "endeavorhealth|dataanalyticsanalyst1": {
+   "fit": 0
+  },
+  "energytransferpartners|engineerdatainitiatives": {
+   "fit": 0
+  },
+  "engrain|juniorsoftwaredeveloper": {
+   "fit": 0
+  },
+  "engramme|parttimeairesearchevaluator": {
+   "fit": 0
+  },
+  "enterprise|datascientist1": {
+   "fit": 0
+  },
+  "eqltech|foundingfullstackengineerfintechedtech": {
+   "fit": 0
+  },
+  "ercot|marketoperationsengineeranalyst": {
+   "fit": 0
+  },
+  "ernstyoung|artificialintelligenceanalysttaxtechnologyandtransformationartificialintelligence": {
+   "fit": 0
+  },
+  "ernstyoung|assuranceanalystdataandintelligencedelivery": {
+   "fit": 0
+  },
+  "ernstyoung|taxanalysttaxtechnologyandtransformationproducts": {
+   "fit": 0
+  },
+  "ernstyoung|taxtechnologyandtransformationdataengineeringanalysttaxtechnologyandtransformationdataengineering": {
+   "fit": 0
+  },
+  "erpa|softwaredeveloper": {
+   "fit": 0
+  },
+  "espace|dspsoftwareengineer": {
+   "fit": 0
+  },
+  "etched|laboperations": {
+   "fit": 0
+  },
+  "everest|informationtechnologyrotationaldevelopmentprogram": {
+   "fit": 0
+  },
+  "everlaw|softwareengineer1": {
+   "fit": 3,
+   "realm": "political"
+  },
+  "everwatch|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "evio|associateaisoftwareengineer": {
+   "fit": 0
+  },
+  "evolver|researchscientistinformationtheoryandstatisticalinference": {
+   "fit": 0
+  },
+  "exelixis|associateengineeraiandagentics": {
+   "fit": 0
+  },
+  "exiger|aiproductbuilder": {
+   "fit": 0
+  },
+  "exl|juniorsoftwaredeveloper": {
+   "fit": 0
+  },
+  "eyebot|juniorvisionengineer": {
+   "fit": 0
+  },
+  "ey|sdcwamtbackendengineeranalystdallasraleighsanantoniojobdetailsey": {
+   "fit": 0
+  },
+  "ey|servicedeliverycenterworkflowplatformfrontendengineeranalyst": {
+   "fit": 0
+  },
+  "fab2|computervisionsoftwareengineer": {
+   "fit": 0
+  },
+  "fairwinds|entrylevelfrontendsoftwareengineer": {
+   "fit": 0
+  },
+  "fanduel|commercialanalyst": {
+   "fit": 0
+  },
+  "fanduel|softwareengineer": {
+   "fit": 0
+  },
+  "fanniemae|accountingsystemsproductanalysisassociateproductanalysis": {
+   "fit": 0
+  },
+  "fanniemae|analyticsassociateanalyticstest": {
+   "fit": 0
+  },
+  "fanniemae|analyticsmodelingassociateanalyticsandmodelingprogram": {
+   "fit": 0
+  },
+  "fanniemae|productanalystassociateaccountingsystems": {
+   "fit": 0
+  },
+  "fantom|softwareengineerlevel0": {
+   "fit": 0
+  },
+  "faradayfuture|roboticsdataoperator": {
+   "fit": 0
+  },
+  "faradayfuture|sdkplatformengineer": {
+   "fit": 0
+  },
+  "fedwriters|dataengineer": {
+   "fit": 0
+  },
+  "ferguson|qualityassuranceassociatei": {
+   "fit": 0
+  },
+  "fhlbankchicago|modelriskanalyst": {
+   "fit": 0
+  },
+  "fiberlight|gistechnician": {
+   "fit": 0
+  },
+  "fidelityinvestments|leapsoftwareengineer": {
+   "fit": 0
+  },
+  "fidelityinvestments|softwareengineer": {
+   "fit": 0
+  },
+  "fidelityinvestments|softwareengineerleap": {
+   "fit": 0
+  },
+  "fidelityinvestments|softwareengineerleapprogram": {
+   "fit": 0
+  },
+  "fiery|softwareengineer": {
+   "fit": 0
+  },
+  "fiery|softwareengineercolorripimaging": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "fifththirdbank|digitalproductownerassociate": {
+   "fit": 0
+  },
+  "figure|datacollectionqualitysupportpilotsupportteam": {
+   "fit": 0
+  },
+  "figure|dataqualityanalyst": {
+   "fit": 0
+  },
+  "figure|proceduresqualityassociatepilotsupportteam": {
+   "fit": 0
+  },
+  "finastra|associateaiengineer": {
+   "fit": 0
+  },
+  "firstcash|ithardwarerepairtechnician": {
+   "fit": 0
+  },
+  "firstenergy|dataanalyst12supplychainanalytics": {
+   "fit": 0
+  },
+  "fiserv|productsupportengineer": {
+   "fit": 0
+  },
+  "fishrichardsonpc|technologyspecialistcomputerscienceandelectricalengineering": {
+   "fit": 0
+  },
+  "fiskars|rdearlycareerprogramnewgradtrainee": {
+   "fit": 0
+  },
+  "flexcompute|scientificcomputingnewgradrisingstars": {
+   "fit": 0
+  },
+  "flexcompute|softwareengineerinfrastructure": {
+   "fit": 0
+  },
+  "flexential|criticalinfrastructureengineerflexentialtalentcommunity": {
+   "fit": 0
+  },
+  "flextronicsinternational|debugtechnician": {
+   "fit": 0
+  },
+  "flex|debugtechnician": {
+   "fit": 0
+  },
+  "focused|prototypeengineer": {
+   "fit": 0
+  },
+  "foleyentertainment|associatebusinessstrategyandanalytics": {
+   "fit": 0
+  },
+  "fordmotor|electronicshardwareengineerfailureanalysis": {
+   "fit": 0
+  },
+  "fordmotor|fullstacksoftwareengineer": {
+   "fit": 0
+  },
+  "fordmotor|productdevelopmentengineer": {
+   "fit": 0
+  },
+  "forgenano|softwareengineer1": {
+   "fit": 0
+  },
+  "formlabs|embeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "formlabs|rdreliabilitytestengineerentrylevel": {
+   "fit": 0
+  },
+  "fortegra|juniordataanalyst": {
+   "fit": 0
+  },
+  "fortell|engineeringtechnician": {
+   "fit": 0
+  },
+  "fortinet|earlycareersappliedaiengineer": {
+   "fit": 0
+  },
+  "fortinet|earlycareerssoftwaredeveloper": {
+   "fit": 0
+  },
+  "fortinet|earlycareerssoftwareengineer": {
+   "fit": 0
+  },
+  "fortinet|embeddedsoftwareengineerearlycareers": {
+   "fit": 0
+  },
+  "fortinet|softwaredevelopmentengineer": {
+   "fit": 0
+  },
+  "fortinet|softwaredevelopmentengineergui": {
+   "fit": 0
+  },
+  "fortinet|softwareengineer": {
+   "fit": 0
+  },
+  "fortive|associatedataanalyticsandengineeringtrack": {
+   "fit": 0
+  },
+  "fortive|associateproductdevelopmenttrackgloballeadershipdevelopmentprogram": {
+   "fit": 0
+  },
+  "fortressinformationsecurity|fastlaneproductassociate": {
+   "fit": 0
+  },
+  "foxconnindustrialinternet|debugtechnician": {
+   "fit": 0
+  },
+  "framatome|computerscienceengineer1cranberrytownship": {
+   "fit": 0
+  },
+  "framatome|computerscienceengineer1earlycareers": {
+   "fit": 0
+  },
+  "framatome|computerscienceengineer1richland": {
+   "fit": 0
+  },
+  "freeform|electricalengineernewgrad": {
+   "fit": 0
+  },
+  "freeform|fpgaengineernewgrad": {
+   "fit": 0
+  },
+  "freeform|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "frequentis|juniorsystemsintegrationengineer": {
+   "fit": 0
+  },
+  "frontier|associatesoftwaredeveloper": {
+   "fit": 0
+  },
+  "frontier|earlycareerassociatedatascientist": {
+   "fit": 0
+  },
+  "fsh|engineernewgrad": {
+   "fit": 4,
+   "realm": "political"
+  },
+  "fsstudio|robotteleoperator": {
+   "fit": 0
+  },
+  "fulgenttherapeutics|solutionssoftwareanalystscientistengineerworkflow": {
+   "fit": 0
+  },
+  "fullstory|dataengineer": {
+   "fit": 0
+  },
+  "further|analyticsdevelopernewgrad": {
+   "fit": 0
+  },
+  "further|entrylevelaidataengineer": {
+   "fit": 0
+  },
+  "further|entryleveldevelopernewgrad": {
+   "fit": 0
+  },
+  "further|graduateprogramentrylevelanalyst": {
+   "fit": 0
+  },
+  "futuretech|computerrepairtechnician": {
+   "fit": 0
+  },
+  "g20|lowlatencymarketmakingengineer": {
+   "fit": 0
+  },
+  "gaf|productmanagementrotationalassociate": {
+   "fit": 0
+  },
+  "gainwell|associateprofessionalapplicationdesigner": {
+   "fit": 3,
+   "realm": "political"
+  },
+  "gainwell|earlycareerbusinessanalyst": {
+   "fit": 0
+  },
+  "garage|softwareengineer": {
+   "fit": 0
+  },
+  "garmin|electricaldesignengineer1": {
+   "fit": 0
+  },
+  "garmin|engineeringtechnician": {
+   "fit": 0
+  },
+  "garmin|softwareengineer1android": {
+   "fit": 0
+  },
+  "garmin|softwareengineer1cmecmaptech": {
+   "fit": 0
+  },
+  "garmin|softwareengineer1webapplications": {
+   "fit": 0
+  },
+  "garnerhealth|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "gartner|associatedataanalyst": {
+   "fit": 0
+  },
+  "gauntletnetworks|quantdeveloperearlycareer": {
+   "fit": 0
+  },
+  "gauntletnetworks|softwareengineerearlycareer": {
+   "fit": 0
+  },
+  "geaerospace|electricalengineer": {
+   "fit": 0
+  },
+  "geek|applicationengineerroboticsintegration": {
+   "fit": 0
+  },
+  "generalatomics|associatesoftwaredeveloper": {
+   "fit": 0
+  },
+  "generalatomics|machinelearningengineer1": {
+   "fit": 0
+  },
+  "generalatomics|pcboarddesigner1": {
+   "fit": 0
+  },
+  "generalatomics|softwaredeveloper": {
+   "fit": 0
+  },
+  "generalatomics|softwaredeveloper1": {
+   "fit": 0
+  },
+  "generalatomics|xraycalibrationscientist": {
+   "fit": 0
+  },
+  "generalist|researchassistant": {
+   "fit": 0
+  },
+  "generalmotors|softwareengineeravhilplatformandservicesearlycareer": {
+   "fit": 0
+  },
+  "gentex|systemsengineer1sensing": {
+   "fit": 0
+  },
+  "genuineparts|softwareengineer1": {
+   "fit": 0
+  },
+  "geosyntecconsultants|pcbdesignengineer": {
+   "fit": 0
+  },
+  "gevernova|embeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "ghd|graduatedeveloper": {
+   "fit": 0
+  },
+  "ghostrobotics|engineerembeddedsystemselectronics": {
+   "fit": 0
+  },
+  "globalfoundries|aienableddevicemodeling": {
+   "fit": 0
+  },
+  "globalfoundries|cpuipdesignengineernewgrad": {
+   "fit": 0
+  },
+  "globalfoundries|datasystemsandautomationanalyst": {
+   "fit": 0
+  },
+  "globalfoundries|designverificationengineer": {
+   "fit": 0
+  },
+  "globalfoundries|devicecompactmodelingengineer": {
+   "fit": 0
+  },
+  "globalfoundries|deviceengineersiliconphotonics": {
+   "fit": 0
+  },
+  "globalfoundries|deviceengineerulpcmos": {
+   "fit": 0
+  },
+  "globalfoundries|newproductdevelopmenttestengineernewgrad": {
+   "fit": 0
+  },
+  "globalfoundries|rftechnologydevelopmentdeviceengineernewgrad": {
+   "fit": 0
+  },
+  "globalfoundries|siliconphotonicsdeviceengineer": {
+   "fit": 0
+  },
+  "globalfoundries|siliconphotonicstestdevelopmentengineer": {
+   "fit": 0
+  },
+  "globalfoundries|systemsengineer": {
+   "fit": 0
+  },
+  "globallendingservices|businessanalyst": {
+   "fit": 0
+  },
+  "globallendingservices|datadeveloper": {
+   "fit": 0
+  },
+  "globallendingservices|datascientistdecember": {
+   "fit": 0
+  },
+  "globallendingservices|softwaredeveloper": {
+   "fit": 0
+  },
+  "glotech|engineeringtechnician": {
+   "fit": 0
+  },
+  "gmfinancial|pricinganalyticsanalyst": {
+   "fit": 0
+  },
+  "gmfinancial|softwaredevelopmentengineer1multipleteams": {
+   "fit": 0
+  },
+  "goaly|aiinfraengineernewgrad": {
+   "fit": 0
+  },
+  "goaly|appliedaiengineerearlycareer": {
+   "fit": 0
+  },
+  "gofishdigital|mediaandmarketingdatascientist": {
+   "fit": 0
+  },
+  "goldmansachs|assetwealthmanagementmultipleteams": {
+   "fit": 0
+  },
+  "goldmansachs|dataplatformengineering": {
+   "fit": 0
+  },
+  "goldmansachs|newanalystengineering": {
+   "fit": 0
+  },
+  "goodapple|dataanalyst": {
+   "fit": 0
+  },
+  "goodfire|researchfellow": {
+   "fit": 0
+  },
+  "google|associatepartnersolutionsengineergtechadssellside": {
+   "fit": 0
+  },
+  "google|platformcustomerengineersmbgooglecloud": {
+   "fit": 0
+  },
+  "google|researchengineerpolaris": {
+   "fit": 0
+  },
+  "grahamcapitalmanagement|tradingtechnologysoftwaredeveloper": {
+   "fit": 0
+  },
+  "gravitate|softwareengineerentrylevel": {
+   "fit": 0
+  },
+  "graviton|quantitativeresearcher": {
+   "fit": 0
+  },
+  "graymatterrobotics|forwarddeployedengineer": {
+   "fit": 0
+  },
+  "greatamericaninsurance|associatedatascientistgraduatedevelopmentprogram": {
+   "fit": 0
+  },
+  "greenwoodvillagesouth|dataengineeringassociate": {
+   "fit": 0
+  },
+  "greystarworldwide|associateanalyticsengineer": {
+   "fit": 0
+  },
+  "groundswell|technicalconsultantentrylevel": {
+   "fit": 0
+  },
+  "grupobimbo|marketinganalyst": {
+   "fit": 0
+  },
+  "grvty|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "gsms|pricinganalyst": {
+   "fit": 0
+  },
+  "guerbet|electricalengineer1": {
+   "fit": 0
+  },
+  "guidehouse|jronestreamdeveloper": {
+   "fit": 0
+  },
+  "guidewire|softwareengineer": {
+   "fit": 0
+  },
+  "haasautomation|electricalengineer1": {
+   "fit": 0
+  },
+  "halma|productspecialist": {
+   "fit": 0
+  },
+  "handshake|machinelearningengineer1": {
+   "fit": 0
+  },
+  "hanescompanies|productmanagementtrainee": {
+   "fit": 0
+  },
+  "harbingermotors|associatedesignreleaseengineerlowvoltage": {
+   "fit": 0
+  },
+  "harvarduniversity|strategicanalyticsfellow": {
+   "fit": 0
+  },
+  "harwoodinternational|aibusinesssolutionsanalyst": {
+   "fit": 0
+  },
+  "haskell|constructiontechnologyspecialistairesearcher": {
+   "fit": 0
+  },
+  "havocai|groundvehicleautonomyintegrationengineer": {
+   "fit": 0
+  },
+  "havocai|vehicleautonomyintegrationengineer": {
+   "fit": 0
+  },
+  "headlandstech|csoftwaredevelopernewgrad": {
+   "fit": 0
+  },
+  "healthpartners|applicationanalystanddeveloperepicradiant": {
+   "fit": 0
+  },
+  "hearst|ainewsroomdeveloperfellow": {
+   "fit": 4,
+   "realm": "creative"
+  },
+  "hedgespecialty|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "henrymjacksonfoundationfortheadvancementofmilitarymedicine|programmeranalystasc": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|electricalhardwareengineer1graduate": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|electricalhardwareengineergraduate": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|firmwareengineergraduate": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|graduateelectricalhardwareengineer1": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|graduatesystemssoftwareengineer1": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|productmanagementgraduate": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|productmanagementgraduatemastersmba": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|softwareengineer1": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|softwareengineergraduate": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|softwareengineeri": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|storagesystemssoftwareengineer": {
+   "fit": 0
+  },
+  "hewlettpackardenterprise|vlsiengineer1graduate": {
+   "fit": 0
+  },
+  "hewlettpackard|softwareproductsecurityengineer": {
+   "fit": 0
+  },
+  "hfsinclair|rotationaldevelopmentprogramassociatecommercial": {
+   "fit": 0
+  },
+  "hiddenlevel|electricalengineerdigitalhardware": {
+   "fit": 0
+  },
+  "hmsa|associateaiengineer": {
+   "fit": 0
+  },
+  "hntb|gisanalyst1newgrad": {
+   "fit": 0
+  },
+  "hntb|softwareengineer1newgrad": {
+   "fit": 0
+  },
+  "homedepot|analystfulfillment": {
+   "fit": 0
+  },
+  "honda|mechatronicstestengineer": {
+   "fit": 0
+  },
+  "honeywellaerospace|engineeringtechnician1": {
+   "fit": 0
+  },
+  "honeywellaerospace|informationsystemsdatasciencenewgrad": {
+   "fit": 0
+  },
+  "honeywellaerospace|softwareengineer1": {
+   "fit": 0
+  },
+  "honeywellaerospace|softwareengineeringnewgrad": {
+   "fit": 0
+  },
+  "honeywellaerospace|softwareengineerrecentgrad": {
+   "fit": 0
+  },
+  "hooglee|annotationspecialistvideo": {
+   "fit": 0
+  },
+  "horizonintelligencelabs|aisoftwareengineer": {
+   "fit": 0
+  },
+  "horizonmedia|associatedatasciencemarketingscience": {
+   "fit": 0
+  },
+  "hottingerbrelkjaer|electricalengineer": {
+   "fit": 0
+  },
+  "hottingerbrelkjaer|realtimesoftwareengineer": {
+   "fit": 0
+  },
+  "hp|linuxandroidembeddedfirmwaredeveloperpoly": {
+   "fit": 0
+  },
+  "hp|softwareapplicationsengineer": {
+   "fit": 0
+  },
+  "hub|businessintelligenceassociate": {
+   "fit": 0
+  },
+  "huckberry|businessanalystaiautomation": {
+   "fit": 0
+  },
+  "hudsonhospitalclinic|applicationanalystanddeveloperepicradiant": {
+   "fit": 0
+  },
+  "hudsonrivertrading|designverificationengineerdv": {
+   "fit": 0
+  },
+  "hudsonrivertrading|hardwaredesignengineer": {
+   "fit": 0
+  },
+  "humaninterest|softwareengineer1": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "humblerobotics|autonomyengineerdata": {
+   "fit": 0
+  },
+  "humblerobotics|hardwareintegrationengineer": {
+   "fit": 0
+  },
+  "hunterdouglas|associatemanufacturingengineer": {
+   "fit": 0
+  },
+  "huntingtoningalls|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "huntingtoningalls|earlycareersoftwareengineer": {
+   "fit": 0
+  },
+  "huntingtoningalls|radiofrequencyelectronicstechnician": {
+   "fit": 0
+  },
+  "huntingtoningalls|softwareengineer": {
+   "fit": 0
+  },
+  "huntingtoningalls|systemsengineer1navytrainingsystems": {
+   "fit": 0
+  },
+  "hyphenate|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "hyvesolutions|systemengineer": {
+   "fit": 0
+  },
+  "i360technologies|oracleanalyticsfdideveloper": {
+   "fit": 0
+  },
+  "i3|juniormachinelearningengineer": {
+   "fit": 0
+  },
+  "ibm|applicationarchitecthybridcloudmanage": {
+   "fit": 0
+  },
+  "ibm|applicationdevelopercloudfullstack": {
+   "fit": 0
+  },
+  "ibm|applicationdeveloperhybridcloudmanage": {
+   "fit": 0
+  },
+  "ibm|applicationdeveloperjavawebtechnologies": {
+   "fit": 0
+  },
+  "ibm|applicationdeveloperopensource": {
+   "fit": 0
+  },
+  "ibm|applicationdeveloperrdbms": {
+   "fit": 0
+  },
+  "ibm|associatedataengineeraianalytics": {
+   "fit": 0
+  },
+  "ibm|datascientistai": {
+   "fit": 0
+  },
+  "ibm|entrylevelbackenddeveloper": {
+   "fit": 0
+  },
+  "ibm|entrylevelhardwaredeveloper": {
+   "fit": 0
+  },
+  "ibm|entrylevelproductmanagement": {
+   "fit": 0
+  },
+  "ibm|entrylevelsoftwareengineer": {
+   "fit": 0
+  },
+  "ibm|globalmobilitydatareportinganalyst": {
+   "fit": 0
+  },
+  "ibm|itlabtechnicianapprentice": {
+   "fit": 0
+  },
+  "ibm|mainframesystemverificationtesterapprentice": {
+   "fit": 0
+  },
+  "ibm|quantumalgorithmengineer": {
+   "fit": 0
+  },
+  "ibm|quantumdemonstrationexperimentalist": {
+   "fit": 0
+  },
+  "ibm|qubitcharacterizationengineer": {
+   "fit": 0
+  },
+  "ibm|researchscientistaifoundations": {
+   "fit": 0
+  },
+  "icapitalnetwork|alternativedatamanagementanalyst": {
+   "fit": 0
+  },
+  "icapital|pythonengineeranddeveloperassociate": {
+   "fit": 0
+  },
+  "identitydigital|softwareengineer1": {
+   "fit": 0
+  },
+  "idme|datascientistnewgrad": {
+   "fit": 3,
+   "realm": "political"
+  },
+  "idplans|fielddataspecialist": {
+   "fit": 0
+  },
+  "ifit|electricalengineer": {
+   "fit": 0
+  },
+  "illinoissecretaryofstate|informationsystemstechnician1": {
+   "fit": 0
+  },
+  "illinoistoolworks|componentelectricalengineer": {
+   "fit": 0
+  },
+  "imanage|appliedaiengineer": {
+   "fit": 0
+  },
+  "imanage|appliedaiengineernewgrad": {
+   "fit": 0
+  },
+  "imbue|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "imctrading|performanceengineer": {
+   "fit": 0
+  },
+  "imec|testengineerforsuperconductingelectronics": {
+   "fit": 0
+  },
+  "immersionconsulting|analystjuniorsoftwareengineer": {
+   "fit": 0
+  },
+  "impiricus|softwareengineer": {
+   "fit": 0
+  },
+  "indeedflex|productbuilder": {
+   "fit": 0
+  },
+  "infineon|graduatedigitaldesignengineer": {
+   "fit": 0
+  },
+  "infineon|graduateengineerdigitaldesign": {
+   "fit": 0
+  },
+  "infineon|graduateradiationtestengineer": {
+   "fit": 0
+  },
+  "infineon|graduatetestdevelopmentengineer": {
+   "fit": 0
+  },
+  "infineon|graduateunittestengineer": {
+   "fit": 0
+  },
+  "infineon|labtechnician": {
+   "fit": 0
+  },
+  "infinitecomputersolutions|applicationdeveloper": {
+   "fit": 0
+  },
+  "infinitecomputersolutions|associateapplicationdeveloper": {
+   "fit": 0
+  },
+  "infleqtion|quantumsoftwareengineercompilercontrolsystems": {
+   "fit": 0
+  },
+  "infosys|enterpriseaibusinessanalystdataanalyticsbusinessconsulting": {
+   "fit": 0
+  },
+  "infosys|generativeaiengineer": {
+   "fit": 0
+  },
+  "infosys|healthcaretechconsultant": {
+   "fit": 0
+  },
+  "infosys|javadeveloper": {
+   "fit": 0
+  },
+  "infosys|javafullstackdeveloper": {
+   "fit": 0
+  },
+  "infosys|specialistprogrammer": {
+   "fit": 0
+  },
+  "infosys|technologyconsultant1multipleteams": {
+   "fit": 0
+  },
+  "innodata|gisspecialistagricultureprojectbased": {
+   "fit": 0
+  },
+  "inovonics|manufacturingtestengineer": {
+   "fit": 0
+  },
+  "intactinsuranceus|softwaredeveloperihybrid": {
+   "fit": 0
+  },
+  "integratedbiosciences|softwareengineerrobotics": {
+   "fit": 0
+  },
+  "intelliguard|fullstacksoftwareengineer": {
+   "fit": 0
+  },
+  "intel|cadedatoolsautomationengineer": {
+   "fit": 0
+  },
+  "intel|designverificationengineer": {
+   "fit": 0
+  },
+  "intel|edatoolssoftwareengineer": {
+   "fit": 0
+  },
+  "intel|electricalfailureanalysisengineernanoprobing": {
+   "fit": 0
+  },
+  "intel|ethernetsystemintegrationengineer": {
+   "fit": 0
+  },
+  "intel|foundryadvanceddevicedevelopmentengineer": {
+   "fit": 0
+  },
+  "intercontinentalexchange|analystmarketdata": {
+   "fit": 0
+  },
+  "internetbrands|associateairesearchoperationsanalyst": {
+   "fit": 0
+  },
+  "internetbrands|associateaisoftwareengineer": {
+   "fit": 0
+  },
+  "intersystems|softwareengineerrotationalprogramearlycareer": {
+   "fit": 0
+  },
+  "intetics|datacollector": {
+   "fit": 0
+  },
+  "intetics|datasurveyor": {
+   "fit": 0
+  },
+  "intetics|fielddataresearcher": {
+   "fit": 0
+  },
+  "intuitivemachines|simulationsoftwareengineer": {
+   "fit": 0
+  },
+  "invenergy|analystgeospatialgis": {
+   "fit": 0
+  },
+  "investure|softwareengineergeneralist": {
+   "fit": 0
+  },
+  "ion|productmanagementanalystleadershipdevelopmentprogram": {
+   "fit": 0
+  },
+  "ion|productmanagementquantitativeanalystleadershipdevelopmentprogram": {
+   "fit": 0
+  },
+  "ion|softwaredeveloperleadershipdevelopmentprogram": {
+   "fit": 0
+  },
+  "ipsos|researchanalystglobalmodelingunit": {
+   "fit": 0
+  },
+  "ipsos|researchanalystonlinecommunities": {
+   "fit": 0
+  },
+  "ironsite|forwarddeployedengineerhardware": {
+   "fit": 0
+  },
+  "isembard|forwarddeployedengineer": {
+   "fit": 0
+  },
+  "isoftstone|dataanalyst": {
+   "fit": 0
+  },
+  "isoftstone|juniorfullstacksoftwareengineer": {
+   "fit": 0
+  },
+  "istprecision|fieldprogrammablegatearraysengineer": {
+   "fit": 0
+  },
+  "itainternational|juniorpowerplatformdeveloper": {
+   "fit": 0
+  },
+  "itcfederal|datascientist": {
+   "fit": 0
+  },
+  "ixllearning|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "jabil|conversionsdiagnostictechnician1": {
+   "fit": 0
+  },
+  "jackhenry|softwareengineer": {
+   "fit": 0
+  },
+  "jacksonlaboratory|associatescientificsoftwareengineer": {
+   "fit": 0
+  },
+  "jacobs|entrylevelsoftwareengineer": {
+   "fit": 0
+  },
+  "janson|juniordataanalystdeveloper": {
+   "fit": 0
+  },
+  "january|appliedscientistmachinelearning": {
+   "fit": 0
+  },
+  "jbharris|juniorbusinessdataanalyst": {
+   "fit": 0
+  },
+  "jefferies|technologyassociatenewyorkibcrmanalytics": {
+   "fit": 0
+  },
+  "jessupuniversity|dataandoperationsanalyst": {
+   "fit": 0
+  },
+  "johndeere|engineersoftware": {
+   "fit": 0
+  },
+  "johnsoncontrols|nextgensoftwareengineer": {
+   "fit": 0
+  },
+  "joybaking|dataanalyticsengineer": {
+   "fit": 0
+  },
+  "jpmorganchase|pricingdirectevaluatorsecuritizedproductsgroupanalyst": {
+   "fit": 0
+  },
+  "jpmorganchase|publicfinanceanalystdigitalproducts": {
+   "fit": 0
+  },
+  "jsl|sustainmentdatascienceanalysissupport": {
+   "fit": 0
+  },
+  "jt4|programmeri": {
+   "fit": 0
+  },
+  "jupiterintelligence|quantitativeeconomicmodeler": {
+   "fit": 0
+  },
+  "jwspeaker|electronicengineeringtechnician": {
+   "fit": 0
+  },
+  "k1|aiengineer": {
+   "fit": 0
+  },
+  "k2space|flightsoftwareengineer": {
+   "fit": 0
+  },
+  "k2space|groundsoftwareengineer": {
+   "fit": 0
+  },
+  "kairospower|firmwaredevelopmentengineer": {
+   "fit": 0
+  },
+  "kalshi|softwareengineermarketing": {
+   "fit": 0
+  },
+  "karmanspacedefense|electricalengineer1": {
+   "fit": 0
+  },
+  "karman|embeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "kbpbrands|associatebusinesssystemanalyst": {
+   "fit": 0
+  },
+  "kebamerica|softwaredesignengineer": {
+   "fit": 0
+  },
+  "keenfinity|engineeringtechnician": {
+   "fit": 0
+  },
+  "keysight|asicdigitaldigitalsignalprocessingdesignengineer": {
+   "fit": 0
+  },
+  "keysight|digitalphysicaldesignengineer": {
+   "fit": 0
+  },
+  "keysight|ictestengineer": {
+   "fit": 0
+  },
+  "keysight|mmicdesignengineer": {
+   "fit": 0
+  },
+  "keysight|npiengineerhardwareswtest": {
+   "fit": 0
+  },
+  "keysight|rdsoftwareengineer": {
+   "fit": 0
+  },
+  "keysight|rdsoftwareengineerelectronicmeasurementsystems": {
+   "fit": 0
+  },
+  "keysight|softwareengineersemiconductortechnologycnet": {
+   "fit": 0
+  },
+  "key|applicationsengineeringtechnician1": {
+   "fit": 0
+  },
+  "kiralearning|softwareengineerentrylevel": {
+   "fit": 0
+  },
+  "kissproducts|categorydataanalyst": {
+   "fit": 0
+  },
+  "kissproducts|productassociateproductdevelopmentmanagement": {
+   "fit": 0
+  },
+  "kitware|softwaredeveloper": {
+   "fit": 0
+  },
+  "kla|aiengineercomputervisionsignalprocessing": {
+   "fit": 0
+  },
+  "kla|associatetestengineer": {
+   "fit": 0
+  },
+  "kla|importexportanalyst": {
+   "fit": 0
+  },
+  "kleinfelder|giscadspecialist": {
+   "fit": 0
+  },
+  "kleintools|leadershipprogramproductmanagement": {
+   "fit": 0
+  },
+  "koah|softwareengineerearlycareer": {
+   "fit": 0
+  },
+  "kobaltlabs|softwareengineerfullstack": {
+   "fit": 0
+  },
+  "koch|businessdataanalyst": {
+   "fit": 0
+  },
+  "koch|manufacturingdatatechnician": {
+   "fit": 0
+  },
+  "koch|signalintegritysystemsengineer": {
+   "fit": 0
+  },
+  "koch|softwareengineeraiagents": {
+   "fit": 0
+  },
+  "koddi|associatedigitalmarketinganalyst": {
+   "fit": 0
+  },
+  "koddi|associateprogramanalyst": {
+   "fit": 0
+  },
+  "koddi|associatetechnicalprogramanalyst": {
+   "fit": 0
+  },
+  "komatsu|softwareengineer": {
+   "fit": 0
+  },
+  "kraftheinz|plantdigitaltechnician": {
+   "fit": 0
+  },
+  "ksb|digitaltransformationstrategist": {
+   "fit": 0
+  },
+  "lamresearch|electricalengineer1electricalengineering": {
+   "fit": 0
+  },
+  "lansingboardofwaterlight|dataanalyst1strategicplanning": {
+   "fit": 0
+  },
+  "lanterisspacesystems|simulationsoftwareengineer": {
+   "fit": 0
+  },
+  "lastingchange|aiapplicationsdeveloper": {
+   "fit": 0
+  },
+  "lastingchange|datasolutionsassociate": {
+   "fit": 0
+  },
+  "launchdarkly|demoengineer": {
+   "fit": 0
+  },
+  "leaderbank|aiautomationengineer": {
+   "fit": 0
+  },
+  "leolabs|embeddedsoftwareengineerpipeline": {
+   "fit": 0
+  },
+  "leonardodrs|productengineer": {
+   "fit": 0
+  },
+  "leonardodrs|productengineernewgrad": {
+   "fit": 0
+  },
+  "leonardodrs|softwareengineer12radarsoftware": {
+   "fit": 0
+  },
+  "leonardodrs|testengineer1newgrad": {
+   "fit": 0
+  },
+  "leviton|associateelectricalengineer": {
+   "fit": 0
+  },
+  "lgenergysolution|engineer1essdevelopment": {
+   "fit": 0
+  },
+  "lifetime|sportsstatistician": {
+   "fit": 0
+  },
+  "lightcast|associateappliedmachinelearningscientist": {
+   "fit": 0
+  },
+  "liquid|computertechnician": {
+   "fit": 0
+  },
+  "liquid|level1computerhardwaretechnician": {
+   "fit": 0
+  },
+  "litera|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "littlecaesarsenterprises|appliedaiengineer1": {
+   "fit": 0
+  },
+  "loft|digitalanalyticsreportinganalyst": {
+   "fit": 0
+  },
+  "londoncomputersystems|websitedesignerdeveloper": {
+   "fit": 0
+  },
+  "loop|aisoftwareengineernewgrad": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "losangelesdodgers|analystinternationalbaseballstrategyinformation": {
+   "fit": 0
+  },
+  "lovelytics|advanceprogramdataassociate": {
+   "fit": 0
+  },
+  "lplfinancial|dataengineeringnewgrad": {
+   "fit": 0
+  },
+  "lplfinancial|productmanagementnewgradproduct": {
+   "fit": 0
+  },
+  "lplfinancial|softwareengineeringnewgrad": {
+   "fit": 0
+  },
+  "lumaril|engineergeneralist": {
+   "fit": 0
+  },
+  "lyft|softwareengineer": {
+   "fit": 0
+  },
+  "lyteai|opticalsystemintegrationengineersystemoptics": {
+   "fit": 0
+  },
+  "mach9|machinelearningengineerproduct": {
+   "fit": 0
+  },
+  "mach9|softwareengineer3dgraphics": {
+   "fit": 0
+  },
+  "macom|diodeintegrationengineer": {
+   "fit": 0
+  },
+  "macom|electronicdesignengineer1": {
+   "fit": 0
+  },
+  "macom|iclayoutdrafter": {
+   "fit": 0
+  },
+  "macom|productengineer": {
+   "fit": 0
+  },
+  "macom|productengineer1rfmicrowavemoduleproducts": {
+   "fit": 0
+  },
+  "magna|engineeringtesttechnician": {
+   "fit": 0
+  },
+  "manitowoc|softwareengineer1": {
+   "fit": 0
+  },
+  "marcusthomas|associatedataengineer": {
+   "fit": 0
+  },
+  "marketlab|productmanagementspecialistnewproductdevelopment": {
+   "fit": 0
+  },
+  "markon|softwareengineerlevel0": {
+   "fit": 0
+  },
+  "marlabs|entrylevelprogrammeranalyst": {
+   "fit": 0
+  },
+  "marlabs|entrylevelprogrammerdeveloper": {
+   "fit": 0
+  },
+  "marmonfoodservice|qualityassuranceengineer": {
+   "fit": 0
+  },
+  "marshallwace|quantresearchquantitativeassociateprogramme": {
+   "fit": 0
+  },
+  "marvell|acceleratedcomputingsolutionsanalystearlycareer": {
+   "fit": 0
+  },
+  "marvell|digitalicdesignengineerearlycareer": {
+   "fit": 0
+  },
+  "marvell|softwarefirmwareengineerearlycareer": {
+   "fit": 0
+  },
+  "massgeneralbrigham|postdoctoralresearchfellowshipmedicalartificialintelligence": {
+   "fit": 0
+  },
+  "matadorresources|gistechnician": {
+   "fit": 0
+  },
+  "matrixglobal|aiengineer": {
+   "fit": 0
+  },
+  "matx|formalverificationengineer": {
+   "fit": 0
+  },
+  "mavensecurities|graduatefloortrader": {
+   "fit": 0
+  },
+  "maxinsights|datacollectionoperator": {
+   "fit": 0
+  },
+  "mayoclinic|associateaimlengineer": {
+   "fit": 0
+  },
+  "mayoclinic|embeddedanalogelectricalengineer": {
+   "fit": 0
+  },
+  "mcsg|cfssoftwaredeveloper": {
+   "fit": 0
+  },
+  "medicalmutualofohio|softwaredeveloper1": {
+   "fit": 0
+  },
+  "medicuseconomics|earlycareerhealthdataanalystusingr": {
+   "fit": 0
+  },
+  "medpace|entryclinicalintelligenceanalyst": {
+   "fit": 0
+  },
+  "medpace|juniorbusinessintelligenceanalyst": {
+   "fit": 0
+  },
+  "medpace|juniordatagovernanceanalyst": {
+   "fit": 0
+  },
+  "medpace|shinyappdeveloper": {
+   "fit": 0
+  },
+  "menarini|associateinsightsanalystusmedicalaffairs": {
+   "fit": 0
+  },
+  "mendix|enterpriseaiengineeramericasintelligencecenterx": {
+   "fit": 0
+  },
+  "meow|softwareengineer": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "meow|softwareengineerdecembergraduates": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "merchantsinsurance|juniorsqldeveloper": {
+   "fit": 0
+  },
+  "metaphase|juniorforwarddeployedengineer": {
+   "fit": 0
+  },
+  "meta|asicengineernewgradperformancearchitectureandmodeling": {
+   "fit": 0
+  },
+  "meta|asicengineerperformancearchitectureandmodeling": {
+   "fit": 0
+  },
+  "metropolitancouncil|associatedataengineer": {
+   "fit": 3,
+   "realm": "political"
+  },
+  "metropolitantransportationauthority|applicationdeveloperlevel15peoplesofttcu": {
+   "fit": 0
+  },
+  "meyerdistributing|juniorfullstackdeveloper": {
+   "fit": 0
+  },
+  "mgmresortsinternational|computerengineerthecosmopolitanoflasvegas": {
+   "fit": 0
+  },
+  "miamiheat|frontendwebdeveloper": {
+   "fit": 0
+  },
+  "michelin|datascientist": {
+   "fit": 0
+  },
+  "microchip|engineer1layoutlayout": {
+   "fit": 0
+  },
+  "microchip|engineer1productanalogic": {
+   "fit": 0
+  },
+  "microchip|producttestengineer1networkingconnectivitysolutions": {
+   "fit": 0
+  },
+  "microchip|technician1packageandpcbassemblylab": {
+   "fit": 0
+  },
+  "micron|aiengineernewgrad": {
+   "fit": 0
+  },
+  "micron|cadengineernewgrad": {
+   "fit": 0
+  },
+  "micron|designfortestengineernewgradhbm": {
+   "fit": 0
+  },
+  "micron|designvalidationproductengineernewgradengineeringhighbmpsedesignvalidation": {
+   "fit": 0
+  },
+  "micron|dramdesignengineernewgrad": {
+   "fit": 0
+  },
+  "micron|dramproductdevelopmentengineernewgrad": {
+   "fit": 0
+  },
+  "micron|electricaldesignengineernewgradsystemsintegrationgroup": {
+   "fit": 0
+  },
+  "micron|engineernewgradadvancedpackagingdevelopmentdesignenablementlayout": {
+   "fit": 0
+  },
+  "micron|engineernewgradedgesystemsarchitecture": {
+   "fit": 0
+  },
+  "micron|memorydesignengineernewgradengineerddegipdevelopment": {
+   "fit": 0
+  },
+  "micron|memorysystemarchitectnewgradhbmgenerativeai": {
+   "fit": 0
+  },
+  "micron|mixedsignaldesignengineernewgradhbm": {
+   "fit": 0
+  },
+  "micron|nandcustomtestcircuitdesignengineernewgrad": {
+   "fit": 0
+  },
+  "micron|productarchitectureengineernewgrad": {
+   "fit": 0
+  },
+  "micron|semiconductordesignengineernewgraddramproductsgroup": {
+   "fit": 0
+  },
+  "microsoft|quantumsystemsstabilitysensitivityengineer": {
+   "fit": 0
+  },
+  "microsoft|softwareengineer": {
+   "fit": 0
+  },
+  "microsoft|softwareengineerctjpoly": {
+   "fit": 0
+  },
+  "midcontinentinstrumentsandavionics|softwarecertificationengineersoftwareverificationengineer": {
+   "fit": 0
+  },
+  "millennialsoftwaresolutions|entrylevelfullstackdeveloper": {
+   "fit": 0
+  },
+  "milliman|aiproductengineer": {
+   "fit": 0
+  },
+  "milliman|productanalyst": {
+   "fit": 0
+  },
+  "minthnorthamerica|sapficofunctionalanalyst": {
+   "fit": 0
+  },
+  "minth|aiengineerembeddedenablementagenticai": {
+   "fit": 0
+  },
+  "mirantis|softwareengineernewgradbackendgo": {
+   "fit": 0
+  },
+  "mistralai|aiscientistrecursiveselfimprovement": {
+   "fit": 0
+  },
+  "mitlincolnlaboratory|dataanalyst": {
+   "fit": 0
+  },
+  "mitlincolnlaboratory|dataanalysts": {
+   "fit": 0
+  },
+  "mitlincolnlaboratory|electricalengineer": {
+   "fit": 0
+  },
+  "mitlincolnlaboratory|electronicsandtestengineerelectronicscircuitstestengineer": {
+   "fit": 0
+  },
+  "mitlincolnlaboratory|softwareengineer": {
+   "fit": 0
+  },
+  "mitlincolnlaboratory|technicianaelectronic": {
+   "fit": 0
+  },
+  "mitre|associateclouddeveloper": {
+   "fit": 0
+  },
+  "mitre|associatecomplexsystemsmodeler": {
+   "fit": 0
+  },
+  "mitre|associatedatascientist": {
+   "fit": 0
+  },
+  "mitre|associateembeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "mitre|associatefibsemengineer": {
+   "fit": 0
+  },
+  "mitre|associatefpgaasicdesignengineer": {
+   "fit": 0
+  },
+  "mitre|associategenerativeaiengineer": {
+   "fit": 0
+  },
+  "mitre|associatemicroelectronicsprocesstechnician": {
+   "fit": 0
+  },
+  "mitre|associatemodelingandsimulationoperationsresearchanalyst": {
+   "fit": 0
+  },
+  "mitre|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "mitre|associatesystemsengineer": {
+   "fit": 0
+  },
+  "mitre|intermediatecomplexsystemsmodeler": {
+   "fit": 0
+  },
+  "mitre|modelingandsimulationengineerassociate": {
+   "fit": 0
+  },
+  "mitre|operationsresearchanalyst": {
+   "fit": 0
+  },
+  "mobilityidealhealth|softwareengineer1": {
+   "fit": 0
+  },
+  "mohawk|productmanagementassociate": {
+   "fit": 0
+  },
+  "monarchquantum|roboticssoftwareengineer": {
+   "fit": 0
+  },
+  "mongodb|associatesolutionsarchitect": {
+   "fit": 0
+  },
+  "moog|associatedesignengineerpwbdesign": {
+   "fit": 0
+  },
+  "moog|associatetestengineer": {
+   "fit": 0
+  },
+  "moog|componentengineer": {
+   "fit": 0
+  },
+  "morganstanley|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "morganstanley|quantitativestrategistassociateetfdesk": {
+   "fit": 0
+  },
+  "morganstanley|quantitativestrategistfixedincomedivisionmunicipalmarkets": {
+   "fit": 0
+  },
+  "morningstar|structuredfinanceanalyticsanalystmethodologyaisolutions": {
+   "fit": 0
+  },
+  "motorolasolutions|androidsoftwareengineer": {
+   "fit": 0
+  },
+  "motorolasolutions|embeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "motorolasolutions|fpgadesignengineer": {
+   "fit": 0
+  },
+  "motorolasolutions|productowner": {
+   "fit": 0
+  },
+  "motorolasolutions|webinterfacesoftwareengineer": {
+   "fit": 0
+  },
+  "motorola|androidsoftwareengineer": {
+   "fit": 0
+  },
+  "mountsaintmarysuniversity|webspecialistwebservicesdepartment": {
+   "fit": 0
+  },
+  "moxxidigital|junioroptimizationspecialist": {
+   "fit": 0
+  },
+  "mscmediterraneanshipping|exporttradeanalyst": {
+   "fit": 0
+  },
+  "msufederalcreditunion|softwareengineerfrontendfullstackmobilewebsitecore": {
+   "fit": 0
+  },
+  "mtbank|forwarddeployeddigitalproductanalystnewgradis": {
+   "fit": 0
+  },
+  "mtbank|managementdevelopmentprogramconsumercreditriskmanagement": {
+   "fit": 0
+  },
+  "mtbank|managementdevelopmentprogramconsumerdepositproducts": {
+   "fit": 0
+  },
+  "mtbank|managementdevelopmentprogramforwarddeployeddigitalproductanalyst": {
+   "fit": 0
+  },
+  "mtbank|managementdevelopmentprogramforwarddeployedproductanalyst": {
+   "fit": 0
+  },
+  "mtbank|managementdevelopmentprogramnewgradcommercialproductmanagement": {
+   "fit": 0
+  },
+  "mtbank|managementdevelopmentprogramnewgradisforwarddeployedproductanalyst": {
+   "fit": 0
+  },
+  "mtbank|technologyapprenticeapplicationdeveloper": {
+   "fit": 0
+  },
+  "mtbank|technologydevelopmentprogramcapacitymanagement": {
+   "fit": 0
+  },
+  "mtbank|technologydevelopmentprogramenterpriseresilienceservices": {
+   "fit": 0
+  },
+  "mtbank|technologydevelopmentprogramsoftwareengineeringaiengineeringplatforms": {
+   "fit": 0
+  },
+  "mtbank|technologydevelopmentprogramsoftwareengineeringcommercialapplicationdevelopment": {
+   "fit": 0
+  },
+  "mtbank|technologydevelopmentprogramsoftwareengineeringconsumermarketingapplicationdevelopment": {
+   "fit": 0
+  },
+  "mtbank|technologydevelopmentprogramsoftwareengineeringdataapiengineering": {
+   "fit": 0
+  },
+  "mtbank|technologydevelopmentprogramsoftwareengineeringdataengineering": {
+   "fit": 0
+  },
+  "mtbank|technologydevelopmentprogramsoftwareengineeringdigitalbankingapplicationsplatforms": {
+   "fit": 0
+  },
+  "mtbank|technologydevelopmentprogramsoftwareengineeringenterprisewealthapplicationdevelopment": {
+   "fit": 0
+  },
+  "mtbank|technologydevelopmentprogramsoftwareengineeringidentityrisktechnology": {
+   "fit": 0
+  },
+  "mufg|productanalystenterprisedatacatalog": {
+   "fit": 0
+  },
+  "multimedia|softwareengineer12": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "multiplylabs|softwareengineerplanning": {
+   "fit": 0
+  },
+  "multiply|earlysoftwareengineerainative": {
+   "fit": 0
+  },
+  "muonspace|softwareengineerentrylevel": {
+   "fit": 0
+  },
+  "n1health|associatedataopsengineer": {
+   "fit": 0
+  },
+  "nationalinterstateinsurance|associatedatascientistgraduatedevelopmentprogram": {
+   "fit": 0
+  },
+  "nationsbenefits|dataengineer1": {
+   "fit": 0
+  },
+  "navitassemiconductor|powermanagementicdesigner": {
+   "fit": 0
+  },
+  "navyfederalcreditunion|dowskillbridgefellowshipsystemsanalystfinance": {
+   "fit": 0
+  },
+  "ncino|associatesoftwareengineerawsplatform": {
+   "fit": 0
+  },
+  "nebo|entrylevelfullstackengineering": {
+   "fit": 0
+  },
+  "nep|broadcastsystemstechnician": {
+   "fit": 0
+  },
+  "nep|integrationtechnician": {
+   "fit": 0
+  },
+  "neros|ainativeelectricalengineerpcbdesign": {
+   "fit": 0
+  },
+  "netholabs|junioraimlengineer": {
+   "fit": 0
+  },
+  "netic|softwareengineergapyear": {
+   "fit": 0
+  },
+  "netic|softwareengineerproductnewgrad": {
+   "fit": 0
+  },
+  "netjets|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "neurohireai|aimlengineer": {
+   "fit": 0
+  },
+  "neurohireai|dataanalyst": {
+   "fit": 0
+  },
+  "neurohireai|fullstackdeveloper": {
+   "fit": 0
+  },
+  "neweagle|hardwaretestengineer": {
+   "fit": 0
+  },
+  "newjerseyresources|associatebusinessapplicationdeveloper": {
+   "fit": 0
+  },
+  "newrez|dataanalyticsoperationsspecialist": {
+   "fit": 0
+  },
+  "newrez|dataproductengineeringoperationsspecialistmultipleteams": {
+   "fit": 0
+  },
+  "newrez|softwareengineeringtrailoperationsspecialist": {
+   "fit": 0
+  },
+  "newschool|researchassistantquantitativeanalysisdataresearch": {
+   "fit": 3,
+   "realm": "political"
+  },
+  "newtson|foundingsoftwareengineer": {
+   "fit": 0
+  },
+  "nexonamerica|qatester": {
+   "fit": 0
+  },
+  "nexusintelligence|forwarddeployedengineer": {
+   "fit": 0
+  },
+  "nexvel|vibecodermarketingtools": {
+   "fit": 0
+  },
+  "nidec|associatetechnician": {
+   "fit": 0
+  },
+  "nidec|engineeringtechnician1": {
+   "fit": 0
+  },
+  "nidec|salespricinganalyst": {
+   "fit": 0
+  },
+  "nielseniq|insightsanalyst": {
+   "fit": 0
+  },
+  "niksun|juniorengineerproductmanagement": {
+   "fit": 0
+  },
+  "niksun|juniorengineerproductspython": {
+   "fit": 0
+  },
+  "nimblerobotics|forwarddeployedroboticsengineer": {
+   "fit": 0
+  },
+  "nimblerobotics|roboticsfieldengineer": {
+   "fit": 0
+  },
+  "nintendo|associateengineer": {
+   "fit": 4,
+   "realm": "creative"
+  },
+  "nio|airoboticsresearcher": {
+   "fit": 0
+  },
+  "noblemachines|roboticssoftwareengineer": {
+   "fit": 0
+  },
+  "nodedigital|junioraimlengineer": {
+   "fit": 0
+  },
+  "nogigiddy|dataannotatoraitraining": {
+   "fit": 0
+  },
+  "nokiafederalsolutions|softwareengineer1aiml": {
+   "fit": 0
+  },
+  "nooks|softwareengineer": {
+   "fit": 0
+  },
+  "nooks|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "norfolkstateuniversity|utilitydataanalysisenergysustainabilityworkstudy": {
+   "fit": 0
+  },
+  "normalcomputing|airesearchresident": {
+   "fit": 0
+  },
+  "normalcomputing|airesearchresidentalgorithmscodesign": {
+   "fit": 0
+  },
+  "northatlantic|testengineer1": {
+   "fit": 0
+  },
+  "northmississippihealthservices|dataanalyst": {
+   "fit": 0
+  },
+  "northwesternmutual|dataengineer1": {
+   "fit": 0
+  },
+  "notability|backendengineer": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "notion|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "novabiomedical|softwareengineer1": {
+   "fit": 0
+  },
+  "novatalent|softwareengineerearlystage": {
+   "fit": 0
+  },
+  "nov|softwareengineerpathwayrigtechnologies": {
+   "fit": 0
+  },
+  "numberly|forwarddeployedengineeraidataanalyst": {
+   "fit": 0
+  },
+  "nuro|softwareengineerautonomyvisualization": {
+   "fit": 0
+  },
+  "nuvacore|cpudesignverificationengineer": {
+   "fit": 0
+  },
+  "nv5global|gistechnician": {
+   "fit": 0
+  },
+  "nvidia|aiandquantdevtechengineernewgrad": {
+   "fit": 0
+  },
+  "nvidia|appliedmachinelearningengineeraiforvlsidesign": {
+   "fit": 0
+  },
+  "nvidia|architectureenergymodelingengineerpowermodelingmethodologyandanalysis": {
+   "fit": 0
+  },
+  "nvidia|asicclocksverificationengineernewgrad": {
+   "fit": 0
+  },
+  "nvidia|asicfloorplandesignengineernewgrad": {
+   "fit": 0
+  },
+  "nvidia|asicverificationengineernewgrad": {
+   "fit": 0
+  },
+  "nvidia|deeplearningcomputerarchitectnewgrad": {
+   "fit": 0
+  },
+  "nvidia|deeplearningsoftwareengineernewgradinferenceandmodeloptimization": {
+   "fit": 0
+  },
+  "nvidia|developertechnologycomputeengineercompressionanddataprocessingnewcollegegrad": {
+   "fit": 0
+  },
+  "nvidia|developertechnologyengineercomputecompressionanddataprocessing": {
+   "fit": 0
+  },
+  "nvidia|developertechnologyengineernewgradai": {
+   "fit": 0
+  },
+  "nvidia|formalverificationengineernewcollegegrad": {
+   "fit": 0
+  },
+  "nvidia|formalverificationengineernewgrad": {
+   "fit": 0
+  },
+  "nvidia|gpupcieandbootarchitectnewgrad": {
+   "fit": 0
+  },
+  "nvidia|gpusystemandschedulingarchitect": {
+   "fit": 0
+  },
+  "nvidia|highspeedserdesvalidationengineer": {
+   "fit": 0
+  },
+  "nvidia|lowpowerasicengineernewgrad": {
+   "fit": 0
+  },
+  "nvidia|opticalpackagetestengineernewgrad": {
+   "fit": 0
+  },
+  "nvidia|pciepostsiliconvalidationengineer": {
+   "fit": 0
+  },
+  "nvidia|siliconcodesignengineernewgrad": {
+   "fit": 0
+  },
+  "nvidia|softwareengineernewgraddlkernellibraries": {
+   "fit": 0
+  },
+  "nvidia|verificationandvalidationengineer": {
+   "fit": 0
+  },
+  "nxpsemiconductors|entrylevelnvmreliabilitylabengineer": {
+   "fit": 0
+  },
+  "nxpsemiconductors|entrylevelproducttestengineer": {
+   "fit": 0
+  },
+  "oakridgenationallaboratory|metadataanalystassociate": {
+   "fit": 0
+  },
+  "oakview|gamenightstatistician": {
+   "fit": 0
+  },
+  "oceancomm|electricalengineer": {
+   "fit": 0
+  },
+  "oceancomm|embeddedsoftwareengineerdsp": {
+   "fit": 0
+  },
+  "oceaneering|navigationanalyst1": {
+   "fit": 0
+  },
+  "oceaneering|softwareengineer1": {
+   "fit": 0
+  },
+  "oddball|frontendaccessibilityengineer": {
+   "fit": 3,
+   "realm": "political"
+  },
+  "ohiostateuniversity|researchadministrationmanagementanalystcancertrials": {
+   "fit": 0
+  },
+  "ohmadvisors|gisspecialist": {
+   "fit": 0
+  },
+  "oklo|softwareengineeri": {
+   "fit": 0
+  },
+  "oldmission|floortradernewgrad": {
+   "fit": 0
+  },
+  "oliviahospitalclinic|applicationanalystanddeveloperepicradiant": {
+   "fit": 0
+  },
+  "ollama|softwareengineercustomersuccess": {
+   "fit": 0
+  },
+  "omenai|gtmwizard": {
+   "fit": 0
+  },
+  "omnicom|digitalanalyticsassociate": {
+   "fit": 0
+  },
+  "onsemi|siliconarchitectproductandip": {
+   "fit": 0
+  },
+  "onyxodds|datascienceassociate": {
+   "fit": 0
+  },
+  "onyxpoint|cloudsoftwareengineer1kr6145": {
+   "fit": 0
+  },
+  "onyxpoint|cloudsoftwareengineer1kr6290": {
+   "fit": 0
+  },
+  "openbots|junioraiengineer": {
+   "fit": 0
+  },
+  "openvisionengineering|firmwareengineer": {
+   "fit": 0
+  },
+  "opex|electronictechnician1": {
+   "fit": 0
+  },
+  "opex|unrealenginecdeveloperwarehouseautomation": {
+   "fit": 0
+  },
+  "opticalengines|engineeringtechnician": {
+   "fit": 0
+  },
+  "opticalengines|softwarefirmwareengineer1": {
+   "fit": 0
+  },
+  "optisigns|junioruiengineer": {
+   "fit": 0
+  },
+  "oracle|applicationsoftwareengineer1": {
+   "fit": 0
+  },
+  "oracle|cloudsolutionengineerfederalcivilian": {
+   "fit": 0
+  },
+  "oracle|juniorfederalenterprisearchitectva": {
+   "fit": 0
+  },
+  "oracle|softwareengineercoreinfrastructure": {
+   "fit": 0
+  },
+  "oracle|softwareengineercoreinfrastructureengineer": {
+   "fit": 0
+  },
+  "oracle|softwareengineernewgradoraclecloudinfrastructure": {
+   "fit": 0
+  },
+  "oracle|systemsengineer1": {
+   "fit": 0
+  },
+  "oratomic|embeddedhardwaresoftwareengineer": {
+   "fit": 0
+  },
+  "orbital|aiopsengineergtm": {
+   "fit": 0
+  },
+  "oreillyautoparts|electroniccatalogtechnician": {
+   "fit": 0
+  },
+  "osmo|contractsensorypanelistfragrance": {
+   "fit": 0
+  },
+  "ournextenergy|electricalengineer": {
+   "fit": 0
+  },
+  "outfrontmedia|dataengineer": {
+   "fit": 0
+  },
+  "overlandai|softwareengineerbehaviorsplanning": {
+   "fit": 0
+  },
+  "oxbridgehealth|aiengineer": {
+   "fit": 0
+  },
+  "paceanalyticalservices|scientist1": {
+   "fit": 0
+  },
+  "pacificnorthwestnationallaboratory|postmastersresearchassociateelectricalengineer": {
+   "fit": 0
+  },
+  "palisaderesearch|researchassociate": {
+   "fit": 0
+  },
+  "parallelwebsystems|earlycareersoftwareengineerdeveloperexperience": {
+   "fit": 0
+  },
+  "parambil|forwarddeployedengineer": {
+   "fit": 0
+  },
+  "parasail|softwareengineernewgradforwarddeploy": {
+   "fit": 0
+  },
+  "parkerhannifin|softwareengineeriembeddeddefensesystemsdivision": {
+   "fit": 0
+  },
+  "parknicollethealthservices|applicationanalystanddeveloperepicradiant": {
+   "fit": 0
+  },
+  "pathai|softwareengineer1fullstack": {
+   "fit": 0
+  },
+  "pathward|softwareengineer1": {
+   "fit": 0
+  },
+  "pathward|softwareengineerireq1330": {
+   "fit": 0
+  },
+  "payit|associatecloudengineer": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "paypal|machinelearningengineer": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "paypal|machinelearningengineermachinelearningengineering": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "paypal|softwareengineerios": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "pekininsurance|dataengineer1": {
+   "fit": 0
+  },
+  "pemco|softwareengineer": {
+   "fit": 0
+  },
+  "pennengineering|aianddatarotationalengineeraidata": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|artificialintelligencemachinelearningverificationandvalidationengineerinformationsciencedivisionalldomainanalyticsandsignaturesoffice": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|artificialintelligencemachinelearningverificationandvalidationengineermultipleteams": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|chemicalengineeringresearchassistant": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|electricalengineeringtechnologistelectricalappliedresearchlaboratory": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|electricaltechnicalengineeringspecialistelectrical": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|engineeringtechnologistelectrical": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|materialsresearchanddevelopmentengineer": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|researchassistant": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|softwareengineer": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|softwareengineermultipleteams": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|softwareengineerstrategicsystemsoperationdivision": {
+   "fit": 0
+  },
+  "pennsylvaniastateuniversity|softwareresearchanddevelopmentengineerappliedresearchlaboratory": {
+   "fit": 0
+  },
+  "pentair|engineeringleadershipdevelopmentprogramcomputersciencecomputerengineering": {
+   "fit": 0
+  },
+  "peopleandprocesses|gisanalyst": {
+   "fit": 0
+  },
+  "peopleandprocesses|webdevelopergraphicsdesignspecialist": {
+   "fit": 0
+  },
+  "periodiclabs|researchscientistscalingrl": {
+   "fit": 0
+  },
+  "perpay|softwareengineernewgrad": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "perrknight|associateprogrammer": {
+   "fit": 0
+  },
+  "persimmonsai|silicondesignengineernewgradaidriven": {
+   "fit": 0
+  },
+  "personaai|engineer1perception": {
+   "fit": 0
+  },
+  "phenompeople|productdevelopmentengineer1ainative": {
+   "fit": 0
+  },
+  "phiaviation|associateaiengineer": {
+   "fit": 0
+  },
+  "phihongusa|firmwareengineer": {
+   "fit": 0
+  },
+  "philadelphiaforaging|juniorsoftwaredeveloper": {
+   "fit": 3,
+   "realm": "political"
+  },
+  "philips|softwaretestengineer": {
+   "fit": 0
+  },
+  "pike|gistechnician1": {
+   "fit": 0
+  },
+  "pimco|analystassociateclientsolutionsanalytics": {
+   "fit": 0
+  },
+  "pioneeringevolution|juniorsoftwareengineernetangular": {
+   "fit": 0
+  },
+  "planetiq|entrylevelembeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "planetiq|entrylevelfullstacksoftwareengineer": {
+   "fit": 0
+  },
+  "planview|softwareengineer1": {
+   "fit": 0
+  },
+  "plmarketing|softwareengineer": {
+   "fit": 0
+  },
+  "polishedsnow|researchengineerinference": {
+   "fit": 0
+  },
+  "positionimaging|dspengineer": {
+   "fit": 0
+  },
+  "powerschool|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "ppg|operationsanalyticsspecialist": {
+   "fit": 0
+  },
+  "prelim|softwareengineerproduct": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "presidencysolutions|softwaredeveloper": {
+   "fit": 0
+  },
+  "pridemobilityproducts|juniorelectricalengineer": {
+   "fit": 0
+  },
+  "proctergamble|dataandaiengineeringnewgrad": {
+   "fit": 0
+  },
+  "proctergamble|dataengineer": {
+   "fit": 0
+  },
+  "proctergamble|datasciencenewgradmastersdegree": {
+   "fit": 0
+  },
+  "proctergamble|itengineeringnewgradsoftwareplatformnetwork": {
+   "fit": 0
+  },
+  "proctergamble|itengineeringsoftwareplatformnetworkgrads": {
+   "fit": 0
+  },
+  "proctergamble|sitedataactivationleader": {
+   "fit": 0
+  },
+  "projecthealthyminds|servicesresearcher": {
+   "fit": 0
+  },
+  "prolific|aitrainer": {
+   "fit": 0
+  },
+  "prolific|aitrainerbosnian": {
+   "fit": 0
+  },
+  "prolific|koreanfluentspeakersaitraining": {
+   "fit": 0
+  },
+  "promega|softwareintegrationengineer": {
+   "fit": 0
+  },
+  "prosync|electronicmaintenancetechnician1": {
+   "fit": 0
+  },
+  "prosync|softwareengineer01": {
+   "fit": 0
+  },
+  "puma|apprenticeproductlinemanagementsportstylefootwear": {
+   "fit": 0
+  },
+  "purestorage|softwareengineergrad": {
+   "fit": 0
+  },
+  "purestorage|softwareengineerhyperscaleciandtestfleetsupport": {
+   "fit": 0
+  },
+  "purestorage|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "pure|iosuiengineer": {
+   "fit": 0
+  },
+  "puris|businessintelligencedeveloper": {
+   "fit": 0
+  },
+  "q2|softwareengineer": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "qorvo|semiconductormodelingesdandcharacterizationengineermodelingandesd": {
+   "fit": 0
+  },
+  "qualcomm|aisoftwarecoresoftwareengineeraisoftwareplatformmachinelearningengineering": {
+   "fit": 0
+  },
+  "qualcomm|asicdesignengineermultipleteams": {
+   "fit": 0
+  },
+  "qualcomm|asicengineerasicengineering": {
+   "fit": 0
+  },
+  "qualcomm|associatecalibrationengineercalibrationengineering": {
+   "fit": 0
+  },
+  "qualcomm|backendsoftwareengineersoftwareengineering": {
+   "fit": 0
+  },
+  "qualcomm|designverificationengineerasicsengineering": {
+   "fit": 0
+  },
+  "qualcomm|dspapplicationssoftwareengineerasicsengineering": {
+   "fit": 0
+  },
+  "qualcomm|dspmicroarchitectrtlengineerasicengineering": {
+   "fit": 0
+  },
+  "qualcomm|embeddedaudiosoftwareengineersoftwareengineering": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "qualcomm|engineerfullstackplatformdevelopment": {
+   "fit": 0
+  },
+  "qualcomm|engineermodemtechnologiesmodemtechnologiessoftware": {
+   "fit": 0
+  },
+  "qualcomm|engineerreliabilityreliabilitydevelopmentengineering": {
+   "fit": 0
+  },
+  "qualcomm|gpucompilerperformance": {
+   "fit": 0
+  },
+  "qualcomm|machinelearningcompilerengineermachinelearningengineering": {
+   "fit": 0
+  },
+  "qualcomm|machinelearningengineermachinelearningengineering": {
+   "fit": 0
+  },
+  "qualcomm|memoryandcachecontrollerdesignengineerasicengineering": {
+   "fit": 0
+  },
+  "qualcomm|microprocessorsiliconvalidationandoptimizationengineerasicsengineering": {
+   "fit": 0
+  },
+  "qualcomm|nextgenhighspeedhbmlpddrmemorycontrollerasicdigitaldesignengineerasicengineering": {
+   "fit": 0
+  },
+  "qualcomm|nextgenhighspeedhbmlpddrmemorysubsystemasicdigitaldesignengineer": {
+   "fit": 0
+  },
+  "qualcomm|nextgensystemcacheasicdigitaldesignengineerasicsengineering": {
+   "fit": 0
+  },
+  "qualcomm|nocinterconnectdesignengineerandarchitectapplicationspecificintegratedcircuitsystemsengineering": {
+   "fit": 0
+  },
+  "qualcomm|processorasicrtldesignengineerasicsengineering": {
+   "fit": 0
+  },
+  "qualcomm|socdesignverificationengineerasicsengineering": {
+   "fit": 0
+  },
+  "qualcomm|socperformancearchitectservercpusocarchitecture": {
+   "fit": 0
+  },
+  "qualcomm|socpowerdesignengineerasicsengineering": {
+   "fit": 0
+  },
+  "qualcomm|softwareengineerautomotiveplatform": {
+   "fit": 0
+  },
+  "qualcomm|softwareengineersoftwareengineering": {
+   "fit": 0
+  },
+  "qualcomm|systemperformancemodelingengineerasicsengineering": {
+   "fit": 0
+  },
+  "qualis|earlycareerelectricaldesignengineer": {
+   "fit": 0
+  },
+  "qualitest|deviceoperator": {
+   "fit": 0
+  },
+  "qualityai|entrylevelmoderatordatacollection": {
+   "fit": 0
+  },
+  "qualityai|projectsupportcoordinator": {
+   "fit": 0
+  },
+  "quantamanufacturingfremont|testengineerlvl1earlycareer": {
+   "fit": 0
+  },
+  "quecon|systemadministratorinfrastructureengineer": {
+   "fit": 0
+  },
+  "questdiagnostics|cogitoepicapprentice": {
+   "fit": 0
+  },
+  "quevera|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "quevera|pythonapidevelopersoftwareengineer0": {
+   "fit": 0
+  },
+  "quidelortho|informaticssolutionengineer": {
+   "fit": 0
+  },
+  "quiktrip|softwareengineeri": {
+   "fit": 0
+  },
+  "qumulo|softwaredevelopmentengineernewgrad": {
+   "fit": 0
+  },
+  "quora|softwareengineernewgradmachinelearningplatform": {
+   "fit": 0
+  },
+  "r1rcm|softwareengineermlops": {
+   "fit": 0
+  },
+  "radicalhealth|softwareengineer": {
+   "fit": 0
+  },
+  "ralliant|associatehardwaretechnician": {
+   "fit": 0
+  },
+  "rambus|signalintegrityengineer": {
+   "fit": 0
+  },
+  "ramp|softwareengineerios": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "rantecpowersystems|softwareengineerembeddedsystems": {
+   "fit": 0
+  },
+  "raptormaps|contractprojecttechnician": {
+   "fit": 0
+  },
+  "rbcbearings|businessintelligenceanalyst": {
+   "fit": 0
+  },
+  "realcold|associateintegrationdeveloper": {
+   "fit": 0
+  },
+  "redalpha|dataengineer": {
+   "fit": 0
+  },
+  "redalpha|datascientist": {
+   "fit": 0
+  },
+  "redalpha|entrytomidlevelsoftwareengineer": {
+   "fit": 0
+  },
+  "redalpha|softwareengineer": {
+   "fit": 0
+  },
+  "redalpha|softwareengineerlevel0": {
+   "fit": 0
+  },
+  "redarchsolutions|juniorcloudsoftwareengineer": {
+   "fit": 0
+  },
+  "redarchsolutions|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "redcat|juniorautonomyandappliedaisoftwareengineer": {
+   "fit": 0
+  },
+  "redhawk|entrylevelaiengineer": {
+   "fit": 0
+  },
+  "regal|aiagentproductspecialist": {
+   "fit": 0
+  },
+  "relativityspace|aisoftwareengineerterrestrialsoftwareaidataandplatformengineering": {
+   "fit": 0
+  },
+  "relativityspace|infrastructureengineeri": {
+   "fit": 0
+  },
+  "relativityspace|softwareengineer1": {
+   "fit": 0
+  },
+  "relativityspace|softwareengineer1factoryplatform": {
+   "fit": 0
+  },
+  "relativityspace|softwareengineeri": {
+   "fit": 0
+  },
+  "relativityspace|softwareengineerifactoryplatform": {
+   "fit": 0
+  },
+  "relativity|advancedaiengineer": {
+   "fit": 0
+  },
+  "relling|roboticssoftwareengineernewgrad": {
+   "fit": 0
+  },
+  "relx|softwareengineer1newgradsoftwareengineeri": {
+   "fit": 0
+  },
+  "relx|softwareengineergraduaterisksolutionstechnology": {
+   "fit": 0
+  },
+  "relx|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "render|softwareengineerapplicationsecurityalllevels": {
+   "fit": 0
+  },
+  "rendezvousrobotics|flightsoftwareengineerearlycareer": {
+   "fit": 0
+  },
+  "resultant|juniordataengineerdatabricks": {
+   "fit": 0
+  },
+  "resurgentcapitalservices|datascientist1": {
+   "fit": 0
+  },
+  "rfaengineering|applicationsoftwareengineer1": {
+   "fit": 0
+  },
+  "rfaengineering|embeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "rfaengineering|entrylevelsoftwareengineer": {
+   "fit": 0
+  },
+  "rhoback|associatefrontenddeveloperuiux": {
+   "fit": 0
+  },
+  "rhodaai|softwareengineerrhodaplatform": {
+   "fit": 0
+  },
+  "rivet|softwareengineernewgradxrteam": {
+   "fit": 0
+  },
+  "roblox|frontendsoftwareengineerearlycareer": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "roblox|machinelearningengineerearlycareer": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "roblox|softwareengineercommunicationsafety": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "roblox|softwareengineerearlycareer": {
+   "fit": 4,
+   "realm": "creative"
+  },
+  "roblox|softwareengineerfrontendeconomy": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "rochesterelectronics|electronictester1": {
+   "fit": 0
+  },
+  "rocketcompanies|softwareengineer1": {
+   "fit": 0
+  },
+  "rocketdyne|associateelectricaltestsystemsengineer": {
+   "fit": 0
+  },
+  "rocketdyne|electricalengineer": {
+   "fit": 0
+  },
+  "rocketlab|electricalengineer1": {
+   "fit": 0
+  },
+  "rokt|juniorsoftwareengineerroktresidency": {
+   "fit": 0
+  },
+  "rosaiclabs|aiacceleratorrtlmicroarchitecturedesignengineer": {
+   "fit": 0
+  },
+  "rosaiclabs|cpuarchitectureperformanceengineer": {
+   "fit": 0
+  },
+  "rothera|listingsassociate": {
+   "fit": 0
+  },
+  "rovisys|softwareengineerdeveloper": {
+   "fit": 0
+  },
+  "rubrik|softwareengineerdataprotection": {
+   "fit": 0
+  },
+  "rubrik|softwareengineerproductplatformsecurity": {
+   "fit": 0
+  },
+  "rubrik|softwareengineervirtualplatform": {
+   "fit": 0
+  },
+  "russellinvestments|quantitativeperformanceanalyst": {
+   "fit": 0
+  },
+  "rws|aidataqualityrater": {
+   "fit": 0
+  },
+  "rws|aidataspecialistmaltese": {
+   "fit": 0
+  },
+  "rws|searchengineevaluator": {
+   "fit": 0
+  },
+  "ryan|fullstackaiengineer": {
+   "fit": 0
+  },
+  "saab|associateintegrationtestengineer": {
+   "fit": 0
+  },
+  "saab|associatesystemsengineer": {
+   "fit": 0
+  },
+  "saazmicro|hardwaredesignengineer": {
+   "fit": 0
+  },
+  "salesforce|ailabsrotationalfellow": {
+   "fit": 0
+  },
+  "salesforce|softwareengineeringamtsnewgrad": {
+   "fit": 0
+  },
+  "salesforce|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "salute|dataanalyst": {
+   "fit": 0
+  },
+  "sambanovasystems|aiperformanceengineernewgrad": {
+   "fit": 0
+  },
+  "sambanovasystems|compilerengineernewgrad": {
+   "fit": 0
+  },
+  "sambanovasystems|machinelearningengineernewgrad": {
+   "fit": 0
+  },
+  "sambanovasystems|mlinfrastructureengineernewgrad": {
+   "fit": 0
+  },
+  "sambanovasystems|physicaldesignengineernewgrad": {
+   "fit": 0
+  },
+  "sambanovasystems|postsiliconvalidationengineernewgrad": {
+   "fit": 0
+  },
+  "sambanovasystems|runtimeengineernewgrad": {
+   "fit": 0
+  },
+  "sam|gistechnician": {
+   "fit": 0
+  },
+  "sante|aiengineer": {
+   "fit": 0
+  },
+  "savageservices|softwareengineer": {
+   "fit": 0
+  },
+  "sbacommunications|uasautomationaispecialistdroneprogram": {
+   "fit": 0
+  },
+  "scaleai|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "schmidtsciences|fellowinresidence": {
+   "fit": 0
+  },
+  "scoutai|aiengineernewgradaimlandagentharnessing": {
+   "fit": 0
+  },
+  "scoutai|softwareengineernewgradagentharnessing": {
+   "fit": 0
+  },
+  "scoutai|softwareengineernewgradcoresystems": {
+   "fit": 0
+  },
+  "seacorp|softwareengineer1": {
+   "fit": 0
+  },
+  "seacorp|softwareengineer1combatsystemsdevelopmentcombatsystemsdevelopment": {
+   "fit": 0
+  },
+  "seacorp|softwareengineerdataanalytics": {
+   "fit": 0
+  },
+  "seacorp|softwareengineerdataplatforms": {
+   "fit": 0
+  },
+  "seacorp|systemengineer1platforms": {
+   "fit": 0
+  },
+  "seacorp|systemsengineer1electronicwarfare": {
+   "fit": 0
+  },
+  "seagate|embeddedsoftwareengineerearlycareer": {
+   "fit": 0
+  },
+  "seagate|testinfrastructuresoftwareengineer": {
+   "fit": 0
+  },
+  "seatgeek|softwareengineernewgrad": {
+   "fit": 5,
+   "realm": "creative"
+  },
+  "secureframe|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "securitas|applicationengineerrobotics": {
+   "fit": 0
+  },
+  "selectmedical|applicationengineer1": {
+   "fit": 0
+  },
+  "selffinancial|associatesoftwareengineer": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "semtech|engineeringtechniciansemiconductornpi": {
+   "fit": 0
+  },
+  "serko|softwareengineer1": {
+   "fit": 0
+  },
+  "sharkninja|forwarddeployedengineerentrylevelthefin": {
+   "fit": 0
+  },
+  "shield|engineerisoftwareintegrationnewgrad6214": {
+   "fit": 0
+  },
+  "siemensdigitalsoftware|applicationengineeringinformationdeveloperandtechnicalwriter": {
+   "fit": 0
+  },
+  "siemensdigitalsoftware|softwareengineerccompiler": {
+   "fit": 0
+  },
+  "siemens|softwareengineercdigitallogicdesign": {
+   "fit": 0
+  },
+  "sierraspace|softwareengineer1flightsoftware": {
+   "fit": 0
+  },
+  "sierraspace|softwareengineeriflightsoftware": {
+   "fit": 0
+  },
+  "sierra|newgradapx": {
+   "fit": 0
+  },
+  "sierra|softwareengineernewgradagent": {
+   "fit": 0
+  },
+  "sieve|deploymentengineer": {
+   "fit": 0
+  },
+  "sigla|softwareengineer": {
+   "fit": 0
+  },
+  "sigmadefensesystems|1776softwareengineer": {
+   "fit": 0
+  },
+  "siliconlaboratories|rficdesignengineer1rficdesignteam": {
+   "fit": 0
+  },
+  "siliconlaboratories|softwareengineer1railteam": {
+   "fit": 0
+  },
+  "silnahealth|aideploymentanalyst": {
+   "fit": 0
+  },
+  "sim|forwarddeployedengineer": {
+   "fit": 0
+  },
+  "sim|softwareengineeragentharness": {
+   "fit": 0
+  },
+  "sinclair|associateengineersoftwaredevelopment": {
+   "fit": 0
+  },
+  "singlestore|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "sirenopt|softwareengineerearlycareercsystems": {
+   "fit": 0
+  },
+  "sitime|analogmixedsignalverificationengineer": {
+   "fit": 0
+  },
+  "skysonginnovations|studentmarketinganalyst": {
+   "fit": 0
+  },
+  "smarteragent|juniordataengineermultipleteams": {
+   "fit": 0
+  },
+  "smithfieldfoods|dataanalyticsassociate": {
+   "fit": 0
+  },
+  "smithsdetection|backloganalyst": {
+   "fit": 0
+  },
+  "smsinfocomm|failureanalysisengineer": {
+   "fit": 0
+  },
+  "smsinfocomm|level1serverrepairtechnician": {
+   "fit": 0
+  },
+  "smsinfocomm|motherboardtester": {
+   "fit": 0
+  },
+  "smsinfocomm|serverrepairtechnician": {
+   "fit": 0
+  },
+  "smsinfocomm|serverrepairtechnician1": {
+   "fit": 0
+  },
+  "smsinfocomm|serverrepairtechnician1departmentvii": {
+   "fit": 0
+  },
+  "smsinfocomm|serverrepairtechnicianl1": {
+   "fit": 0
+  },
+  "smsinfocomm|serverrepairtechnicianlevel1": {
+   "fit": 0
+  },
+  "smsinfocomm|tech1bga": {
+   "fit": 0
+  },
+  "smsinfocomm|tech1serverrepair": {
+   "fit": 0
+  },
+  "smsinfocomm|technician1bga": {
+   "fit": 0
+  },
+  "smsinfocomm|technician1servermbrepair": {
+   "fit": 0
+  },
+  "smsinfocomm|technicianlevel1servermbrepair": {
+   "fit": 0
+  },
+  "smsinfocomm|tester": {
+   "fit": 0
+  },
+  "smsinfocomm|testerservermb": {
+   "fit": 0
+  },
+  "solacehealth|associateproductengineer": {
+   "fit": 0
+  },
+  "sola|forwarddeployedengineer": {
+   "fit": 0
+  },
+  "sonova|digitalsignalprocessingengineer1": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "sony|associatedataanalyst": {
+   "fit": 0
+  },
+  "soprasteria|fpgaverificationengineer": {
+   "fit": 0
+  },
+  "soprasteria|fpgaverificationengineerentrylevel": {
+   "fit": 0
+  },
+  "soundoffsignal|electricalengineer1": {
+   "fit": 0
+  },
+  "southernfarmbureaucasualtyinsurance|softwaredeveloperassociate": {
+   "fit": 0
+  },
+  "southernfarmbureaulifeinsurance|hrisbusinessanalyst": {
+   "fit": 0
+  },
+  "southernglazerswinespirits|nextgenonetechprogramaidata": {
+   "fit": 0
+  },
+  "southwire|ptprofessional": {
+   "fit": 0
+  },
+  "spacekinetic|electricaldesignengineer": {
+   "fit": 0
+  },
+  "sparksoft|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "sparkthejourney|dataassistantyouthprograms": {
+   "fit": 0
+  },
+  "spatialfront|associatesoftwaredeveloper": {
+   "fit": 0
+  },
+  "spearai|juniortechnician": {
+   "fit": 0
+  },
+  "specialized|earlycareerdataengineer": {
+   "fit": 0
+  },
+  "specteraerospace|electricaldesignengineer12": {
+   "fit": 0
+  },
+  "spectrallabs|engineernewgrad": {
+   "fit": 0
+  },
+  "spectrallabs|forwarddeployedengineer": {
+   "fit": 0
+  },
+  "spectrallabs|researchengineer": {
+   "fit": 0
+  },
+  "sperryrail|dataanalyst1": {
+   "fit": 0
+  },
+  "spglobal|impactgraduate": {
+   "fit": 0
+  },
+  "spglobal|impactgraduatenewgrad": {
+   "fit": 0
+  },
+  "sportsinfosolutions|collegebasketballscout": {
+   "fit": 0
+  },
+  "spruceid|fullstacksoftwareengineernewgrad": {
+   "fit": 4,
+   "realm": "political"
+  },
+  "sriinternational|researchengineersemiconductormaterials": {
+   "fit": 0
+  },
+  "standardsolar|platformdeveloper": {
+   "fit": 3,
+   "realm": "political"
+  },
+  "stanforduniversity|predoctoralresearchfellow": {
+   "fit": 0
+  },
+  "stanforduniversity|researchdataanalyst": {
+   "fit": 0
+  },
+  "stanleyblackdecker|leadershipprogramengineeringembeddedsoftware": {
+   "fit": 0
+  },
+  "stanleyblackdecker|stanleyleadershipprogramengineeringembeddedsoftware": {
+   "fit": 0
+  },
+  "starbridge|softwareengineerfederal": {
+   "fit": 0
+  },
+  "starbucks|fullstackengineer1dataaiexperienceengineeringengineering": {
+   "fit": 0
+  },
+  "starcatcher|electricalengineer": {
+   "fit": 0
+  },
+  "starcatcher|softwareengineer": {
+   "fit": 0
+  },
+  "starkey|sensorengineer1": {
+   "fit": 0
+  },
+  "starmountaincapital|analystbusinessoperationsintelligence": {
+   "fit": 0
+  },
+  "starmountaincapital|financialsystemsengineer": {
+   "fit": 0
+  },
+  "starmountaincapital|portfoliooperationsengineer": {
+   "fit": 0
+  },
+  "stateofarkansas|qualityassurancespecialist": {
+   "fit": 0
+  },
+  "stateofsouthcarolina|itwebdeveloperandsupportspecialist": {
+   "fit": 0
+  },
+  "stateofwyoming|recordsanddataanalyst": {
+   "fit": 0
+  },
+  "steampunk|associatedatascientist": {
+   "fit": 0
+  },
+  "steampunk|dataanalystdataexploitationpractice": {
+   "fit": 0
+  },
+  "steelhead|softwareengineer": {
+   "fit": 0
+  },
+  "stefanini|hardwaretechnician": {
+   "fit": 0
+  },
+  "stefanini|laboratorytechnician": {
+   "fit": 0
+  },
+  "stefanini|pctechnician": {
+   "fit": 0
+  },
+  "steigerwaldtlandservices|forestinventorytechnician": {
+   "fit": 0
+  },
+  "sterlingcomputers|backendmlengineer": {
+   "fit": 0
+  },
+  "stokespace|hardwareintegrationengineer": {
+   "fit": 0
+  },
+  "stokespace|softwareintegrationengineermanufacturing": {
+   "fit": 0
+  },
+  "stoneturn|dataanalystrestructuring": {
+   "fit": 0
+  },
+  "storable|softwaredevelopmentengineer": {
+   "fit": 0
+  },
+  "stripe|softwareengineernewgrad": {
+   "fit": 5,
+   "realm": "fintech"
+  },
+  "str|softwareengineer": {
+   "fit": 0
+  },
+  "stubhub|softwareengineernewgradconsumerexperience": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "studycom|softwareengineernewgradainative": {
+   "fit": 0
+  },
+  "studyfetch|airesearchassistantmachinelearningai": {
+   "fit": 0
+  },
+  "stuller|businessanalyst": {
+   "fit": 0
+  },
+  "stuller|dataengineer": {
+   "fit": 0
+  },
+  "stuller|productdataspecialist": {
+   "fit": 0
+  },
+  "subsense|electricalengineerhardware": {
+   "fit": 0
+  },
+  "subsense|optoelectronicsengineer": {
+   "fit": 0
+  },
+  "successacademycharterschool|solutionsspecialist": {
+   "fit": 0
+  },
+  "sunwestmortgage|softwareengineer": {
+   "fit": 0
+  },
+  "superapp|softwareengineerearlycareers": {
+   "fit": 0
+  },
+  "supermicrocomputer|powerdcdchardwareengineer": {
+   "fit": 0
+  },
+  "supermicrocomputer|softwareengineer": {
+   "fit": 0
+  },
+  "supermicrocomputer|systemrepairandtesttechnician": {
+   "fit": 0
+  },
+  "supermicro|applicationengineer": {
+   "fit": 0
+  },
+  "susquehannainternational|marketsurveillancedataandtechnologyanalyst": {
+   "fit": 0
+  },
+  "susquehannainternational|quantitativesportsresearchergraduatehire": {
+   "fit": 0
+  },
+  "susquehannainternational|quantitativestrategydevelopernewgrad": {
+   "fit": 0
+  },
+  "susquehannainternational|softwaredevelopercoreordermanagementsystemc": {
+   "fit": 0
+  },
+  "susquehannainternational|tradingsystemengineernewgrad": {
+   "fit": 0
+  },
+  "swj|junioraivisionautomationengineerautomotivemanufacturing": {
+   "fit": 0
+  },
+  "symbotic|roboticscontrolsengineernewgrad": {
+   "fit": 0
+  },
+  "symphony|applicationarchitect1": {
+   "fit": 0
+  },
+  "synecticsolutions|softwareengineer1": {
+   "fit": 0
+  },
+  "synqor|manufacturingcoordinator": {
+   "fit": 0
+  },
+  "systemsplanningandanalysis|associateoperationsresearchanalyst": {
+   "fit": 0
+  },
+  "systemsplanningandanalysis|juniormodelingandsimulationengineer": {
+   "fit": 0
+  },
+  "systemsplanningandanalysis|riskassessmentspecialist": {
+   "fit": 0
+  },
+  "systems|electricalengineer1": {
+   "fit": 0
+  },
+  "takt|associatesoftwareengineerfrontend": {
+   "fit": 0
+  },
+  "tandemdiabetescare|embeddedsoftwareengineer1": {
+   "fit": 0
+  },
+  "tangramflex|softwareengineer1": {
+   "fit": 0
+  },
+  "tantalussystems|analyticsengineer": {
+   "fit": 0
+  },
+  "target|technologyleadershipprogram": {
+   "fit": 0
+  },
+  "techstrasolutions|aiengineer": {
+   "fit": 0
+  },
+  "teconnectivity|rdproductdvlengineer1newgrad": {
+   "fit": 0
+  },
+  "tekion|accountsolutionsarchitecti": {
+   "fit": 0
+  },
+  "tensorauto|systemengineersoftwaretestengineer": {
+   "fit": 0
+  },
+  "tepa|applicationdeveloper": {
+   "fit": 0
+  },
+  "teradyne|automatedtestapplicationsengineersoftwaredevelopmentsystemdesignintegration": {
+   "fit": 0
+  },
+  "teradyne|factoryapplicationsengineernewgrad": {
+   "fit": 0
+  },
+  "teradyne|hardwareverificationengineer": {
+   "fit": 0
+  },
+  "teradyne|hardwareverificationengineernewgrad": {
+   "fit": 0
+  },
+  "tesla|cameratechnician": {
+   "fit": 0
+  },
+  "tesla|datacollectioncoordinatoroptimus": {
+   "fit": 0
+  },
+  "tesla|datacollectionoperatoroptimus": {
+   "fit": 0
+  },
+  "tesla|datalabeler": {
+   "fit": 0
+  },
+  "tesla|datalabelerteslaai": {
+   "fit": 0
+  },
+  "tesla|engineeringtechnicianabusetestengineering": {
+   "fit": 0
+  },
+  "tesla|engineeringtechniciansensors": {
+   "fit": 0
+  },
+  "tesla|equipmenttechnicianassemblydebug": {
+   "fit": 0
+  },
+  "tesla|fieldreliabilityengineerautopilothardware": {
+   "fit": 0
+  },
+  "tesla|fieldreliabilityengineerinfotainmenthardware": {
+   "fit": 0
+  },
+  "tesla|systemsengineerenergyservicetooling": {
+   "fit": 0
+  },
+  "tesla|visionengineeringtechnician": {
+   "fit": 0
+  },
+  "tesla|visionengineeringtechnicianenergy": {
+   "fit": 0
+  },
+  "tetramem|softwareengineer1compilerruntime": {
+   "fit": 0
+  },
+  "texasdemocraticparty|gotvdataassociate": {
+   "fit": 4,
+   "realm": "political"
+  },
+  "texashealthandhumanservices|qualityassurancespecialist": {
+   "fit": 0
+  },
+  "texashealthandhumanservices|reimbursementanalyst1": {
+   "fit": 0
+  },
+  "texasinstruments|careeracceleratorprogramproductengineer": {
+   "fit": 0
+  },
+  "texasinstruments|careeracceleratorprogramsystemsengineermsphd": {
+   "fit": 0
+  },
+  "texasinstruments|engineeringtechnician": {
+   "fit": 0
+  },
+  "texasinstruments|failureanalysisengineer": {
+   "fit": 0
+  },
+  "texasinstruments|productengineer": {
+   "fit": 0
+  },
+  "texasinstruments|testengineertmg": {
+   "fit": 0
+  },
+  "thales|graduateaiengineer": {
+   "fit": 0
+  },
+  "thales|softwaredevsecopsengineergraduate": {
+   "fit": 0
+  },
+  "therapypartnersolutions|healthcareoperationsreportingcoordinator": {
+   "fit": 0
+  },
+  "thirdwavesystems|softwaredevelopmentengineer": {
+   "fit": 0
+  },
+  "thorlabs|analyticsengineer1": {
+   "fit": 0
+  },
+  "tiktok|aiinfrastructureengineergraduaterecommendationllm": {
+   "fit": 0
+  },
+  "tiktok|backendengineergraduatetiktokverticalrecommendationarchitecturestart": {
+   "fit": 0
+  },
+  "tiktok|backendsoftwareengineerdatalifecyclemanagement": {
+   "fit": 0
+  },
+  "tiktok|backendsoftwareengineergraduatecreationplatform": {
+   "fit": 4,
+   "realm": "creative"
+  },
+  "tiktok|backendsoftwareengineergraduatedatalifecyclemanagement": {
+   "fit": 0
+  },
+  "tiktok|bigdataengineergraduatetiktokrecommendationarchitecture": {
+   "fit": 0
+  },
+  "tiktok|creativeproductoperationsgraduateinternationaladvertisingcreativeandbrandinnovation": {
+   "fit": 0
+  },
+  "tiktok|dataengineergraduate": {
+   "fit": 0
+  },
+  "tiktok|dataengineergraduatedataplatformecommerce": {
+   "fit": 0
+  },
+  "tiktok|dataengineergraduatedataplatformgloballive": {
+   "fit": 0
+  },
+  "tiktok|datascientistgraduatemultimedia": {
+   "fit": 0
+  },
+  "tiktok|globalproductstrategyoperationsgraduatescaledgrowth": {
+   "fit": 0
+  },
+  "tiktok|graduatesoftwareengineerglobalcrm": {
+   "fit": 0
+  },
+  "tiktok|graduatesoftwareengineermediaengine": {
+   "fit": 4,
+   "realm": "creative"
+  },
+  "tiktok|graduatesoftwareengineertiktoksearchdatainfra": {
+   "fit": 0
+  },
+  "tiktok|largelanguagemodelposttrainingengineergraduateresearchproduct": {
+   "fit": 0
+  },
+  "tiktok|llmposttrainingengineergraduateresearchproduct": {
+   "fit": 0
+  },
+  "tiktok|logisticsproductstrategyoperationsgraduate": {
+   "fit": 0
+  },
+  "tiktok|machinelearningengineergraduateconversationalai": {
+   "fit": 0
+  },
+  "tiktok|machinelearningengineergraduateecommercegovernance": {
+   "fit": 0
+  },
+  "tiktok|machinelearningengineergraduateecommerceknowledgegraph": {
+   "fit": 0
+  },
+  "tiktok|machinelearningengineergraduateecommercerecommendationfoundation": {
+   "fit": 0
+  },
+  "tiktok|machinelearningengineergraduateecommercerecommendationlive": {
+   "fit": 0
+  },
+  "tiktok|machinelearningengineergraduateecommercerecommendationmall": {
+   "fit": 0
+  },
+  "tiktok|machinelearningengineergraduateecommercerecommendationsearchalliance": {
+   "fit": 0
+  },
+  "tiktok|machinelearningengineergraduateecommercerecommendationvideo": {
+   "fit": 0
+  },
+  "tiktok|machinelearningengineergraduateecommerceusergrowth": {
+   "fit": 0
+  },
+  "tiktok|machinelearningengineergraduatetiktokverticalrecommendation": {
+   "fit": 0
+  },
+  "tiktok|machinelearningengineernewgradecommerceusergrowth": {
+   "fit": 0
+  },
+  "tiktok|productsolutionsandoperationsnewgradglobalmonetizationproductandtechnology": {
+   "fit": 0
+  },
+  "tiktok|recommendationarchitectureaimlinfrastructureengineergraduatedataarchtiktoklive": {
+   "fit": 0
+  },
+  "tiktok|researchengineeragenticvideoediting": {
+   "fit": 0
+  },
+  "tiktok|researchscientistgraduate": {
+   "fit": 0
+  },
+  "tiktok|researchscientistnewgradtiktokrecommendation": {
+   "fit": 0
+  },
+  "tiktok|softwareengineergraduateadsinfra": {
+   "fit": 0
+  },
+  "tiktok|softwareengineergraduatedataarchecommerce": {
+   "fit": 0
+  },
+  "tiktok|softwareengineergraduatefoundationplatform": {
+   "fit": 0
+  },
+  "tiktok|softwareengineergraduateglobalecommercesearchstart": {
+   "fit": 0
+  },
+  "tiktok|softwareengineergraduatemediaengine": {
+   "fit": 4,
+   "realm": "creative"
+  },
+  "tiktok|softwareengineergraduatemultipleteams": {
+   "fit": 0
+  },
+  "tiktok|softwareengineergraduaterecommendation": {
+   "fit": 0
+  },
+  "tiktok|softwareengineergraduaterecommendationarchitecturefeedsinfrastructure": {
+   "fit": 0
+  },
+  "tiktok|softwareengineergraduaterecommendationinfrastructure": {
+   "fit": 0
+  },
+  "tiktok|softwareengineergraduatevideoondemandalgorithm": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "tmsinternational|manufacturingsystemssoftwareengineer": {
+   "fit": 0
+  },
+  "toga|junioraiengineer": {
+   "fit": 0
+  },
+  "togetherai|softwareengineernewgrad": {
+   "fit": 0
+  },
+  "topstep|juniorsoftwaredevelopmentengineerintestsdet": {
+   "fit": 0
+  },
+  "torch|systemsengineeranalystairmissiledefense": {
+   "fit": 0
+  },
+  "toro|electricaldesignengineer": {
+   "fit": 0
+  },
+  "totalqualitylogistics|dataqualityengineer": {
+   "fit": 0
+  },
+  "tourouniversity|graduateassistantwebsitemaintenance": {
+   "fit": 0
+  },
+  "towerresearchcapital|dataanalystdata": {
+   "fit": 0
+  },
+  "toyotaautomatedlogistics|softwaredeveloper": {
+   "fit": 0
+  },
+  "tplinksystems|earlycareersystemhardwaredesignengineer": {
+   "fit": 0
+  },
+  "tplinksystems|embeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "tracelabs|researcher": {
+   "fit": 0
+  },
+  "trafigura|associateforwarddeployedengineer": {
+   "fit": 0
+  },
+  "trane|accelerateddevelopmentprogramaianalytics": {
+   "fit": 0
+  },
+  "trane|accelerateddevelopmentprogramnewgrad": {
+   "fit": 0
+  },
+  "trane|associatesoftwareengineertrace": {
+   "fit": 0
+  },
+  "transamerica|softwareengineer": {
+   "fit": 0
+  },
+  "travelers|engineeringdevelopmentprogramdataengineering": {
+   "fit": 0
+  },
+  "travelers|engineeringdevelopmentprogramsoftwareengineering": {
+   "fit": 0
+  },
+  "treatspace|associatefullstackproductengineer": {
+   "fit": 0
+  },
+  "trellisware|hardwareengineermultipleteams": {
+   "fit": 0
+  },
+  "trellisware|softwareengineerapplicationsrealtime": {
+   "fit": 0
+  },
+  "trimarkdigital|aiproductautomationspecialist": {
+   "fit": 0
+  },
+  "trimble|aiagenticsoftwareengineer": {
+   "fit": 0
+  },
+  "trimble|softwareengineer": {
+   "fit": 0
+  },
+  "trimont|technologyanalystprogram": {
+   "fit": 0
+  },
+  "trinet|associatefrontenddeveloper": {
+   "fit": 0
+  },
+  "trinet|softwareengineer": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "trinzic|juniorsoftwareengineer": {
+   "fit": 0
+  },
+  "trunktools|forwarddeployedengineer": {
+   "fit": 0
+  },
+  "tsmc|aiforwarddeployedengineer": {
+   "fit": 0
+  },
+  "ttm|testengineer1": {
+   "fit": 0
+  },
+  "tulaneuniversity|dataanalyst1": {
+   "fit": 0
+  },
+  "tutorintelligence|electricalengineerearlycareerrobotics": {
+   "fit": 0
+  },
+  "twentysixdefense|softwareengineeri": {
+   "fit": 0
+  },
+  "twitch|softwaredevelopmentengineer1securityplatform": {
+   "fit": 3,
+   "realm": "creative"
+  },
+  "twitch|softwareengineer1": {
+   "fit": 4,
+   "realm": "creative"
+  },
+  "twitch|softwareengineericommerce": {
+   "fit": 5,
+   "realm": "creative"
+  },
+  "twitch|softwareengineericreatormonetization": {
+   "fit": 5,
+   "realm": "creative"
+  },
+  "twitch|softwareengineeriengagementgrowth": {
+   "fit": 4,
+   "realm": "creative"
+  },
+  "twosigma|quantitativetrader": {
+   "fit": 0
+  },
+  "twosigma|softwareengineer": {
+   "fit": 0
+  },
+  "twosigma|softwareengineeringfulltimecampushirenyc": {
+   "fit": 0
+  },
+  "twosigma|twosigmasecuritiessoftwareengineer": {
+   "fit": 0
+  },
+  "txse|coreexchangedeveloper": {
+   "fit": 0
+  },
+  "ucsf|researchdataanalyst": {
+   "fit": 0
+  },
+  "ucsf|researchdataanalyst1": {
+   "fit": 0
+  },
+  "ulsolutions|engineerelectricmeters": {
+   "fit": 0
+  },
+  "ulsolutions|laboratorytechnicianelectroniccontrols": {
+   "fit": 0
+  },
+  "ultimagenomics|firmwareengineer1": {
+   "fit": 0
+  },
+  "ultiumcells|visionsystemsengineer": {
+   "fit": 0
+  },
+  "ultraclean|engineeringtechnician1": {
+   "fit": 0
+  },
+  "umrfventureswebsite|associateaisolutionsdeveloper": {
+   "fit": 0
+  },
+  "unitedairlines|associateanalystoperationsperformanceanalytics": {
+   "fit": 0
+  },
+  "unitedairlines|juniorfullstackdeveloper": {
+   "fit": 0
+  },
+  "unitedstatescoldstorage|customerexperienceanalyst": {
+   "fit": 0
+  },
+  "unitedwheels|juniordataengineer": {
+   "fit": 0
+  },
+  "universityofarizona|researchanalystradiologyimagingsci": {
+   "fit": 0
+  },
+  "universityofarkansas|researchanalyst": {
+   "fit": 0
+  },
+  "universityofchicago|datascienceassociate": {
+   "fit": 0
+  },
+  "universityofchicago|researchprofessional": {
+   "fit": 0
+  },
+  "universityofchicago|softwareengineer": {
+   "fit": 0
+  },
+  "universityofminnesota|technologyandwebdevelopmentassistant": {
+   "fit": 0
+  },
+  "universityofredlands|dataanalystinlandempirementalhealthtrainingintegrationcenter": {
+   "fit": 0
+  },
+  "universityoftexasataustin|roboticsandautonomyengineer": {
+   "fit": 0
+  },
+  "universityoftexasataustin|studentdataanalyst": {
+   "fit": 0
+  },
+  "universityofvirginia|researchassistantinhealthcaredatamanagement": {
+   "fit": 0
+  },
+  "unlimited|hardwareengineermultipleteams": {
+   "fit": 0
+  },
+  "unlimited|modelingandanalysisengineer": {
+   "fit": 0
+  },
+  "upstart|appliedscientist": {
+   "fit": 0
+  },
+  "urbanoutfitters|productivitycoordinator": {
+   "fit": 0
+  },
+  "urbanscience|analyst": {
+   "fit": 0
+  },
+  "ursamajor|softwareengineeradditivemanufacturing": {
+   "fit": 0
+  },
+  "usan|applicationdevelopernewgrad": {
+   "fit": 0
+  },
+  "ust|juniorfullstackdeveloperdatacoe": {
+   "fit": 0
+  },
+  "utilidata|embeddedfirmwareengineer": {
+   "fit": 0
+  },
+  "vailexa|engineeringtechnician": {
+   "fit": 0
+  },
+  "vailexa|validationtestingtech": {
+   "fit": 0
+  },
+  "valleynationalbank|dataandtransformationassociate": {
+   "fit": 0
+  },
+  "vanassehangenbrustlin|entryleveltransportationsafetyanalyst": {
+   "fit": 0
+  },
+  "vanassehangenbrustlin|transportationsafetyanalyst": {
+   "fit": 0
+  },
+  "vanguard|dataanalystdataanalytics": {
+   "fit": 0
+  },
+  "vanguard|dataanalystdataanalyticstechnologyleadershipprogram": {
+   "fit": 0
+  },
+  "vanguard|datascientistdataanalytics": {
+   "fit": 0
+  },
+  "vantive|embeddedsoftwareengineer": {
+   "fit": 0
+  },
+  "vareximaging|electricalengineer": {
+   "fit": 0
+  },
+  "varsitybrands|fullstackdeveloper": {
+   "fit": 0
+  },
+  "veevasystems|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "veevasystems|associatesoftwareengineerengineeringdevelopmentprogram": {
+   "fit": 0
+  },
+  "veevasystems|associatesoftwareengineernewgrad": {
+   "fit": 0
+  },
+  "veevasystems|softwareengineerintest": {
+   "fit": 0
+  },
+  "venmo|softwareengineer": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "venmo|softwareengineerandroid": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "venmo|softwareengineerbackendpython": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "venmo|softwareengineerios": {
+   "fit": 3,
+   "realm": "fintech"
+  },
+  "veregy|energyengineer": {
+   "fit": 0
+  },
+  "verisinsights|researchanalystproductlaunchpadprogram": {
+   "fit": 0
+  },
+  "verkada|backendengineerconnectivity": {
+   "fit": 0
+  },
+  "verkada|backendengineerintercom": {
+   "fit": 0
+  },
+  "verkada|backendsoftwareengineer": {
+   "fit": 0
+  },
+  "verkada|embeddedsoftwareengineeraccesscontrol": {
+   "fit": 0
+  },
+  "verkada|embeddedsoftwareengineernewgrad": {
+   "fit": 0
+  },
+  "verkada|mbafulltimehireproduct": {
+   "fit": 0
+  },
+  "vermeer|embeddedsoftwareengineer1engineeringdevelopmentprogram": {
+   "fit": 0
+  },
+  "vermeer|itsoftwareengineer": {
+   "fit": 0
+  },
+  "vertexeducation|pimsspecialist": {
+   "fit": 0
+  },
+  "viasat|embeddedsoftwareengineersecurenetworksystems": {
+   "fit": 0
+  },
+  "viasat|engineeringtechnician": {
+   "fit": 0
+  },
+  "viavisolutions|developmentengineersoftwareengineeringaitrack": {
+   "fit": 0
+  },
+  "vicor|associateelectricaldesignproductengineer": {
+   "fit": 0
+  },
+  "vigillabs|foundingsoftwareengineer": {
+   "fit": 0
+  },
+  "virtual|webdeveloperfrontend": {
+   "fit": 0
+  },
+  "virtufinancial|hardwareplatformengineer": {
+   "fit": 0
+  },
+  "visa|softwareengineer": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "visa|softwareengineernewgrad": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "visa|softwareengineeroperationsandinfrastructure": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "visa|swengineer": {
+   "fit": 4,
+   "realm": "fintech"
+  },
+  "vishayintertechnology|layoutengineer": {
+   "fit": 0
+  },
+  "visionist|appliedaiengineer": {
+   "fit": 0
+  },
+  "visionworksofamerica|qualityassurancetechpm": {
+   "fit": 0
+  },
+  "vivsoft|juniorsalesforcedeveloper": {
+   "fit": 0
+  },
+  "voloridge|quantitativedevelopergrad": {
+   "fit": 0
+  },
+  "voyantphotonics|electricalengineeranalogmixedsignal": {
+   "fit": 0
+  },
+  "vsolvit|businessdataanalyst1": {
+   "fit": 0
+  },
+  "vsolvit|datascientist1financialtimeseriesforecasting": {
+   "fit": 0
+  },
+  "vsolvit|juniorfullstackdeveloper": {
+   "fit": 0
+  },
+  "vsolvit|juniorsoftwaredeveloperc": {
+   "fit": 0
+  },
+  "waggonerfinancial|softwareengineer": {
+   "fit": 0
+  },
+  "walmart|analyst1businessanalysisandinsightshealthandwellnessnonstoreoperations": {
+   "fit": 0
+  },
+  "walterfindlay|qualityassurancetechnician": {
+   "fit": 0
+  },
+  "warp|softwareengineer": {
+   "fit": 0
+  },
+  "washingtonnationals|junioranalystgamestrategy": {
+   "fit": 0
+  },
+  "washu|neuroimagingengineerpsychiatry": {
+   "fit": 0
+  },
+  "watershed|customerdataspecialist": {
+   "fit": 0
+  },
+  "waynestateuniversity|researchassistantdeptophthalmologyvisualandanatomicalsciences": {
+   "fit": 0
+  },
+  "webai|juniorsoftwaredeveloper": {
+   "fit": 0
+  },
+  "weekdayai|associateforwarddeployedengineer": {
+   "fit": 0
+  },
+  "weekdayai|generalist": {
+   "fit": 0
+  },
+  "weekdayai|generalistaitrainervisualevaluator": {
+   "fit": 0
+  },
+  "wellmark|datawrangler": {
+   "fit": 0
+  },
+  "weloglobal|datacollectionoperator": {
+   "fit": 0
+  },
+  "westerngovernorsuniversity|associatesoftwareengineer": {
+   "fit": 0
+  },
+  "westernsouthernfinancial|softwaredeveloper1": {
+   "fit": 0
+  },
+  "westinghouseelectric|projectprocurementengineer": {
+   "fit": 0
+  },
+  "westwood|lidartechnician": {
+   "fit": 0
+  },
+  "whitematter|aifielddeveloper": {
+   "fit": 0
+  },
+  "williamsinternational|engineersoftwarecontrolsrotation": {
+   "fit": 0
+  },
+  "wilsondaniels|bianalyst": {
+   "fit": 0
+  },
+  "wilsonmcshane|coboldeveloper": {
+   "fit": 3,
+   "realm": "political"
+  },
+  "wintermute|algorithmictrader": {
+   "fit": 0
+  },
+  "wkkellogg|temporarystudentsupportretailstrategy": {
+   "fit": 0
+  },
+  "wmeexpress|vehicleroboticsdatacollectionoperator": {
+   "fit": 0
+  },
+  "wolverinetrading|csoftwareengineernewgrad": {
+   "fit": 0
+  },
+  "wolverinetrading|entrylevelcsoftwareengineer": {
+   "fit": 0
+  },
+  "wolverinetrading|entrylevelcsoftwareengineerdecembergraduates": {
+   "fit": 0
+  },
+  "wolverinetrading|newgradcsoftwareengineer": {
+   "fit": 0
+  },
+  "wolverinetrading|softwareengineerntieredsoftwaredeveloper": {
+   "fit": 0
+  },
+  "woodconsultingservices|softwareengineer0": {
+   "fit": 0
+  },
+  "woodsholeoceanographicinstitution|scientificinstrumentationengineer": {
+   "fit": 0
+  },
+  "worldpac|associateaiengineer": {
+   "fit": 0
+  },
+  "wrthindustryusa|articlecontrolspecialist": {
+   "fit": 0
+  },
+  "wsp|environmentaldataanalyticsspecialist": {
+   "fit": 0
+  },
+  "wyetech|cloudsoftwareengineer1": {
+   "fit": 0
+  },
+  "wyetech|computernetworkoperationsanalystprogrammer1": {
+   "fit": 0
+  },
+  "wyetech|cswe1cloudsoftwareengineer": {
+   "fit": 0
+  },
+  "wyetech|softwareengineer0fullstackdevelopment": {
+   "fit": 0
+  },
+  "wyetech|softwareengineer0or1": {
+   "fit": 0
+  },
+  "wyetech|softwareengineerlevel0fullstackdevelopment": {
+   "fit": 0
+  },
+  "wyetech|softwareengineerlevel1": {
+   "fit": 0
+  },
+  "wyetech|swe0softwareengineer": {
+   "fit": 0
+  },
+  "wyetech|swe2softwareengineer": {
+   "fit": 0
+  },
+  "wyetech|swe2softwareengineerjava": {
+   "fit": 0
+  },
+  "wyetech|swe2testengineer": {
+   "fit": 0
+  },
+  "xdevelopment|aimlengineerappliedresearcherearlystageprojects": {
+   "fit": 0
+  },
+  "xylem|aiandautomationsolutionsanalystentrylevel": {
+   "fit": 0
+  },
+  "yorkspacesystems|skillbridgeflightsoftware": {
+   "fit": 0
+  },
+  "zaimler|softwareengineerqueryengine": {
+   "fit": 0
+  },
+  "zeiss|associatetestengineer1": {
+   "fit": 0
+  },
+  "zendrop|aifirstfullstackdeveloperearlycareer": {
+   "fit": 0
+  },
+  "zettasquared|forwardengineeraideveloper": {
+   "fit": 0
+  },
+  "ziprecruiter|softwareengineernewgradmultipleteams": {
+   "fit": 0
+  },
+  "zollmedical|systemleveldebugtechnician1": {
+   "fit": 0
+  },
+  "zone5|systemsintegrationandtesttechnician12": {
+   "fit": 0
+  },
+  "zones|itadtechnician": {
+   "fit": 0
+  },
+  "zoox|contractstudentworkersoftwareengineer40hrswk": {
+   "fit": 0
+  },
+  "zoox|datascientist": {
+   "fit": 0
+  },
+  "zoro|fullstacksoftwaredeveloper": {
+   "fit": 0
+  },
+  "zotecpartners|softwareengineer1": {
+   "fit": 0
+  },
+  "ztsystems|testsoftwaredeveloper": {
+   "fit": 0
+  }
+ }
+}
